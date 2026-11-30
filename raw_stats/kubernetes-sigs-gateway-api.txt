@@ -1,51 +1,47 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/gateway-api --repository-devstats=kubernetes-sigs/gateway-api --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:29:53
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/conformance/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/geps/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/hack/mkdocs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/site-src/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_gateway-api/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/gateway-api --repository-devstats=kubernetes-sigs/gateway-api --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:14:42
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_gateway-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_gateway-api/conformance/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_gateway-api/geps/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_gateway-api/site/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_gateway-api/OWNERS_ALIASES
 Found 9 unique aliases
 Found 22 unique users
-...........................
+..............................
 
 
->>>>> Contributions from kubernetes-sigs/gateway-api devstats repo and kubernetes-sigs/gateway-api github repo : 20
+>>>>> Contributions from kubernetes-sigs/gateway-api devstats repo and kubernetes-sigs/gateway-api github repo : 17
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-rikatz : 696 : 257 
-youngnick : 654 : 206 
-robscott : 611 : 339 
-snorwin : 338 : 108 
-shaneutt : 322 : 97 
-kflynn : 342 : 89 
-LiorLieberman : 371 : 67 
-mikemorris : 132 : 59 
-howardjohn : 246 : 54 
-mlavacca : 87 : 38 
-candita : 353 : 35 
-arkodg : 53 : 20 
-aojea : 33 : 12 
-keithmattix : 30 : 10 
-gcs278 : 9 : 2 
-danehans : 8 : 3 
-danwinship : 7 : 5 
-bowei : 3 : 1 
-sunjayBhatia : 12 : 1 
-thockin : 2 : 0 
+rikatz : 1351 : 574 
+youngnick : 788 : 222 
+snorwin : 777 : 279 
+robscott : 480 : 243 
+howardjohn : 135 : 58 
+davidjumani : 114 : 54 
+gcs278 : 205 : 21 
+kflynn : 106 : 91 
+mikemorris : 174 : 52 
+kl52752 : 100 : 39 
+LiorLieberman : 80 : 31 
+keithmattix : 44 : 24 
+candita : 78 : 14 
+danehans : 8 : 10 
+shaneutt : 14 : 9 
+aojea : 7 : 11 
+mlavacca : 2 : 3 
 
 
->>>>> Missing Contributions in kubernetes-sigs/gateway-api (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes-sigs/gateway-api (devstats == 0): 5
+bowei
+danwinship
 hbagdi
 jpeach
-
-
->>>>> Low reviews/approvals in kubernetes-sigs/gateway-api (GH pr comments <= 10 && devstats <=20): 6
-bowei
-danehans
-danwinship
-gcs278
-sunjayBhatia
 thockin
+
+
+>>>>> Low reviews/approvals in kubernetes-sigs/gateway-api (GH pr comments <= 10 && devstats <=20): 3
+danehans
+mlavacca
+shaneutt
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

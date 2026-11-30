@@ -1,21 +1,26 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/inference-perf --repository-devstats=kubernetes-sigs/inference-perf --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:09:51
-Processed /private/tmp/affi_stats/kubernetes-sigs_inference-perf/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_inference-perf/OWNERS_ALIASES
-Found 3 unique aliases
-Found 9 unique users
-......
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/inference-perf --repository-devstats=kubernetes-sigs/inference-perf --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:21:57
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_inference-perf/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_inference-perf/OWNERS_ALIASES
+Found 4 unique aliases
+Found 14 unique users
+..................
 
 
->>>>> Contributions from kubernetes-sigs/inference-perf devstats repo and kubernetes-sigs/inference-perf github repo : 6
+>>>>> Contributions from kubernetes-sigs/inference-perf devstats repo and kubernetes-sigs/inference-perf github repo : 11
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-achandrasekar : 366 : 99 
-SachinVarghese : 189 : 64 
-jjk-g : 157 : 61 
-Bslabe123 : 132 : 38 
-terrytangyuan : 7 : 11 
-wangchen615 : 16 : 5 
+Bslabe123 : 1021 : 226 
+achandrasekar : 121 : 77 
+jjk-g : 116 : 101 
+lenadankin : 172 : 58 
+SachinVarghese : 87 : 53 
+yangligt2 : 103 : 34 
+alonh : 47 : 29 
+kaushikmitr : 41 : 10 
+rishabhsinha17 : 38 : 13 
+terrytangyuan : 6 : 21 
+wangchen615 : 1 : 10 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/inference-perf (devstats == 0): 3

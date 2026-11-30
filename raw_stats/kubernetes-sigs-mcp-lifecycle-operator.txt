@@ -1,25 +1,26 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/mcp-lifecycle-operator --repository-devstats=kubernetes-sigs/mcp-lifecycle-operator --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:16:49
-Processed /private/tmp/affi_stats/kubernetes-sigs_mcp-lifecycle-operator/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/mcp-lifecycle-operator --repository-devstats=kubernetes-sigs/mcp-lifecycle-operator --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:36:05
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_mcp-lifecycle-operator/OWNERS
 Found 0 unique aliases
-Found 6 unique users
-.....
+Found 8 unique users
+........
 
 
->>>>> Contributions from kubernetes-sigs/mcp-lifecycle-operator devstats repo and kubernetes-sigs/mcp-lifecycle-operator github repo : 5
+>>>>> Contributions from kubernetes-sigs/mcp-lifecycle-operator devstats repo and kubernetes-sigs/mcp-lifecycle-operator github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-ArangoGutierrez : 13 : 32 
-aliok : 29 : 26 
-matzew : 17 : 25 
-mikebrow : 7 : 7 
-mrunalp : 4 : 12 
+creydr : 464 : 269 
+matzew : 668 : 227 
+Cali0707 : 93 : 81 
+aliok : 91 : 81 
+jaideepr97 : 32 : 24 
+mikebrow : 26 : 20 
+mrunalp : 6 : 19 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/mcp-lifecycle-operator (devstats == 0): 1
 soltysh
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/mcp-lifecycle-operator (GH pr comments <= 10 && devstats <=20): 1
-mikebrow
+>>>>> Low reviews/approvals in kubernetes-sigs/mcp-lifecycle-operator (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

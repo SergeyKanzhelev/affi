@@ -1,22 +1,23 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/kubebuilder-declarative-pattern --repository-devstats=kubernetes-sigs/kubebuilder-declarative-pattern --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:21:17
-Processed /private/tmp/affi_stats/kubernetes-sigs_kubebuilder-declarative-pattern/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/kubebuilder-declarative-pattern --repository-devstats=kubernetes-sigs/kubebuilder-declarative-pattern --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:32:22
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kubebuilder-declarative-pattern/OWNERS
 Found 0 unique aliases
 Found 4 unique users
-..
+.
 
 
->>>>> Contributions from kubernetes-sigs/kubebuilder-declarative-pattern devstats repo and kubernetes-sigs/kubebuilder-declarative-pattern github repo : 2
+>>>>> Contributions from kubernetes-sigs/kubebuilder-declarative-pattern devstats repo and kubernetes-sigs/kubebuilder-declarative-pattern github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-justinsb : 27 : 5 
-tomasaschan : 35 : 4 
+tomasaschan : 8 : 3 
 
 
->>>>> Missing Contributions in kubernetes-sigs/kubebuilder-declarative-pattern (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes-sigs/kubebuilder-declarative-pattern (devstats == 0): 3
 atoato88
 johnsonj
+justinsb
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/kubebuilder-declarative-pattern (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes-sigs/kubebuilder-declarative-pattern (GH pr comments <= 10 && devstats <=20): 1
+tomasaschan
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

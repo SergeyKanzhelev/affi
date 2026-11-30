@@ -1,36 +1,39 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/kro --repository-devstats=kubernetes-sigs/kro --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:06:57
-Processed /private/tmp/affi_stats/kubernetes-sigs_kro/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_kro/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/kro --repository-devstats=kubernetes-sigs/kro --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:29:27
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kro/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kro/OWNERS_ALIASES
 Found 4 unique aliases
-Found 14 unique users
-..........
+Found 16 unique users
+.................
 
 
->>>>> Contributions from kubernetes-sigs/kro devstats repo and kubernetes-sigs/kro github repo : 9
+>>>>> Contributions from kubernetes-sigs/kro devstats repo and kubernetes-sigs/kro github repo : 11
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-a-hilaly : 832 : 356 
-jakobmoellerdev : 427 : 261 
-barney-s : 42 : 46 
-michaelhtm : 81 : 41 
-matthchr : 27 : 26 
-n3wscott : 23 : 16 
-bridgetkromhout : 6 : 6 
-jlbutler : 5 : 8 
-nicslatts : 1 : 4 
+jakobmoellerdev : 1149 : 340 
+Skarlso : 503 : 224 
+a-hilaly : 633 : 207 
+cheeseandcereal : 481 : 33 
+NicholasBlaskey : 190 : 30 
+michaelhtm : 129 : 63 
+jlbutler : 30 : 19 
+barney-s : 17 : 3 
+matthchr : 17 : 3 
+cheftako : 2 : 2 
+nicslatts : 1 : 1 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/kro (devstats == 0): 5
-cheftako
+bridgetkromhout
 elmiko
 eqe-aws
 joelspeed
 rynowak
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/kro (GH pr comments <= 10 && devstats <=20): 3
-bridgetkromhout
-jlbutler
+>>>>> Low reviews/approvals in kubernetes-sigs/kro (GH pr comments <= 10 && devstats <=20): 4
+barney-s
+cheftako
+matthchr
 nicslatts
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

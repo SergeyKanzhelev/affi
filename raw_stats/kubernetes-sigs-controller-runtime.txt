@@ -1,20 +1,20 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/controller-runtime --repository-devstats=kubernetes-sigs/controller-runtime --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:07:19
-Processed /private/tmp/affi_stats/kubernetes-sigs_controller-runtime/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_controller-runtime/pkg/envtest/komega/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_controller-runtime/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/controller-runtime --repository-devstats=kubernetes-sigs/controller-runtime --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:07:22
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_controller-runtime/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_controller-runtime/pkg/envtest/komega/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_controller-runtime/OWNERS_ALIASES
 Found 6 unique aliases
 Found 13 unique users
-....
+...........
 
 
 >>>>> Contributions from kubernetes-sigs/controller-runtime devstats repo and kubernetes-sigs/controller-runtime github repo : 4
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-sbueringer : 528 : 155 
-alvaroaleman : 350 : 116 
-troy0820 : 42 : 21 
-JoelSpeed : 29 : 11 
+alvaroaleman : 445 : 130 
+sbueringer : 361 : 146 
+troy0820 : 25 : 16 
+JoelSpeed : 8 : 3 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/controller-runtime (devstats == 0): 9
@@ -29,5 +29,6 @@ varshaprasad96
 vincepri
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/controller-runtime (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes-sigs/controller-runtime (GH pr comments <= 10 && devstats <=20): 1
+JoelSpeed
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

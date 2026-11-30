@@ -1,25 +1,27 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/multicluster-runtime --repository-devstats=kubernetes-sigs/multicluster-runtime --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:10:44
-Processed /private/tmp/affi_stats/kubernetes-sigs_multicluster-runtime/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_multicluster-runtime/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/multicluster-runtime --repository-devstats=kubernetes-sigs/multicluster-runtime --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:37:26
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_multicluster-runtime/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_multicluster-runtime/OWNERS_ALIASES
 Found 0 unique aliases
-Found 5 unique users
-....
+Found 6 unique users
+........
 
 
->>>>> Contributions from kubernetes-sigs/multicluster-runtime devstats repo and kubernetes-sigs/multicluster-runtime github repo : 4
+>>>>> Contributions from kubernetes-sigs/multicluster-runtime devstats repo and kubernetes-sigs/multicluster-runtime github repo : 5
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-embik : 101 : 51 
-mjudeikis : 37 : 37 
-sttts : 34 : 22 
-skitt : 5 : 5 
+ntnn : 66 : 216 
+embik : 63 : 39 
+mjudeikis : 22 : 27 
+sttts : 9 : 8 
+skitt : 5 : 2 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/multicluster-runtime (devstats == 0): 1
 jeremyot
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/multicluster-runtime (GH pr comments <= 10 && devstats <=20): 1
+>>>>> Low reviews/approvals in kubernetes-sigs/multicluster-runtime (GH pr comments <= 10 && devstats <=20): 2
 skitt
+sttts
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

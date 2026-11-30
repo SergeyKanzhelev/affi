@@ -1,0 +1,39 @@
+
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-csi/volume-data-source-validator --repository-devstats=kubernetes-csi/volume-data-source-validator --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:31:25
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-csi_volume-data-source-validator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-csi_volume-data-source-validator/release-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-csi_volume-data-source-validator/OWNERS_ALIASES
+Found 2 unique aliases
+Found 16 unique users
+...
+
+
+>>>>> Contributions from kubernetes-csi/volume-data-source-validator devstats repo and kubernetes-csi/volume-data-source-validator github repo : 3
+>>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+humblec : 2 : 3 
+sunnylovestiramisu : 9 : 2 
+xing-yang : 3 : 8 
+
+
+>>>>> Missing Contributions in kubernetes-csi/volume-data-source-validator (devstats == 0): 13
+RaunakShah
+andyzhangx
+bswartz
+carlory
+ggriffiths
+gnufied
+j-griffith
+jingxu97
+jsafrane
+mauriciopoppe
+msau42
+pohly
+saad-ali
+
+
+>>>>> Low reviews/approvals in kubernetes-csi/volume-data-source-validator (GH pr comments <= 10 && devstats <=20): 3
+humblec
+sunnylovestiramisu
+xing-yang
+--dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

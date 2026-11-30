@@ -1,62 +1,58 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/cluster-api --repository-devstats=kubernetes-sigs/cluster-api --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:03:09
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/CHANGELOG/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/bootstrap/kubeadm/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/bootstrap/kubeadm/internal/ignition/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/cmd/clusterctl/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/controlplane/kubeadm/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/docs/release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/hack/tools/release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/internal/controllers/machinepool/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/internal/controllers/topology/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/test/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/test/framework/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/test/infrastructure/docker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/test/infrastructure/docker/internal/provisioning/ignition/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/test/infrastructure/inmemory/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_cluster-api/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/cluster-api --repository-devstats=kubernetes-sigs/cluster-api --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:55:54
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/CHANGELOG/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/bootstrap/kubeadm/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/bootstrap/kubeadm/pkg/ignition/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/cmd/clusterctl/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/controlplane/kubeadm/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/core/reconcilers/machinepool/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/core/reconcilers/topology/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/docs/release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/hack/tools/release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/test/framework/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/test/infrastructure/docker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/test/infrastructure/docker/internal/provisioning/ignition/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/test/infrastructure/inmemory/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cluster-api/OWNERS_ALIASES
 Found 28 unique aliases
-Found 23 unique users
-..............................
+Found 20 unique users
+.............................
 
 
->>>>> Contributions from kubernetes-sigs/cluster-api devstats repo and kubernetes-sigs/cluster-api github repo : 19
+>>>>> Contributions from kubernetes-sigs/cluster-api devstats repo and kubernetes-sigs/cluster-api github repo : 16
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-sbueringer : 2962 : 1004 
-fabriziopandini : 1165 : 568 
-sivchari : 448 : 199 
-chrischdi : 550 : 198 
-JoelSpeed : 236 : 96 
-mboersma : 177 : 139 
-neolit123 : 90 : 29 
-karthik-k-n(Karthik-K-N) : 103 : 28 
-elmiko : 33 : 19 
-chandankumar4 : 38 : 18 
-richardcase : 65 : 17 
-enxebre : 21 : 10 
-AndiDog : 33 : 9 
-arshadd-b : 55 : 8 
-aman4433 : 8 : 7 
-wendy-ha18 : 11 : 6 
-g-gaston : 7 : 2 
-Peppi-Lotta(peppi-lotta) : 10 : 2 
-Jont828 : 2 : 1 
+sbueringer : 2165 : 1023 
+fabriziopandini : 1359 : 640 
+chrischdi : 120 : 58 
+sivchari : 68 : 189 
+elmiko : 82 : 32 
+richardcase : 64 : 31 
+karthik-k-n(Karthik-K-N) : 61 : 52 
+chandankumar4 : 9 : 7 
+arshadd-b : 31 : 7 
+mboersma : 31 : 41 
+aman4433 : 15 : 16 
+neolit123 : 21 : 13 
+AndiDog : 37 : 5 
+Peppi-Lotta(peppi-lotta) : 13 : 4 
+JoelSpeed : 13 : 8 
+wendy-ha18 : 3 : 1 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/cluster-api (devstats == 0): 4
 SD-13
 anshuman-agarwala
+hakman
 justinsb
-vincepri
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/cluster-api (GH pr comments <= 10 && devstats <=20): 5
-Jont828
+>>>>> Low reviews/approvals in kubernetes-sigs/cluster-api (GH pr comments <= 10 && devstats <=20): 4
+JoelSpeed
 Peppi-Lotta
-aman4433
-g-gaston
+chandankumar4
 wendy-ha18
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

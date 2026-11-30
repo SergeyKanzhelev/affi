@@ -1,57 +1,64 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/sig-release --repository-devstats=kubernetes/sig-release --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:27:22
-Processed /private/tmp/affi_stats/kubernetes_sig-release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-engineering/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-team/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-team/role-handbooks/communications/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-team/role-handbooks/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-team/role-handbooks/enhancements/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/release-team/role-handbooks/release-signal/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/releases/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/releases/release-1.35/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/releases/release-1.36/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_sig-release/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/sig-release --repository-devstats=kubernetes/sig-release --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:50:21
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-engineering/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-team/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-team/role-handbooks/communications/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-team/role-handbooks/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-team/role-handbooks/enhancements/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/release-team/role-handbooks/release-signal/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/releases/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/releases/release-1.35/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/releases/release-1.36/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/releases/release-1.37/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/releases/release-1.38/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_sig-release/OWNERS_ALIASES
 Found 10 unique aliases
-Found 23 unique users
-.......................
+Found 24 unique users
+.................................
 
 
->>>>> Contributions from kubernetes/sig-release devstats repo and kubernetes/sig-release github repo : 18
+>>>>> Contributions from kubernetes/sig-release devstats repo and kubernetes/sig-release github repo : 19
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-justaugustus : 14 : 12 
-sayanchowdhury : 34 : 8 
-saschagrunert : 23 : 39 
-rytswd : 47 : 22 
-dipesh-rawat : 44 : 22 
-jenshu : 40 : 22 
-rayandas : 60 : 10 
-katcosgrove : 9 : 15 
-jmickey : 5 : 7 
-Verolop : 27 : 3 
-palnabarun : 18 : 1 
-jimangel : 3 : 0 
-puerco : 1 : 2 
-jeremyrickard : 3 : 0 
-cpanato : 1 : 47 
-aibarbetta : 32 : 7 
-xmudrii : 81 : 6 
-chadmcrowell : 3 : 2 
+sreeram-venkitesh : 55 : 12 
+justaugustus : 11 : 8 
+Verolop : 44 : 8 
+saschagrunert : 36 : 109 
+Caesarsage : 77 : 11 
+aibarbetta : 41 : 8 
+xmudrii : 31 : 5 
+rayandas : 10 : 9 
+fsmunoz : 13 : 9 
+katcosgrove : 12 : 24 
+kei01234kei : 6 : 3 
+cpanato : 2 : 136 
+jeremyrickard : 1 : 1 
+palnabarun : 22 : 0 
+ameukam : 1 : 2 
+RinkiyaKeDad : 13 : 1 
+tico88612 : 13 : 3 
+Prajyot-Parab : 6 : 5 
+adilGhaffarDev : 2 : 0 
 
 
 >>>>> Missing Contributions in kubernetes/sig-release (devstats == 0): 5
-Prajyot-Parab
-ameukam
 cici37
+jimangel
 jrsapi
+puerco
 salaxander
 
 
->>>>> Low reviews/approvals in kubernetes/sig-release (GH pr comments <= 10 && devstats <=20): 6
-chadmcrowell
+>>>>> Low reviews/approvals in kubernetes/sig-release (GH pr comments <= 10 && devstats <=20): 10
+Prajyot-Parab
+RinkiyaKeDad
+adilGhaffarDev
+ameukam
+fsmunoz
 jeremyrickard
-jimangel
-jmickey
-palnabarun
-puerco
+justaugustus
+kei01234kei
+rayandas
+tico88612
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

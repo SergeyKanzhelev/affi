@@ -1,36 +1,34 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/code-generator --repository-devstats=kubernetes/code-generator --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:28:40
-Processed /private/tmp/affi_stats/kubernetes_code-generator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_code-generator/cmd/client-gen/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_code-generator/cmd/go-to-protobuf/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/code-generator --repository-devstats=kubernetes/code-generator --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:48:31
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/cmd/client-gen/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/cmd/go-to-protobuf/OWNERS
 Found 0 unique aliases
 Found 6 unique users
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/code-generator --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:28:41
-Processed /private/tmp/affi_stats/kubernetes_code-generator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_code-generator/cmd/client-gen/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_code-generator/cmd/go-to-protobuf/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/code-generator --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:48:31
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/cmd/client-gen/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_code-generator/cmd/go-to-protobuf/OWNERS
 Found 0 unique aliases
 Found 6 unique users
 ............
 
 
->>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes/code-generator github repo : 6
+>>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes/code-generator github repo : 5
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-jpbetz : 621 : 56 
-caesarxuchao : 1 : 0 
-deads2k : 106 : 0 
-sttts : 67 : 3 
-smarterclayton : 10 : 0 
-wojtek-t : 274 : 0 
+jpbetz : 1622 : 5 
+wojtek-t : 563 : 1 
+deads2k : 58 : 0 
+yongruilin : 577 : 0 
+sttts : 111 : -1 
 
 
->>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 0
-
-
->>>>> Low reviews/approvals in kubernetes/code-generator (GH pr comments <= 10 && devstats <=20): 2
+>>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 1
 caesarxuchao
-smarterclayton
+
+
+>>>>> Low reviews/approvals in kubernetes/code-generator (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

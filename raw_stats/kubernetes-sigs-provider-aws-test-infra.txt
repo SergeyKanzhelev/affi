@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/provider-aws-test-infra --repository-devstats=kubernetes-sigs/provider-aws-test-infra --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:42:49
-Processed /private/tmp/affi_stats/kubernetes-sigs_provider-aws-test-infra/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/provider-aws-test-infra --repository-devstats=kubernetes-sigs/provider-aws-test-infra --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:40:27
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_provider-aws-test-infra/OWNERS
 Found 0 unique aliases
 Found 3 unique users
 .
@@ -9,7 +9,7 @@ Found 3 unique users
 
 >>>>> Contributions from kubernetes-sigs/provider-aws-test-infra devstats repo and kubernetes-sigs/provider-aws-test-infra github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-dims : 155 : 37 
+dims : 165 : 37 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/provider-aws-test-infra (devstats == 0): 2

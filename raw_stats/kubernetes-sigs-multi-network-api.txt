@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/multi-network-api --repository-devstats=kubernetes-sigs/multi-network-api --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:05:09
-Processed /private/tmp/affi_stats/kubernetes-sigs_multi-network-api/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/multi-network-api --repository-devstats=kubernetes-sigs/multi-network-api --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:37:20
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_multi-network-api/OWNERS
 Found 0 unique aliases
 Found 3 unique users
 ..
@@ -9,8 +9,8 @@ Found 3 unique users
 
 >>>>> Contributions from kubernetes-sigs/multi-network-api devstats repo and kubernetes-sigs/multi-network-api github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-aojea : 22 : 8 
-mskrocki : 26 : 1 
+aojea : 48 : 8 
+mskrocki : 93 : 5 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/multi-network-api (devstats == 0): 1

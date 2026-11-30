@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/cel-admission-webhook --repository-devstats=kubernetes/cel-admission-webhook --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:54:53
-Processed /private/tmp/affi_stats/kubernetes_cel-admission-webhook/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/cel-admission-webhook --repository-devstats=kubernetes/cel-admission-webhook --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:42:02
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cel-admission-webhook/OWNERS
 Found 0 unique aliases
 Found 4 unique users
 

@@ -1,55 +1,49 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/image-builder --repository-devstats=kubernetes-sigs/image-builder --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:26:59
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/ansible/windows/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/ami/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/config/windows/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/digitalocean/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/gce/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/hcloud/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/maas/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/nutanix/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/openstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/ova/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/qemu/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/raw/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/images/capi/packer/scaleway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_image-builder/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/image-builder --repository-devstats=kubernetes-sigs/image-builder --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:20:55
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/ansible/windows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/ami/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/config/windows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/digitalocean/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/hcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/maas/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/nutanix/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/openstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/ova/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/qemu/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/raw/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/images/capi/packer/scaleway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_image-builder/OWNERS_ALIASES
 Found 22 unique aliases
-Found 47 unique users
-...............................
+Found 46 unique users
+..................
 
 
->>>>> Contributions from kubernetes-sigs/image-builder devstats repo and kubernetes-sigs/image-builder github repo : 19
+>>>>> Contributions from kubernetes-sigs/image-builder devstats repo and kubernetes-sigs/image-builder github repo : 12
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-drew-viles : 116 : 96 
-AverageMarcus : 163 : 78 
-mboersma : 132 : 118 
-jsturtevant : 14 : 105 
-cpanato : 5 : 46 
-salasberryfin : 4 : 12 
-kkeshavamurthy : 26 : 10 
-vasartori : 18 : 9 
-damdo : 6 : 7 
-chrischdi : 14 : 6 
-sbueringer : 3 : 5 
-AndiDog : 3 : 15 
-richardcase : 2 : 5 
-remyleone : 1 : 2 
-Tomy2e : 2 : 1 
-jackfrancis : 2 : 2 
-tuxtof : 2 : 6 
-tobiasgiese : 1 : 1 
+mboersma : 235 : 214 
+AndiDog : 6 : 15 
+cpanato : 2 : 109 
+drew-viles : 233 : 104 
+damdo : 12 : 9 
+jackfrancis : 4 : 6 
+Tomy2e : 1 : 1 
+richardcase : 1 : 24 
+salasberryfin : 8 : 18 
+vasartori : 9 : 6 
+tuxtof : 2 : 4 
 vishesh92 : 1 : 0 
 
 
->>>>> Missing Contributions in kubernetes-sigs/image-builder (devstats == 0): 28
+>>>>> Missing Contributions in kubernetes-sigs/image-builder (devstats == 0): 34
+AverageMarcus
 CecileRobertMichon
-Mia-Cross
 Pearl1594
+chrischdi
 davidjumani
 detiber
 devigned
@@ -60,16 +54,21 @@ gab-satchi
 gottwald
 hidekazuna
 jichenjc
+jsturtevant
 killianmuldoon
+kkeshavamurthy
 mdbooth
+pablo-ruth
 perithompson
 prksu
 randomvariable
+sbueringer
 seanschneeweiss
 sedefsavas
 srm09
 thebsdbox
 timoreimann
+tobiasgiese
 vincepri
 weizhouapache
 yadvr
@@ -77,15 +76,10 @@ yankcrime
 yastij
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/image-builder (GH pr comments <= 10 && devstats <=20): 11
+>>>>> Low reviews/approvals in kubernetes-sigs/image-builder (GH pr comments <= 10 && devstats <=20): 6
 Tomy2e
-chrischdi
 damdo
 jackfrancis
-remyleone
-richardcase
-sbueringer
-tobiasgiese
 tuxtof
 vasartori
 vishesh92

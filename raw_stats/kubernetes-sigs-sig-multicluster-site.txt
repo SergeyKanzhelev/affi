@@ -1,20 +1,21 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/sig-multicluster-site --repository-devstats=kubernetes-sigs/sig-multicluster-site --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:55:08
-Processed /private/tmp/affi_stats/kubernetes-sigs_sig-multicluster-site/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/sig-multicluster-site --repository-devstats=kubernetes-sigs/sig-multicluster-site --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:33:37
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_sig-multicluster-site/OWNERS
 Found 0 unique aliases
-Found 8 unique users
-.........
+Found 9 unique users
+..............
 
 
->>>>> Contributions from kubernetes-sigs/sig-multicluster-site devstats repo and kubernetes-sigs/sig-multicluster-site github repo : 6
+>>>>> Contributions from kubernetes-sigs/sig-multicluster-site devstats repo and kubernetes-sigs/sig-multicluster-site github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-lauralorenz : 10 : 6 
-MrFreezeex : 4 : 4 
-kahirokunn : 8 : 4 
-skitt : 5 : 6 
-ryanzhang-oss : 4 : 5 
-RainbowMango : 2 : 2 
+kahirokunn : 21 : 24 
+MrFreezeex : 5 : 9 
+mikeshng : 5 : 9 
+lauralorenz : 4 : 6 
+skitt : 4 : 15 
+RainbowMango : 1 : 2 
+ryanzhang-oss : 1 : 4 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/sig-multicluster-site (devstats == 0): 2
@@ -22,11 +23,10 @@ jeremyot
 munnerz
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/sig-multicluster-site (GH pr comments <= 10 && devstats <=20): 6
+>>>>> Low reviews/approvals in kubernetes-sigs/sig-multicluster-site (GH pr comments <= 10 && devstats <=20): 5
 MrFreezeex
 RainbowMango
-kahirokunn
 lauralorenz
+mikeshng
 ryanzhang-oss
-skitt
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

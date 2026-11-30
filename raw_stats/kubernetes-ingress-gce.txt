@@ -1,62 +1,60 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/ingress-gce --repository-devstats=kubernetes/ingress-gce --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:30:29
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/cmd/ingress-controller-e2e-test/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/cmd/neg-e2e-test/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/cmd/psc-e2e-test/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/backendconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/frontendconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/providerconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/serviceattachment/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/apis/svcneg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/backendconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/controller/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/frontendconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/healthchecks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/l4/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/l4lbconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/loadbalancers/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/multiproject/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/neg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/network/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/providerconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/psc/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/serviceattachment/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/svcneg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/translator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/utils/healthcheck/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/pkg/utils/serviceattachment/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_ingress-gce/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/ingress-gce --repository-devstats=kubernetes/ingress-gce --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:14:11
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/cmd/ingress-controller-e2e-test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/cmd/neg-e2e-test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/cmd/psc-e2e-test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/backendconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/frontendconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/providerconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/serviceattachment/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/apis/svcneg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/backendconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/backends/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/controller/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/frontendconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/healthchecks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/l4/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/l4lbconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/loadbalancers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/multiproject/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/neg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/network/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/providerconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/psc/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/serviceattachment/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/svcneg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/translator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/utils/healthcheck/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/pkg/utils/serviceattachment/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_ingress-gce/OWNERS_ALIASES
 Found 3 unique aliases
-Found 12 unique users
-..............
+Found 11 unique users
+.......
 
 
->>>>> Contributions from kubernetes/ingress-gce devstats repo and kubernetes/ingress-gce github repo : 9
+>>>>> Contributions from kubernetes/ingress-gce devstats repo and kubernetes/ingress-gce github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-mmamczur : 158 : 102 
-tortillazhawaii(TortillaZHawaii) : 224 : 88 
-swetharepakula : 114 : 47 
-08volt : 77 : 11 
-felipeyepez(FelipeYepez) : 66 : 33 
-aojea : 4 : 8 
-bowei : 15 : 6 
-kl52752 : 1 : 8 
-thockin : 1 : 0 
+08volt : 227 : 61 
+mmamczur : 224 : 200 
+tortillazhawaii(TortillaZHawaii) : 285 : 149 
+kl52752 : 99 : 64 
+swetharepakula : 65 : 28 
+DamianSawicki : 2 : 4 
+bowei : 4 : 4 
 
 
->>>>> Missing Contributions in kubernetes/ingress-gce (devstats == 0): 3
-DamianSawicki
+>>>>> Missing Contributions in kubernetes/ingress-gce (devstats == 0): 4
+aojea
 freehan
 spencerhance
-
-
->>>>> Low reviews/approvals in kubernetes/ingress-gce (GH pr comments <= 10 && devstats <=20): 4
-aojea
-bowei
-kl52752
 thockin
+
+
+>>>>> Low reviews/approvals in kubernetes/ingress-gce (GH pr comments <= 10 && devstats <=20): 2
+DamianSawicki
+bowei
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

@@ -1,28 +1,29 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/sig-windows-samples --repository-devstats=kubernetes-sigs/sig-windows-samples --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:36:20
-Processed /private/tmp/affi_stats/kubernetes-sigs_sig-windows-samples/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/sig-windows-samples --repository-devstats=kubernetes-sigs/sig-windows-samples --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:34:53
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_sig-windows-samples/OWNERS
 Found 0 unique aliases
 Found 4 unique users
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/sig-windows-samples --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:36:21
-Processed /private/tmp/affi_stats/kubernetes-sigs_sig-windows-samples/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/sig-windows-samples --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:34:53
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_sig-windows-samples/OWNERS
 Found 0 unique aliases
 Found 4 unique users
-..
+.
 
 
->>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes-sigs/sig-windows-samples github repo : 2
+>>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes-sigs/sig-windows-samples github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-jsturtevant : 10 : 104 
-marosset : 71 : 0 
+marosset : 20 : 0 
 
 
->>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 3
 ddebroy
 jayunit100
+jsturtevant
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/sig-windows-samples (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes-sigs/sig-windows-samples (GH pr comments <= 10 && devstats <=20): 1
+marosset
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

@@ -1,38 +1,37 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/zeitgeist --repository-devstats=kubernetes-sigs/zeitgeist --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:29:01
-Processed /private/tmp/affi_stats/kubernetes-sigs_zeitgeist/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_zeitgeist/buoy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_zeitgeist/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/zeitgeist --repository-devstats=kubernetes-sigs/zeitgeist --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:40:57
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_zeitgeist/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_zeitgeist/buoy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_zeitgeist/OWNERS_ALIASES
 Found 6 unique aliases
 Found 15 unique users
-.....
+....
 
 
->>>>> Contributions from kubernetes-sigs/zeitgeist devstats repo and kubernetes-sigs/zeitgeist github repo : 5
+>>>>> Contributions from kubernetes-sigs/zeitgeist devstats repo and kubernetes-sigs/zeitgeist github repo : 4
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-cpanato : 86 : 190 
-saschagrunert : 43 : 116 
-Pluies : 6 : 3 
-justaugustus : 4 : 1 
-puerco : 4 : 7 
+cpanato : 40 : 245 
+saschagrunert : 79 : 206 
+Pluies : 12 : 7 
+puerco : 6 : 8 
 
 
->>>>> Missing Contributions in kubernetes-sigs/zeitgeist (devstats == 0): 10
+>>>>> Missing Contributions in kubernetes-sigs/zeitgeist (devstats == 0): 11
 Verolop
 ameukam
 cici37
 jeremyrickard
 jimangel
 jrsapi
+justaugustus
 n3wscott
 palnabarun
 salaxander
 xmudrii
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/zeitgeist (GH pr comments <= 10 && devstats <=20): 3
+>>>>> Low reviews/approvals in kubernetes-sigs/zeitgeist (GH pr comments <= 10 && devstats <=20): 2
 Pluies
-justaugustus
 puerco
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

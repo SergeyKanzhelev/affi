@@ -1,22 +1,24 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/headlamp --repository-devstats=kubernetes-sigs/headlamp --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:31:41
-Processed /private/tmp/affi_stats/kubernetes-sigs_headlamp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_headlamp/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/headlamp --repository-devstats=kubernetes-sigs/headlamp --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:18:55
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_headlamp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_headlamp/OWNERS_ALIASES
 Found 2 unique aliases
-Found 7 unique users
-..........
+Found 9 unique users
+................
 
 
->>>>> Contributions from kubernetes-sigs/headlamp devstats repo and kubernetes-sigs/headlamp github repo : 7
+>>>>> Contributions from kubernetes-sigs/headlamp devstats repo and kubernetes-sigs/headlamp github repo : 9
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-illume : 1883 : 500 
-skoeva : 517 : 248 
-joaquimrocha : 510 : 239 
-sniok : 513 : 184 
-ashu8912 : 50 : 60 
-vyncent-t : 300 : 54 
-yolossn : 167 : 39 
+illume : 5595 : 1028 
+skoeva : 941 : 393 
+sniok : 192 : 167 
+gambtho : 128 : 155 
+ashu8912 : 102 : 70 
+joaquimrocha : 101 : 107 
+vyncent-t : 352 : 107 
+yolossn : 187 : 50 
+kahirokunn : 134 : 38 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/headlamp (devstats == 0): 0

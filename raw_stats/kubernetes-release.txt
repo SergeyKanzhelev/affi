@@ -1,41 +1,44 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/release --repository-devstats=kubernetes/release --period-devstats=y --dryrun ---
-Running script : 03-26-2026 00:19:16
-Processed /private/tmp/affi_stats/kubernetes_release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/cmd/ci-reporter/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/cmd/krel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/cmd/release-notes/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/images/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/images/build/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/images/build/debian-base/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/images/build/distroless-iptables/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/images/build/go-runner/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/pkg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/pkg/notes/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_release/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/release --repository-devstats=kubernetes/release --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:47:18
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/cmd/ci-reporter/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/cmd/krel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/cmd/release-notes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/build/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/build/debian-base/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/build/distroless-iptables/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/build/go-runner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/images/releng/gcb-docker-gcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/pkg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/pkg/notes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_release/OWNERS_ALIASES
 Found 10 unique aliases
-Found 34 unique users
-..................
+Found 35 unique users
+...................
 
 
->>>>> Contributions from kubernetes/release devstats repo and kubernetes/release github repo : 11
+>>>>> Contributions from kubernetes/release devstats repo and kubernetes/release github repo : 12
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-cpanato : 169 : 209 
-saschagrunert : 92 : 149 
-xmudrii : 89 : 45 
-puerco : 28 : 34 
-BenTheElder : 23 : 11 
-ameukam : 20 : 16 
-Verolop : 3 : 10 
-aojea : 5 : 9 
-danwinship : 5 : 2 
-palnabarun : 7 : 2 
-Vyom-Yadav : 2 : 0 
+saschagrunert : 244 : 266 
+cpanato : 113 : 258 
+puerco : 89 : 63 
+xmudrii : 137 : 59 
+BenTheElder : 22 : 12 
+Verolop : 15 : 13 
+palnabarun : 42 : 13 
+upodroid : 67 : 11 
+aojea : 8 : 9 
+ameukam : 1 : 8 
+jeremyrickard : 22 : 4 
+danwinship : 12 : 3 
 
 
 >>>>> Missing Contributions in kubernetes/release (devstats == 0): 23
 BenjaminKazemi
 MushuEE
+Vyom-Yadav
 andrewsykim
 bowei
 caseydavenport
@@ -44,7 +47,6 @@ dcbw
 drewhagen
 freehan
 gracenng
-jeremyrickard
 jimangel
 jrsapi
 justaugustus
@@ -59,10 +61,8 @@ spiffxp
 thockin
 
 
->>>>> Low reviews/approvals in kubernetes/release (GH pr comments <= 10 && devstats <=20): 5
-Verolop
-Vyom-Yadav
+>>>>> Low reviews/approvals in kubernetes/release (GH pr comments <= 10 && devstats <=20): 3
+ameukam
 aojea
 danwinship
-palnabarun
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

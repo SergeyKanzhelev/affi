@@ -1,26 +1,41 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/dranet --repository-devstats=kubernetes-sigs/dranet --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:16:09
-Processed /private/tmp/affi_stats/kubernetes-sigs_dranet/OWNERS
-Found 0 unique aliases
-Found 7 unique users
-....
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/dranet --repository-devstats=kubernetes-sigs/dranet --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:12:16
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/deployments/helm/dranet/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/pkg/cloudprovider/alibaba/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/pkg/cloudprovider/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/pkg/cloudprovider/coreweave/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/pkg/cloudprovider/gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/pkg/cloudprovider/oke/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_dranet/OWNERS_ALIASES
+Found 1 unique aliases
+Found 14 unique users
+...................
 
 
->>>>> Contributions from kubernetes-sigs/dranet devstats repo and kubernetes-sigs/dranet github repo : 4
+>>>>> Contributions from kubernetes-sigs/dranet devstats repo and kubernetes-sigs/dranet github repo : 12
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-aojea : 42 : 51 
-gauravkghildiyal : 26 : 32 
-michaelasp : 16 : 14 
-mikezappa87(MikeZappa87) : 16 : 5 
+aojea : 422 : 172 
+gauravkghildiyal : 347 : 156 
+anson627 : 95 : 29 
+dkennetzoracle : 201 : 28 
+fmuyassarov : 70 : 26 
+michaelasp : 47 : 41 
+oguzpastirmaci(OguzPastirmaci) : 189 : 24 
+bowser1704(Bowser1704) : 42 : 13 
+ngcxy : 99 : 12 
+tamilmani1989 : 30 : 18 
+mikezappa87(MikeZappa87) : 18 : 6 
+danwinship : 1 : 1 
 
 
->>>>> Missing Contributions in kubernetes-sigs/dranet (devstats == 0): 3
+>>>>> Missing Contributions in kubernetes-sigs/dranet (devstats == 0): 2
 bowei
-danwinship
 thockin
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/dranet (GH pr comments <= 10 && devstats <=20): 1
+>>>>> Low reviews/approvals in kubernetes-sigs/dranet (GH pr comments <= 10 && devstats <=20): 2
+danwinship
 mikezappa87
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

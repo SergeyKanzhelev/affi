@@ -1,27 +1,27 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/node-problem-detector --repository-devstats=kubernetes/node-problem-detector --period-devstats=y --dryrun ---
-Running script : 03-26-2026 00:59:49
-Processed /private/tmp/affi_stats/kubernetes_node-problem-detector/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_node-problem-detector/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/node-problem-detector --repository-devstats=kubernetes/node-problem-detector --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:34:27
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_node-problem-detector/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_node-problem-detector/OWNERS_ALIASES
 Found 2 unique aliases
 Found 14 unique users
-........
+...
 
 
->>>>> Contributions from kubernetes/node-problem-detector devstats repo and kubernetes/node-problem-detector github repo : 4
+>>>>> Contributions from kubernetes/node-problem-detector devstats repo and kubernetes/node-problem-detector github repo : 3
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-hakman : 220 : 127 
-SergeyKanzhelev : 79 : 41 
-wangzhen127 : 54 : 46 
-mmiranda96 : 2 : 6 
+hakman : 275 : 142 
+wangzhen127 : 75 : 27 
+SergeyKanzhelev : 8 : 5 
 
 
->>>>> Missing Contributions in kubernetes/node-problem-detector (devstats == 0): 10
+>>>>> Missing Contributions in kubernetes/node-problem-detector (devstats == 0): 11
 Random-Liu
 andyxning
 dchen1107
 derekwaynecarr
 klueska
+mmiranda96
 mrunalp
 sjenning
 tallclair
@@ -30,5 +30,5 @@ yujuhong
 
 
 >>>>> Low reviews/approvals in kubernetes/node-problem-detector (GH pr comments <= 10 && devstats <=20): 1
-mmiranda96
+SergeyKanzhelev
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

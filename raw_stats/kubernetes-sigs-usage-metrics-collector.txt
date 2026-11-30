@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/usage-metrics-collector --repository-devstats=kubernetes-sigs/usage-metrics-collector --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:53:11
-Processed /private/tmp/affi_stats/kubernetes-sigs_usage-metrics-collector/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/usage-metrics-collector --repository-devstats=kubernetes-sigs/usage-metrics-collector --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:37:49
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_usage-metrics-collector/OWNERS
 Found 0 unique aliases
 Found 6 unique users
 

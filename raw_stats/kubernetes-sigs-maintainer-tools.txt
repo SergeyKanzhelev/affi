@@ -1,25 +1,28 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/maintainer-tools --repository-devstats=kubernetes-sigs/maintainer-tools --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:11:46
-Processed /private/tmp/affi_stats/kubernetes-sigs_maintainer-tools/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/maintainer-tools --repository-devstats=kubernetes-sigs/maintainer-tools --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:35:58
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_maintainer-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_maintainer-tools/skills/OWNERS
 Found 0 unique aliases
-Found 5 unique users
+Found 8 unique users
 ..
 
 
 >>>>> Contributions from kubernetes-sigs/maintainer-tools devstats repo and kubernetes-sigs/maintainer-tools github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-ameukam : 6 : 2 
-justinsb : 2 : 3 
+ameukam : 26 : 11 
+janetkuo : 1 : 1 
 
 
->>>>> Missing Contributions in kubernetes-sigs/maintainer-tools (devstats == 0): 3
+>>>>> Missing Contributions in kubernetes-sigs/maintainer-tools (devstats == 0): 6
+amy
 dims
 johnbelamaric
+justinsb
+kannon92
 thockin
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/maintainer-tools (GH pr comments <= 10 && devstats <=20): 2
-ameukam
-justinsb
+>>>>> Low reviews/approvals in kubernetes-sigs/maintainer-tools (GH pr comments <= 10 && devstats <=20): 1
+janetkuo
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

@@ -1,15 +1,15 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/metrics --repository-devstats=kubernetes/metrics --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:25:20
-Processed /private/tmp/affi_stats/kubernetes_metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_metrics/pkg/apis/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/metrics --repository-devstats=kubernetes/metrics --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:33:24
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_metrics/pkg/apis/OWNERS
 Found 0 unique aliases
 Found 4 unique users
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/metrics --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:25:20
-Processed /private/tmp/affi_stats/kubernetes_metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_metrics/pkg/apis/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/metrics --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:33:24
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_metrics/pkg/apis/OWNERS
 Found 0 unique aliases
 Found 4 unique users
 

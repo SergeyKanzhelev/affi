@@ -1,383 +1,399 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/k8s.io --repository-devstats=kubernetes/k8s.io --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:01:43
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/cert-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/codesearch/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/elekto/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/gcsweb/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/k8s-io/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/kubernetes-external-secrets/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/perfdash/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/publishing-bot/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/slack-infra/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/apps/triageparty-cli/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/artifacts/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/artifacts/manifests/k8s-staging-cri-tools/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/artifacts/manifests/k8s-staging-kops/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/artifacts/manifests/k8s-staging-provider-aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/artifacts/manifests/k8s-staging-provider-gcp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/audit/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/dns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/committee-code-of-conduct/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/committee-security-response/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/committee-steering/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-agentic-net/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-api-machinery/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-apps/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-architecture/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-auth/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-autoscaling/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-cli/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-cloud-provider/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-cluster-lifecycle/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-contributor-experience/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-etcd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-instrumentation/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-k8s-infra/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-multicluster/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-network/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-node/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-scalability/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-scheduling/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-security/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-storage/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-testing/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-ui/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/sig-windows/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-ai-conformance/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-ai-gateway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-ai-integration/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-batch/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-checkpoint-restore/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-data-protection/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-device-management/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-etcd-operator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-lts/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-node-lifecycle/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-policy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-serving/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/groups/wg-structured-logging/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/hack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/cloudformation/iam/cdn.packages.k8s.io/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/cloudformation/iam/eks-e2e-boskos/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/cdn.packages.k8s.io/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/iam/k8s-infra-prow/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/iam/k8s-infra-prow-canary/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/modules/eks-prow-iam/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/prow-build-cluster/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/aws/terraform/service-quotas/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/azure/terraform/capz/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/fastly/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/bash/backup_tools/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/bash/cip-auditor/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/bash/namespaces/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/bash/roles/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-gcp-gcve/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-ii-sandbox/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-oci-proxy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-oci-proxy-prod/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build-trusted/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build-trusted/prow-build-trusted/resources/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-sandbox-capg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/gcp/terraform/modules/oci-proxy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/infra/ibmcloud/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/kubernetes/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/kubernetes/ibm-ppc64le/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/kubernetes/ibm-s390x/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/policy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/charts/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-addon-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-agent-sandbox/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-agentic-net/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-apisnoop/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-artifact-promoter/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-autoscaling/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-aws-encryption-provider/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-bom/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-build-image/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-cloudstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-docker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-ibmcloud/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-ipam-ic/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-openstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-operator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-vsphere/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-gcp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-ibm/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-kind/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-pv-labeler/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-pv-vsphere/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-do/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-gcp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-helm/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-kubeadm/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-nested/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-coredns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cpa/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-csi-secrets-store/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-csi-vsphere/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-descheduler/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-driver-cpu/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-example-driver/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-e2e-test-images/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-etcd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-etcd-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-experimental/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-external-dns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gateway-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gateway-api-inference-extension/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-git-sync/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gmsa-webhook/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-headlamp/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-infra-tools/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-ingress-controller-conformance/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-ingress-nginx/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-jobset/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-karpenter-cluster-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kas-network-proxy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kops/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kro/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kube-state-metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kubebuilder/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kubernetes/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kueue/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kustomize/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kwok/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-lws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-mcp-lifecycle-operator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-metrics-server/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-minikube/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-networking/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-nfd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-node-readiness-controller/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-npd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-perf-tests/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-prometheus-adapter/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-provider-aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-provider-os/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-publishing-bot/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-releng/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sched-simulator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-scheduler-plugins/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-scl-image-builder/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-secrets-store-sync/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sig-auth/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sig-storage/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-slack-infra/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sp-operator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-storage-migrator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-tejolote/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-tg-exporter/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-wasm-scheduler/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-win-op-rdnss/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-zeitgeist/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_k8s.io/OWNERS_ALIASES
-Found 55 unique aliases
-Found 348 unique users
-...............................................................................................................................................................................................................................................................................................
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/k8s.io --repository-devstats=kubernetes/k8s.io --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:14:34
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/cert-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/codesearch/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/gcsweb/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/k8s-io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/kubernetes-external-secrets/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/perfdash/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/publishing-bot/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/slack-infra/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/apps/triageparty-cli/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/artifacts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/artifacts/manifests/k8s-staging-cri-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/artifacts/manifests/k8s-staging-kops/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/artifacts/manifests/k8s-staging-provider-aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/artifacts/manifests/k8s-staging-provider-gcp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/audit/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/dns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/committee-code-of-conduct/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/committee-security-response/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/committee-steering/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-agentic-net/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-api-machinery/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-apps/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-architecture/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-auth/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-autoscaling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-cli/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-cloud-provider/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-cluster-lifecycle/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-contributor-experience/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-etcd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-instrumentation/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-k8s-infra/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-multicluster/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-network/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-node/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-scalability/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-scheduling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-security/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-storage/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-testing/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-ui/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/sig-windows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-ai-conformance/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-ai-gateway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-ai-integration/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-batch/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-checkpoint-restore/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-data-protection/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-device-management/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-etcd-operator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-lts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-node-identity/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-node-lifecycle/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-policy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-serving/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-structured-logging/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-workload-aware-scheduling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/groups/wg-workload-conformance/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/hack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/cloudformation/iam/cdn.packages.k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/cloudformation/iam/eks-e2e-boskos/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/cdn.packages.k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/iam/k8s-infra-prow/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/iam/k8s-infra-prow-canary/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/modules/eks-prow-iam/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/prow-build-cluster/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/aws/terraform/service-quotas/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/azure/terraform/capz/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/fastly/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/bash/backup_tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/bash/cip-auditor/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/bash/namespaces/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/bash/roles/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-gcp-gcve/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-ii-sandbox/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-oci-proxy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-oci-proxy-prod/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build-trusted/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-prow-build-trusted/prow-build-trusted/resources/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/k8s-infra-sandbox-capg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/gcp/terraform/modules/oci-proxy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/infra/ibmcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/kubernetes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/kubernetes/gke-aaa/elekto/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/kubernetes/ibm-ppc64le/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/kubernetes/ibm-s390x/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/policy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/charts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-addon-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-agent-sandbox/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-agentic-net/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-apisnoop/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-artifact-promoter/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-autoscaling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-aws-encryption-provider/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-bom/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-build-image/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-cloudstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-docker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-ibmcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-ipam-ic/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-openstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-operator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-capi-vsphere/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-gcp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-ibm/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-provider-kind/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-pv-labeler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cloud-pv-vsphere/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-do/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-gcp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-helm/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-kubeadm/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-api-nested/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cluster-inventory-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-coredns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-cpa/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-csi-secrets-store/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-csi-vsphere/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-descheduler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-driver-cpu/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-driver-google/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-driver-nvidia/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-dra-example-driver/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-e2e-test-images/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-etcd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-etcd-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-experimental/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-external-dns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gateway-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gateway-api-inference-extension/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-git-sync/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-gmsa-webhook/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-headlamp/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-infra-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-ingress-controller-conformance/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-ingress-nginx/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-jobset/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-karpenter-cluster-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kas-network-proxy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kops/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kro/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kube-state-metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kubebuilder/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kubernetes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kueue/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kustomize/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-kwok/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-lws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-mcp-lifecycle-operator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-metrics-server/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-minikube/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-model-serving-signals/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-networking/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-nfd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-node-readiness-controller/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-npd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-perf-tests/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-prometheus-adapter/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-provider-aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-provider-os/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-publishing-bot/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-releng/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-resource-state-metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sched-simulator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-scheduler-plugins/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-scl-image-builder/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-secrets-store-sync/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sig-auth/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sig-storage/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-slack-infra/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-sp-operator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-tejolote/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-tg-exporter/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-wasm-scheduler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-win-op-rdnss/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/registry.k8s.io/images/k8s-staging-zeitgeist/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_k8s.io/OWNERS_ALIASES
+Found 58 unique aliases
+Found 367 unique users
+...........................................................................................................................................................................................................................................................................................................
 
 
->>>>> Contributions from kubernetes/k8s.io devstats repo and kubernetes/k8s.io github repo : 170
+>>>>> Contributions from kubernetes/k8s.io devstats repo and kubernetes/k8s.io github repo : 175
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-ameukam : 233 : 139 
-upodroid : 199 : 118 
-hakman : 101 : 94 
-tenzen-y : 124 : 63 
-sbueringer : 56 : 57 
-BenTheElder : 187 : 46 
-mboersma : 126 : 74 
-xmudrii : 86 : 92 
-mkumatag : 51 : 52 
-mimowo : 83 : 39 
-cpanato : 80 : 149 
-dims : 51 : 51 
-bentheelder(BenTheElder) : 187 : 46 
-Gacko : 77 : 29 
-kannon92 : 49 : 10 
-puerco : 11 : 16 
-zhanggbj : 13 : 9 
-xing-yang : 16 : 18 
-willie-yao : 15 : 14 
-jsturtevant : 7 : 106 
-Prajyot-Parab : 43 : 23 
-Priyankasaggu11929 : 22 : 20 
-justinsb : 22 : 15 
-jackfrancis : 21 : 31 
-Verolop : 12 : 26 
-Vyom-Yadav : 19 : 4 
-torredil : 10 : 17 
-a-hilaly : 11 : 16 
-strongjz : 46 : 79 
-Amulyam24 : 14 : 10 
-ahg-g : 13 : 14 
-ahrtr : 48 : 74 
-kerthcet : 30 : 8 
-kfswain : 21 : 19 
-ConnorJC3 : 15 : 15 
-aojea : 30 : 33 
-serathius : 13 : 6 
-fabriziopandini : 31 : 44 
-saschagrunert : 43 : 113 
-marosset : 12 : 5 
-Huang-Wei : 6 : 18 
-medyagh : 19 : 33 
-cartermckinnon : 19 : 11 
-nawazkh : 15 : 6 
-jeremyrickard : 20 : 22 
-lentzi90 : 18 : 17 
-dipesh-rawat : 15 : 8 
-chrischdi : 40 : 25 
-neolit123 : 27 : 11 
-nirrozenbaum : 11 : 11 
-damdo : 10 : 16 
-pacoxu : 19 : 124 
-richardcase : 9 : 12 
-Rajalakshmi-Girish : 9 : 8 
-alexander-demicev : 10 : 8 
-furkatgofurov7 : 10 : 9 
-nojnhuh : 10 : 10 
-silvery1622 : 7 : 7 
-rifelpet : 6 : 13 
-ElijahQuinones : 7 : 9 
-towca : 6 : 9 
-gabesaba : 5 : 6 
-comradeprogrammer(ComradeProgrammer) : 6 : 5 
-AverageMarcus : 5 : 7 
-AndrewSirenko : 7 : 6 
-palnabarun : 8 : 5 
-mcbenjemaa : 6 : 4 
-gjtempleton : 5 : 5 
-enj : 5 : 9 
-ajaysundark : 10 : 6 
-katcosgrove : 7 : 6 
-salasberryfin : 5 : 11 
-adrianmoisey : 5 : 6 
-elmiko : 10 : 6 
-ingvagabund : 5 : 4 
-divyenpatel : 5 : 4 
-ritazh : 4 : 3 
-raffo(Raffo) : 3 : 3 
-joaquimrocha : 3 : 1 
-johnbelamaric : 1 : 3 
-JAORMX : 2 : 18 
-janetkuo : 6 : 2 
-justaugustus : 4 : 5 
-jakobmoellerdev : 6 : 1 
-ivankatliarchuk : 1 : 9 
-humblec : 4 : 4 
-kayrus : 1 : 6 
-Danil-Grigorev : 3 : 5 
-haircommander : 3 : 6 
-knabben : 1 : 6 
-fmuyassarov : 2 : 3 
-emilienm(EmilienM) : 4 : 11 
-x13n : 1 : 7 
-wojtek-t : 2 : 3 
-liorlieberman(LiorLieberman) : 3 : 3 
-dulek : 1 : 4 
-marquiz : 3 : 6 
-LiorLieberman : 3 : 3 
-mattcary : 4 : 1 
-varshaprasad96 : 1 : 3 
-DanielXiao : 3 : 4 
-SergeyKanzhelev : 3 : 8 
-drew-viles : 3 : 6 
-michelle192837 : 2 : 4 
-DamianSawicki : 7 : 2 
-YifeiZhuang : 3 : 4 
-thockin : 8 : 3 
-ArangoGutierrez : 1 : 18 
-tao12345666333 : 2 : 28 
-mrueg : 4 : 21 
-msau42 : 2 : 5 
-szuecs : 1 : 6 
-dom4ha : 4 : 2 
-Edwinhr716 : 3 : 3 
-dgrisonnet : 3 : 2 
-david-martin : 2 : 9 
-nrb : 3 : 5 
-danehans : 4 : 10 
-a7i : 4 : 4 
-stp-ip : 4 : 7 
-pravk03 : 14 : 3 
-cheftako : 3 : 3 
-ccojocar : 1 : 5 
-jbpratt : 4 : 1 
-randomvariable : 2 : 5 
-rexagod : 4 : 4 
-stmcginnis : 2 : 59 
-cblecker : 2 : 18 
-soltysh : 2 : 18 
-bnallapeta : 2 : 9 
-robscott : 4 : 8 
-smoshiur1237 : 4 : 7 
-GenPage : 2 : 6 
-Fedosin : 3 : 3 
-sanposhiho : 2 : 4 
-atiratree : 3 : 1 
-ardaguclu : 3 : 4 
-aramase : 6 : 3 
-kwiesmueller : 1 : 2 
-schrej : 1 : 0 
-rthallisey : 1 : 1 
-siyuanfoundation : 2 : 1 
-rst0git : 1 : 1 
-bridgetkromhout : 1 : 0 
-reylejano : 1 : 1 
-pohly : 1 : 1 
-mloiseleur : 2 : 1 
-sunnylovestiramisu : 2 : 2 
-natherz97 : 1 : 0 
-tallclair : 1 : 1 
-mrhohn(MrHohn) : 1 : 0 
-mrbobbytables : 1 : 1 
-shyamjvs : 1 : 1 
-MrHohn : 1 : 0 
-chenlin07 : 1 : 2 
-koba1t : 2 : 1 
-matthchr : 1 : 0 
-viktoriaas : 1 : 1 
-vishesh92 : 2 : 0 
-wangzhen127 : 1 : 1 
-wenjiaswe : 2 : 1 
-marseel : 1 : 2 
-liggitt : 1 : 2 
+saschagrunert : 140 : 239 
+hakman : 115 : 186 
+mboersma : 38 : 46 
+dims : 33 : 154 
+xmudrii : 80 : 130 
+ameukam : 71 : 515 
+upodroid : 348 : 238 
+cpanato : 53 : 239 
+sbueringer : 39 : 60 
+fabriziopandini : 32 : 47 
+puerco : 25 : 43 
+tenzen-y : 108 : 38 
+mbobrovskyi : 154 : 35 
+aojea : 33 : 37 
+ElijahQuinones : 32 : 19 
+mimowo : 27 : 34 
+palnabarun : 51 : 33 
+Priyankasaggu11929 : 23 : 17 
+richardcase : 14 : 30 
+Singularity23x0 : 47 : 15 
+Verolop : 17 : 34 
+bentheelder(BenTheElder) : 23 : 82 
+Prajyot-Parab : 30 : 16 
+kahirokunn : 21 : 20 
+lentzi90 : 20 : 22 
+rikatz : 17 : 19 
+jackfrancis : 21 : 33 
+ivanvc : 14 : 88 
+BenTheElder : 23 : 82 
+ConnorJC3 : 17 : 22 
+torredil : 22 : 21 
+willie-yao : 14 : 178 
+xing-yang : 20 : 26 
+ahrtr : 12 : 19 
+thockin : 11 : 16 
+smoshiur1237 : 10 : 13 
+katcosgrove : 9 : 15 
+GenPage : 10 : 11 
+dipesh-rawat : 11 : 12 
+michelle192837 : 13 : 8 
+medyagh : 10 : 21 
+ajaysundark : 12 : 9 
+shivamerla : 12 : 9 
+salasberryfin : 8 : 18 
+nirrozenbaum : 20 : 11 
+a-hilaly : 11 : 11 
+jakobmoellerdev : 9 : 11 
+schrej : 12 : 7 
+damdo : 9 : 23 
+Rajalakshmi-Girish : 13 : 7 
+ahg-g : 8 : 14 
+pravk03 : 8 : 7 
+nojnhuh : 8 : 13 
+divyenpatel : 7 : 10 
+zhanggbj : 8 : 10 
+cheftako : 6 : 6 
+mrueg : 1 : 30 
+elmiko : 3 : 9 
+enj : 5 : 13 
+deepakkinni : 2 : 8 
+fedebongio : 2 : 0 
+ffromani : 1 : 3 
+fmuyassarov : 3 : 5 
+fsmunoz : 1 : 5 
+furkatgofurov7 : 6 : 5 
+gnufied : 4 : 3 
+guicassolato : 1 : 2 
+haircommander : 3 : 5 
+david-martin : 2 : 7 
+hdp617 : 5 : 8 
+helayoty : 4 : 2 
+humblec : 2 : 3 
+ivankatliarchuk : 1 : 2 
+danwinship : 2 : 6 
+danehans : 3 : 12 
+comradeprogrammer(ComradeProgrammer) : 4 : 4 
+janetkuo : 26 : 2 
+jbartosik : 2 : 1 
+jberkus : 3 : 6 
+jbpratt : 5 : 12 
+jefftree(Jefftree) : 5 : 8 
+jeremyrickard : 4 : 16 
+joaquimrocha : 2 : 3 
+jsafrane : 9 : 3 
+justaugustus : 5 : 15 
+justinsb : 4 : 22 
+chrischdi : 2 : 7 
+kannon92 : 3 : 9 
+chenlin07 : 3 : 5 
+kayrus : 1 : 4 
+kfswain : 5 : 8 
+koba1t : 3 : 1 
+Amulyam24 : 2 : 8 
+liggitt : 2 : 3 
+liorlieberman(LiorLieberman) : 3 : 5 
+mandre : 2 : 3 
+marosset : 2 : 3 
+marquiz : 1 : 0 
+marseel : 2 : 2 
+mattcary : 9 : 2 
+matzew : 2 : 5 
+cblecker : 1 : 324 
+bridgetkromhout : 2 : 3 
+mcbenjemaa : 3 : 3 
+bowei : 3 : 4 
+micahhausler : 1 : 12 
+bnallapeta : 5 : 14 
+mikebrow : 2 : 1 
+mikeshng : 2 : 6 
+bhope : 2 : 4 
+mkumatag : 5 : 26 
+mloiseleur : 4 : 3 
+mortent : 3 : 4 
+mrhohn(MrHohn) : 1 : 1 
+dgrisonnet : 1 : 7 
+natherz97 : 2 : 0 
+neolit123 : 1 : 4 
+barney-s : 4 : 5 
+aravindhp : 4 : 3 
+nrb : 1 : 6 
+omerap12 : 7 : 6 
+pacoxu : 4 : 69 
+aramase : 3 : 8 
+andreyvelich : 1 : 4 
 prezha : 1 : 1 
-Karthik-K-N : 1 : 0 
-AndiDog : 1 : 0 
-yadvr : 1 : 2 
-yussufsh : 1 : 2 
-zetaab : 2 : 1 
-jsafrane : 1 : 2 
+alexander-demicev : 7 : 6 
+raffo(Raffo) : 4 : 1 
+rexagod : 4 : 6 
+richabanker : 1 : 1 
+adrianmoisey : 9 : 5 
+rifelpet : 6 : 21 
+aditya-shantanu : 6 : 12 
+ritazh : 1 : 4 
+robscott : 3 : 4 
+rst0git : 1 : 1 
+a7i : 3 : 3 
+YifeiZhuang : 2 : 4 
+Vyom-Yadav : 1 : 3 
+SergeyKanzhelev : 3 : 11 
+serathius : 2 : 2 
+shaneutt : 1 : 2 
+MrHohn : 1 : 1 
+shu-mutou : 7 : 1 
+silvery1622 : 5 : 5 
+skitt : 2 : 4 
+LiorLieberman : 3 : 5 
+soltysh : 3 : 42 
+stephenfin : 3 : 7 
+stlaz : 4 : 1 
+stmcginnis : 1 : 64 
+stp-ip : 2 : 5 
+strongjz : 4 : 17 
+sunnylovestiramisu : 5 : 3 
+tabbysable : 2 : 5 
+tao12345666333 : 1 : 35 
+Huang-Wei : 1 : 1 
+Fedosin : 2 : 2 
+Edwinhr716 : 5 : 2 
+towca : 1 : 5 
+troychiu : 9 : 4 
+Danil-Grigorev : 1 : 1 
+vicentefb : 5 : 9 
+vishesh92 : 1 : 0 
+DanielXiao : 2 : 4 
+wojtek-t : 5 : 10 
+wzshiming : 1 : 83 
+x13n : 3 : 8 
+DamianSawicki : 1 : 1 
+AverageMarcus : 1 : 4 
+yadvr : 1 : 1 
+yankay : 6 : 3 
+yussufsh : 6 : 8 
+zetaab : 4 : 2 
+ArangoGutierrez : 5 : 20 
+zvonkok : 1 : 5 
 
 
->>>>> Missing Contributions in kubernetes/k8s.io (devstats == 0): 178
+>>>>> Missing Contributions in kubernetes/k8s.io (devstats == 0): 192
 196Ikuchil
 AnaMMedina21
+AndiDog
+AndrewSirenko
 BobyMCbobs
 CatherineF-dev
 CecileRobertMichon
 Fei-Guo
 IanColdwater
+JAORMX
 Jeffwan
 JimBugwadia
 JoelSpeed
 Jont828
+Karthik-K-N
 Katharine
 LogicalShark
 M00nF1sh
@@ -389,81 +405,82 @@ SandeepPissay
 XudongLiuHarold
 abgworrall
 adrianreber
+ahmedtd
 aledbf
 ambiknai
+amy
 andrewsykim
 andyxning
 anfernee
 arahamad
-aravindhp
-barney-s
+ardaguclu
+atiratree
 bart0sh
 bartsmykla
 bigdarkclown
 bobymcbobs
-bowei
 brancz
 bskiba
 byako
-caesarxuchao
 cailyn-codes
 camilamacedo86
 cantbewong
+cartermckinnon
+ccojocar
 charleszheng44
 chrisohaver
 christopherhein
 chuckha
 cjcullen
-cjwagner
 claudiubelu
 craiglpeters
+creydr
 damemi
 danielvegamyhre
-danwinship
 dashpole
 davidewatson
 davidjumani
 dchen1107
 deads2k
-deepakkinni
 dekkagaijin
 denkensk
 derekwaynecarr
 detiber
 divya-mohan0209
 dlipovetsky
+dom4ha
+drew-viles
+dulek
 eddiezane
 elezar
+emilienm
 endocrimes
 enxebre
-fedebongio
 feiskyer
-ffromani
 floreks
 frapposelli
 gab-satchi
-gracenng
-hdp617
 hh
+ingvagabund
 intUnderflow
 jaypipes
-jbartosik
-jberkus
-jefftree
 jeremyot
 jhrozek
 jichenjc
 jimdaga
 jingyih
 jkh52
+jmdeal
 jmhbnz
 joelsmith
 joelspeed
-johngmyers
+johnbelamaric
 jpbetz
+jsturtevant
 kad
 kaslin
 keithmattix
+kerthcet
 kflynn
 kgolab
 khenidak
@@ -471,72 +488,82 @@ killianmuldoon
 kkeshavamurthy
 kl52752
 klueska
+knabben
 knelasevero
 knverey
 kow3ns
 krzysied
+kwiesmueller
 kwilczynski
 logicalhan
 lubronzhan
 maciaszczykm
 maciekpytel
 macsko
-mandre
+matthchr
 maxcao13
 mengjiao-liu
 mengqiy
 mfahlandt
-micahhausler
-mikebrow
 mikezappa87
 mm4tt
 mmiranda96
 mpuckett159
+mrbobbytables
 mrunalp
+msau42
 munnerz
 mwielgus
 nan-yu
 natalisucks
+nawazkh
 nckturner
 nikhita
+nirs
 olemarkus
+pfeifferj
 pkprzekwas
+pohly
 poonam-lamba
 prksu
 pwittrock
 rajansandeep
-richabanker
-roycaihw
+randomvariable
+rata
+reylejano
+rthallisey
 rushmash91
 s-urbaniak
 saad-ali
 salaxander
-shaneutt
-shu-mutou
-skitt
+sanposhiho
+shyamjvs
+siyuanfoundation
 sniok
 spiffxp
 spowelljr
 spzala
 srm09
-stephenfin
 sttts
 sudermanjr
-tabbysable
+szuecs
+tallclair
 tengqm
 terrytangyuan
 test-infra-oncall
 timoreimann
 timothysc
+varshaprasad96
+varunrsekar
 vinayakankugoyal
 vincepri
 vteratipally
+wangzhen127
 weizhouapache
+wenjiaswe
 wongma7
-wzshiming
 xdu31
 xlgao-zju
-xmcqueen
 xueweiz
 xunzhuo
 yastij
@@ -544,122 +571,113 @@ yibozhuang
 youngnick
 yujuhong
 yuxiangqian
-zvonkok
 
 
->>>>> Low reviews/approvals in kubernetes/k8s.io (GH pr comments <= 10 && devstats <=20): 114
+>>>>> Low reviews/approvals in kubernetes/k8s.io (GH pr comments <= 10 && devstats <=20): 106
 Amulyam24
-AndiDog
-AndrewSirenko
 AverageMarcus
 DamianSawicki
 DanielXiao
 Danil-Grigorev
 Edwinhr716
-ElijahQuinones
 Fedosin
-GenPage
-Karthik-K-N
+Huang-Wei
 LiorLieberman
 MrHohn
 Rajalakshmi-Girish
-SergeyKanzhelev
 Vyom-Yadav
 YifeiZhuang
 a7i
 adrianmoisey
 ajaysundark
 alexander-demicev
+andreyvelich
 aramase
-ardaguclu
-atiratree
-bnallapeta
+aravindhp
+barney-s
+bhope
+bowei
 bridgetkromhout
-ccojocar
 cheftako
 chenlin07
+chrischdi
 comradeprogrammer
-danehans
+danwinship
 david-martin
+deepakkinni
 dgrisonnet
-dipesh-rawat
 divyenpatel
-dom4ha
-drew-viles
-dulek
 elmiko
-enj
+fedebongio
+ffromani
 fmuyassarov
+fsmunoz
 furkatgofurov7
-gabesaba
-gjtempleton
+gnufied
+guicassolato
 haircommander
+hdp617
+helayoty
 humblec
-ingvagabund
 ivankatliarchuk
-jakobmoellerdev
-janetkuo
-jbpratt
+jbartosik
+jberkus
+jefftree
 joaquimrocha
-johnbelamaric
 jsafrane
-justaugustus
-katcosgrove
+kannon92
 kayrus
-knabben
+kfswain
 koba1t
-kwiesmueller
 liggitt
 liorlieberman
+mandre
 marosset
 marquiz
 marseel
 mattcary
-matthchr
+matzew
 mcbenjemaa
 michelle192837
+mikebrow
+mikeshng
 mloiseleur
-mrbobbytables
+mortent
 mrhohn
-msau42
 natherz97
-nawazkh
-nojnhuh
+neolit123
 nrb
-palnabarun
-pohly
+omerap12
 pravk03
 prezha
 raffo
-randomvariable
 rexagod
-reylejano
+richabanker
 ritazh
 robscott
 rst0git
-rthallisey
-sanposhiho
 schrej
 serathius
-shyamjvs
+shaneutt
+shivamerla
+shu-mutou
 silvery1622
-siyuanfoundation
-smoshiur1237
+skitt
+stephenfin
+stlaz
 stp-ip
 sunnylovestiramisu
-szuecs
-tallclair
-thockin
+tabbysable
 towca
-varshaprasad96
-viktoriaas
+troychiu
+vicentefb
 vishesh92
-wangzhen127
-wenjiaswe
 wojtek-t
 x13n
 yadvr
+yankay
 yussufsh
 zetaab
 zhanggbj
+zvonkok
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

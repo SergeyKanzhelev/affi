@@ -1,32 +1,27 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/cri-api --repository-devstats=kubernetes/cri-api --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:51:27
-Processed /private/tmp/affi_stats/kubernetes_cri-api/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/cri-api --repository-devstats=kubernetes/cri-api --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:02:46
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cri-api/OWNERS
 Found 0 unique aliases
 Found 8 unique users
-
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/cri-api --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:51:27
-Processed /private/tmp/affi_stats/kubernetes_cri-api/OWNERS
-Found 0 unique aliases
-Found 8 unique users
-..
+.
 
 
->>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes/cri-api github repo : 2
+>>>>> Contributions from kubernetes/cri-api devstats repo and kubernetes/cri-api github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-dims : 1344 : 0 
-feiskyer : 1 : 18 
+dims : 7 : 1 
 
 
->>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 6
+>>>>> Missing Contributions in kubernetes/cri-api (devstats == 0): 7
 api-approvers
 dep-approvers
 dep-reviewers
+feiskyer
 sig-node-approvers
 sig-node-cri-approvers
 sig-node-reviewers
 
 
->>>>> Low reviews/approvals in kubernetes/cri-api (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes/cri-api (GH pr comments <= 10 && devstats <=20): 1
+dims
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

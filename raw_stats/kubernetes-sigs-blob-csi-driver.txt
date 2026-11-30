@@ -1,22 +1,21 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/blob-csi-driver --repository-devstats=kubernetes-sigs/blob-csi-driver --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:21:00
-Processed /private/tmp/affi_stats/kubernetes-sigs_blob-csi-driver/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/blob-csi-driver --repository-devstats=kubernetes-sigs/blob-csi-driver --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:52:51
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_blob-csi-driver/OWNERS
 Found 0 unique aliases
 Found 3 unique users
-..
+.
 
 
->>>>> Contributions from kubernetes-sigs/blob-csi-driver devstats repo and kubernetes-sigs/blob-csi-driver github repo : 2
+>>>>> Contributions from kubernetes-sigs/blob-csi-driver devstats repo and kubernetes-sigs/blob-csi-driver github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-andyzhangx : 802 : 270 
-cvvz : 5 : 2 
+andyzhangx : 696 : 243 
 
 
->>>>> Missing Contributions in kubernetes-sigs/blob-csi-driver (devstats == 0): 1
+>>>>> Missing Contributions in kubernetes-sigs/blob-csi-driver (devstats == 0): 2
+cvvz
 feiskyer
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/blob-csi-driver (GH pr comments <= 10 && devstats <=20): 1
-cvvz
+>>>>> Low reviews/approvals in kubernetes-sigs/blob-csi-driver (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

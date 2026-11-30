@@ -1,22 +1,22 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/krew --repository-devstats=kubernetes-sigs/krew --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:10:32
-Processed /private/tmp/affi_stats/kubernetes-sigs_krew/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_krew/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/krew --repository-devstats=kubernetes-sigs/krew --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:29:16
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_krew/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_krew/OWNERS_ALIASES
 Found 1 unique aliases
 Found 4 unique users
-.
+..
 
 
->>>>> Contributions from kubernetes-sigs/krew devstats repo and kubernetes-sigs/krew github repo : 1
+>>>>> Contributions from kubernetes-sigs/krew devstats repo and kubernetes-sigs/krew github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-ahmetb : 18 : 31 
+ahmetb : 21 : 22 
+soltysh : 12 : 41 
 
 
->>>>> Missing Contributions in kubernetes-sigs/krew (devstats == 0): 3
+>>>>> Missing Contributions in kubernetes-sigs/krew (devstats == 0): 2
 chriskim06
 corneliusweig
-soltysh
 
 
 >>>>> Low reviews/approvals in kubernetes-sigs/krew (GH pr comments <= 10 && devstats <=20): 0

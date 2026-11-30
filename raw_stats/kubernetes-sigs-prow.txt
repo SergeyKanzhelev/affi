@@ -1,90 +1,91 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/prow --repository-devstats=kubernetes-sigs/prow --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:47:42
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/branchprotector/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/checkconfig/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/clonerefs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/config-bootstrapper/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/crier/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/deck/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/entrypoint/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/external-plugins/cherrypicker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/gangway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/gcsupload/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/generic-autobumper/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/gerrit/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/ghproxy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/hmac/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/hook/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/horologium/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/initupload/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/jenkins-operator/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/mkpod/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/moonraker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/peribolos/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/prow-controller-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/sidecar/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/sinker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/status-reconciler/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/sub/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/cmd/tide/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/bugzilla/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/clonerefs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/crier/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/deck/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/entrypoint/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/gangway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/gcsupload/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/genyaml/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/gerrit/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/hook/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/initupload/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/jenkins/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/jira/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/moonraker/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plank/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plugins/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plugins/bugzilla/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plugins/cherrypickapproved/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plugins/jira/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/plugins/testfreeze/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/pod-utils/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/pubsub/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/sidecar/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/spyglass/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/statusreconciler/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/pkg/tide/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/site/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_prow/test/integration/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/prow --repository-devstats=kubernetes-sigs/prow --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:41:11
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/branchprotector/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/checkconfig/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/clonerefs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/config-bootstrapper/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/crier/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/deck/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/entrypoint/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/external-plugins/cherrypicker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/gangway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/gcsupload/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/generic-autobumper/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/gerrit/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/ghproxy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/hmac/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/hook/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/horologium/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/initupload/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/jenkins-operator/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/mkpod/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/moonraker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/peribolos/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/prow-controller-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/sidecar/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/sinker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/status-reconciler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/sub/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/cmd/tide/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/bugzilla/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/clonerefs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/crier/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/deck/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/entrypoint/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/gangway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/gcsupload/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/genyaml/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/gerrit/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/hook/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/initupload/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/jenkins/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/jira/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/moonraker/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plank/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plugins/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plugins/bugzilla/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plugins/cherrypickapproved/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plugins/jira/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/plugins/testfreeze/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/pod-utils/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/pubsub/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/sidecar/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/spyglass/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/statusreconciler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/pkg/tide/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/site/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_prow/test/integration/OWNERS
 Found 0 unique aliases
-Found 24 unique users
-..............
+Found 25 unique users
+.........................
 
 
->>>>> Contributions from kubernetes-sigs/prow devstats repo and kubernetes-sigs/prow github repo : 12
+>>>>> Contributions from kubernetes-sigs/prow devstats repo and kubernetes-sigs/prow github repo : 18
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-petr-muller : 204 : 88 
-matthyx : 22 : 31 
-saschagrunert : 12 : 31 
-droslean : 11 : 21 
-AlexNPavel : 7 : 5 
-cblecker : 4 : 18 
-smg247 : 30 : 18 
-jmguzik : 7 : 3 
-krzyzacy : 5 : 3 
-stevekuznetsov : 8 : 3 
-michelle192837 : 6 : 2 
+petr-muller : 478 : 230 
+cblecker : 271 : 382 
+smg247 : 30 : 19 
+saschagrunert : 12 : 98 
+Prucek : 136 : 76 
+matthyx : 26 : 30 
+droslean : 14 : 16 
+jmguzik : 9 : 7 
+michelle192837 : 9 : 3 
+alvaroaleman : 2 : 2 
+Verolop : 1 : 1 
+krzyzacy : 1 : 1 
+cjwagner : 1 : 1 
+chases2 : 1 : 1 
+AlexNPavel : 1 : 4 
+stevekuznetsov : 2 : 1 
 Priyankasaggu11929 : 1 : 0 
+MadhavJivrajani : 1 : 0 
 
 
->>>>> Missing Contributions in kubernetes-sigs/prow (devstats == 0): 12
-MadhavJivrajani
-Verolop
-alvaroaleman
-chases2
-cjwagner
+>>>>> Missing Contributions in kubernetes-sigs/prow (devstats == 0): 7
 cpanato
 jeremyrickard
 justaugustus
@@ -94,9 +95,14 @@ puerco
 xmudrii
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/prow (GH pr comments <= 10 && devstats <=20): 6
+>>>>> Low reviews/approvals in kubernetes-sigs/prow (GH pr comments <= 10 && devstats <=20): 11
 AlexNPavel
+MadhavJivrajani
 Priyankasaggu11929
+Verolop
+alvaroaleman
+chases2
+cjwagner
 jmguzik
 krzyzacy
 michelle192837

@@ -1,0 +1,43 @@
+
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/nfs-subdir-external-provisioner --repository-devstats=kubernetes-sigs/nfs-subdir-external-provisioner --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:33:48
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_nfs-subdir-external-provisioner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_nfs-subdir-external-provisioner/release-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_nfs-subdir-external-provisioner/OWNERS_ALIASES
+Found 2 unique aliases
+Found 20 unique users
+...
+
+
+>>>>> Contributions from kubernetes-sigs/nfs-subdir-external-provisioner devstats repo and kubernetes-sigs/nfs-subdir-external-provisioner github repo : 3
+>>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+humblec : 2 : 2 
+jsafrane : 1 : 0 
+wongma7 : 1 : 2 
+
+
+>>>>> Missing Contributions in kubernetes-sigs/nfs-subdir-external-provisioner (devstats == 0): 17
+RaunakShah
+andyzhangx
+ashishranjan738
+carlory
+ggriffiths
+gnufied
+j-griffith
+jackielii
+jingxu97
+kmova
+mauriciopoppe
+msau42
+pohly
+saad-ali
+sunnylovestiramisu
+xing-yang
+yonatankahana
+
+
+>>>>> Low reviews/approvals in kubernetes-sigs/nfs-subdir-external-provisioner (GH pr comments <= 10 && devstats <=20): 3
+humblec
+jsafrane
+wongma7
+--dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

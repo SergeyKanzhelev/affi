@@ -1,24 +1,25 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/mount-utils --repository-devstats=kubernetes/mount-utils --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:53:07
-Processed /private/tmp/affi_stats/kubernetes_mount-utils/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/mount-utils --repository-devstats=kubernetes/mount-utils --period-devstats=y --dryrun ---
+Running script : 11-26-2026 19:33:41
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_mount-utils/OWNERS
 Found 0 unique aliases
 Found 6 unique users
+........
 
 
-
->>>>> Contributions from kubernetes/mount-utils devstats repo and kubernetes/mount-utils github repo : 0
+>>>>> Contributions from kubernetes/mount-utils devstats repo and kubernetes/mount-utils github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+gnufied : 1 : 0 
 
 
->>>>> Missing Contributions in kubernetes/mount-utils (devstats == 0): 6
+>>>>> Missing Contributions in kubernetes/mount-utils (devstats == 0): 5
 andyzhangx
-gnufied
 jingxu97
 jsafrane
 msau42
 saad-ali
 
 
->>>>> Low reviews/approvals in kubernetes/mount-utils (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes/mount-utils (GH pr comments <= 10 && devstats <=20): 1
+gnufied
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

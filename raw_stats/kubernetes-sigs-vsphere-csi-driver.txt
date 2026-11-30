@@ -1,31 +1,30 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/vsphere-csi-driver --repository-devstats=kubernetes-sigs/vsphere-csi-driver --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:23:44
-Processed /private/tmp/affi_stats/kubernetes-sigs_vsphere-csi-driver/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_vsphere-csi-driver/tests/e2e/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/vsphere-csi-driver --repository-devstats=kubernetes-sigs/vsphere-csi-driver --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:38:02
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_vsphere-csi-driver/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_vsphere-csi-driver/tests/e2e/OWNERS
 Found 0 unique aliases
 Found 11 unique users
-.............
+................
 
 
->>>>> Contributions from kubernetes-sigs/vsphere-csi-driver devstats repo and kubernetes-sigs/vsphere-csi-driver github repo : 9
+>>>>> Contributions from kubernetes-sigs/vsphere-csi-driver devstats repo and kubernetes-sigs/vsphere-csi-driver github repo : 11
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-deepakkinni : 943 : 237 
-divyenpatel : 437 : 190 
-kavyashree-r : 256 : 132 
-chethanv28 : 164 : 107 
-sipriyaa : 337 : 92 
-akankshapanse : 142 : 69 
-kolluria : 229 : 51 
-xing-yang : 104 : 54 
-gnufied : 2 : 2 
+deepakkinni : 1711 : 359 
+divyenpatel : 368 : 159 
+chethanv28 : 201 : 143 
+skogta : 319 : 80 
+xing-yang : 314 : 168 
+akankshapanse : 150 : 59 
+kolluria : 141 : 47 
+vdkotkar : 106 : 65 
+kavyashree-r : 40 : 30 
+sipriyaa : 36 : 34 
+gnufied : 27 : 1 
 
 
->>>>> Missing Contributions in kubernetes-sigs/vsphere-csi-driver (devstats == 0): 2
-RaunakShah
-gohilankit
+>>>>> Missing Contributions in kubernetes-sigs/vsphere-csi-driver (devstats == 0): 0
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/vsphere-csi-driver (GH pr comments <= 10 && devstats <=20): 1
-gnufied
+>>>>> Low reviews/approvals in kubernetes-sigs/vsphere-csi-driver (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

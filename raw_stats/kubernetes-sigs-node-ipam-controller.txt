@@ -1,21 +1,22 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/node-ipam-controller --repository-devstats=kubernetes-sigs/node-ipam-controller --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:00:58
-Processed /private/tmp/affi_stats/kubernetes-sigs_node-ipam-controller/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_node-ipam-controller/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/node-ipam-controller --repository-devstats=kubernetes-sigs/node-ipam-controller --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:39:08
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_node-ipam-controller/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_node-ipam-controller/OWNERS_ALIASES
 Found 1 unique aliases
-Found 8 unique users
+Found 9 unique users
 ...
 
 
 >>>>> Contributions from kubernetes-sigs/node-ipam-controller devstats repo and kubernetes-sigs/node-ipam-controller github repo : 3
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-mneverov : 39 : 23 
-aojea : 13 : 15 
-ameukam : 2 : 3 
+mneverov : 107 : 59 
+stmcginnis : 41 : 105 
+aojea : 20 : 23 
 
 
->>>>> Missing Contributions in kubernetes-sigs/node-ipam-controller (devstats == 0): 5
+>>>>> Missing Contributions in kubernetes-sigs/node-ipam-controller (devstats == 0): 6
+ameukam
 danwinship
 mikezappa87
 sarveshr7
@@ -23,6 +24,5 @@ shaneutt
 thockin
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/node-ipam-controller (GH pr comments <= 10 && devstats <=20): 1
-ameukam
+>>>>> Low reviews/approvals in kubernetes-sigs/node-ipam-controller (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

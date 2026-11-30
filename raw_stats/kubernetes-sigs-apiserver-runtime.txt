@@ -1,8 +1,8 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/apiserver-runtime --repository-devstats=kubernetes-sigs/apiserver-runtime --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:38:05
-Processed /private/tmp/affi_stats/kubernetes-sigs_apiserver-runtime/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_apiserver-runtime/internal/sample-apiserver/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/apiserver-runtime --repository-devstats=kubernetes-sigs/apiserver-runtime --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:49:19
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_apiserver-runtime/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_apiserver-runtime/internal/sample-apiserver/OWNERS
 Found 0 unique aliases
 Found 9 unique users
 

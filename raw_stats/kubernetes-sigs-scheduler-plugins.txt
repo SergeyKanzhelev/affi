@@ -1,30 +1,28 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/scheduler-plugins --repository-devstats=kubernetes-sigs/scheduler-plugins --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:33:16
-Processed /private/tmp/affi_stats/kubernetes-sigs_scheduler-plugins/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/scheduler-plugins --repository-devstats=kubernetes-sigs/scheduler-plugins --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:32:31
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_scheduler-plugins/OWNERS
 Found 0 unique aliases
 Found 9 unique users
-......
+.....
 
 
->>>>> Contributions from kubernetes-sigs/scheduler-plugins devstats repo and kubernetes-sigs/scheduler-plugins github repo : 6
+>>>>> Contributions from kubernetes-sigs/scheduler-plugins devstats repo and kubernetes-sigs/scheduler-plugins github repo : 5
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-Huang-Wei : 106 : 42 
-googs1025 : 64 : 17 
-ffromani : 38 : 11 
-PiotrProkop : 2 : 1 
-Tal-or : 2 : 0 
-swatisehgal : 1 : 1 
+Huang-Wei : 74 : 30 
+ffromani : 139 : 16 
+Tal-or : 35 : 4 
+googs1025 : 12 : 11 
+swatisehgal : 17 : 4 
 
 
->>>>> Missing Contributions in kubernetes-sigs/scheduler-plugins (devstats == 0): 3
+>>>>> Missing Contributions in kubernetes-sigs/scheduler-plugins (devstats == 0): 4
+PiotrProkop
 denkensk
 seanmalloy
 zwpaper
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/scheduler-plugins (GH pr comments <= 10 && devstats <=20): 3
-PiotrProkop
-Tal-or
+>>>>> Low reviews/approvals in kubernetes-sigs/scheduler-plugins (GH pr comments <= 10 && devstats <=20): 1
 swatisehgal
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

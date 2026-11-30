@@ -1,16 +1,16 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/minikube-preloads --repository-devstats=kubernetes-sigs/minikube-preloads --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:14:05
-Processed /private/tmp/affi_stats/kubernetes-sigs_minikube-preloads/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/minikube-preloads --repository-devstats=kubernetes-sigs/minikube-preloads --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:37:08
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_minikube-preloads/OWNERS
 Found 0 unique aliases
 Found 2 unique users
-..
+...
 
 
 >>>>> Contributions from kubernetes-sigs/minikube-preloads devstats repo and kubernetes-sigs/minikube-preloads github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-medyagh : 27 : 29 
-ComradeProgrammer : 1 : 0 
+medyagh : 34 : 19 
+ComradeProgrammer : 1 : 1 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/minikube-preloads (devstats == 0): 0

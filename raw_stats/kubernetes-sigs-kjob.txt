@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/kjob --repository-devstats=kubernetes-sigs/kjob --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:09:06
-Processed /private/tmp/affi_stats/kubernetes-sigs_kjob/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/kjob --repository-devstats=kubernetes-sigs/kjob --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:29:05
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kjob/OWNERS
 Found 0 unique aliases
 Found 3 unique users
 ..
@@ -9,13 +9,14 @@ Found 3 unique users
 
 >>>>> Contributions from kubernetes-sigs/kjob devstats repo and kubernetes-sigs/kjob github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-mbobrovskyi : 142 : 48 
-mimowo : 70 : 83 
+mbobrovskyi : 11 : 7 
+mimowo : 8 : 11 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/kjob (devstats == 0): 1
 mwielgus
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/kjob (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes-sigs/kjob (GH pr comments <= 10 && devstats <=20): 1
+mbobrovskyi
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

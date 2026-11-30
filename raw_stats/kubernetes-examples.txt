@@ -1,11 +1,11 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/examples --repository-devstats=kubernetes/examples --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:25:37
-Processed /private/tmp/affi_stats/kubernetes_examples/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_examples/_archived/cockroachdb/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_examples/_archived/cpu-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_examples/_archived/podsecuritypolicy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_examples/databases/cassandra/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/examples --repository-devstats=kubernetes/examples --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:13:23
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_examples/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_examples/_archived/cockroachdb/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_examples/_archived/cpu-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_examples/_archived/podsecuritypolicy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_examples/databases/cassandra/OWNERS
 Found 0 unique aliases
 Found 16 unique users
 ..
@@ -13,8 +13,8 @@ Found 16 unique users
 
 >>>>> Contributions from kubernetes/examples devstats repo and kubernetes/examples github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-janetkuo : 53 : 11 
-soltysh : 18 : 26 
+soltysh : 12 : 41 
+janetkuo : 1 : 0 
 
 
 >>>>> Missing Contributions in kubernetes/examples (devstats == 0): 14
@@ -34,5 +34,6 @@ tallclair
 vishh
 
 
->>>>> Low reviews/approvals in kubernetes/examples (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes/examples (GH pr comments <= 10 && devstats <=20): 1
+janetkuo
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

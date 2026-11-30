@@ -1,71 +1,80 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/kops --repository-devstats=kubernetes/kops --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:00:47
-Processed /private/tmp/affi_stats/kubernetes_kops/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/channels/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/cmd/kops-controller/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/k8s/crds/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/nodeup/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/apis/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/instancegroups/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/awsmodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/azuremodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/domodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/gcemodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/hetznermodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/model/openstackmodel/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/nodeidentity/hetzner/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/nodeidentity/scaleway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/digitalocean/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/gce/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/hetzner/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/openstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/scaleway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/pkg/resources/spotinst/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/protokube/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/protokube/pkg/gossip/hetzner/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/tests/e2e/scenarios/scalability/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/models/cloudup/resources/addons/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/awstasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/awsup/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/azuretasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/do/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/dotasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/gce/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/gcetasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/hetzner/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/hetznertasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/openstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/openstacktasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/scaleway/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/scalewaytasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/cloudup/spotinsttasks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_kops/upup/pkg/fi/nodeup/OWNERS
-Found 0 unique aliases
-Found 8 unique users
-..........
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/kops --repository-devstats=kubernetes/kops --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:32:51
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/channels/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/cmd/kops-controller/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/k8s/crds/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/nodeup/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/instancegroups/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/awsmodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/azuremodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/domodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/gcemodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/hetznermodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/linodemodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/model/openstackmodel/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/nodeidentity/hetzner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/nodeidentity/linode/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/nodeidentity/scaleway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/digitalocean/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/hetzner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/linode/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/openstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/scaleway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/pkg/resources/spotinst/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/tests/e2e/scenarios/scalability/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/models/cloudup/resources/addons/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/models/cloudup/resources/addons/openstack.addons.k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/models/cloudup/resources/addons/storage-openstack.addons.k8s.io/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/awstasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/awsup/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/azuretasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/do/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/dotasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/gcetasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/hetzner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/hetznertasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/linode/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/linodetasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/openstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/openstacktasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/scaleway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/scalewaytasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/cloudup/spotinsttasks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/upup/pkg/fi/nodeup/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_kops/OWNERS_ALIASES
+Found 3 unique aliases
+Found 11 unique users
+.............
 
 
->>>>> Contributions from kubernetes/kops devstats repo and kubernetes/kops github repo : 7
+>>>>> Contributions from kubernetes/kops devstats repo and kubernetes/kops github repo : 8
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-hakman : 1005 : 673 
-rifelpet : 231 : 220 
-justinsb : 156 : 108 
-hakuna-matatah : 19 : 7 
-dims : 5 : 5 
-olemarkus : 1 : 133 
-zetaab : 3 : 15 
+hakman : 1562 : 896 
+rifelpet : 400 : 467 
+justinsb : 178 : 90 
+moshevayner : 127 : 99 
+serathius : 48 : 28 
+dims : 23 : 13 
+hakuna-matatah : 13 : 4 
+zetaab : 4 : 3 
 
 
->>>>> Missing Contributions in kubernetes/kops (devstats == 0): 1
-johngmyers
+>>>>> Missing Contributions in kubernetes/kops (devstats == 0): 3
+fabriziopandini
+neolit123
+sbueringer
 
 
 >>>>> Low reviews/approvals in kubernetes/kops (GH pr comments <= 10 && devstats <=20): 2
-dims
 hakuna-matatah
+zetaab
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

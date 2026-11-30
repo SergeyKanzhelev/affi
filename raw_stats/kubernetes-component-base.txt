@@ -1,62 +1,42 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/component-base --repository-devstats=kubernetes/component-base --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:50:32
-Processed /private/tmp/affi_stats/kubernetes_component-base/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/cli/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/codec/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/compatibility/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/config/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/configz/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/featuregate/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/logs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/logs/api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/term/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/tracing/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/tracing/api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/version/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/zpages/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/component-base --repository-devstats=kubernetes/component-base --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:00:39
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/cli/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/codec/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/compatibility/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/config/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/configz/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/featuregate/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/logs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/logs/api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/term/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/tracing/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/tracing/api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/version/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_component-base/zpages/OWNERS
 Found 0 unique aliases
-Found 18 unique users
-
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/component-base --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:50:32
-Processed /private/tmp/affi_stats/kubernetes_component-base/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/cli/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/codec/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/compatibility/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/config/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/configz/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/featuregate/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/logs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/logs/api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/term/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/tracing/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/tracing/api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/version/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_component-base/zpages/OWNERS
-Found 0 unique aliases
-Found 18 unique users
-........
+Found 19 unique users
+....
 
 
->>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes/component-base github repo : 6
+>>>>> Contributions from kubernetes/component-base devstats repo and kubernetes/component-base github repo : 4
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-jpbetz : 621 : 56 
-jefftree(Jefftree) : 329 : 1 
-RainbowMango : 4 : 0 
-pohly : 3342 : 0 
-serathius : 683 : 0 
-siyuanfoundation : 161 : 0 
+jefftree(Jefftree) : 3 : 1 
+jpbetz : 2 : 5 
+pohly : 4 : 0 
+tico88612 : 1 : 0 
 
 
->>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 12
+>>>>> Missing Contributions in kubernetes/component-base (devstats == 0): 15
+RainbowMango
 YoyinZyc
 api-approvers
 api-reviewers
 release-engineering-approvers
 release-managers
+serathius
 sig-api-machinery-api-approvers
 sig-api-machinery-api-reviewers
 sig-architecture-approvers
@@ -64,8 +44,12 @@ sig-cli-maintainers
 sig-cli-reviewers
 sig-instrumentation-approvers
 sig-instrumentation-reviewers
+siyuanfoundation
 
 
->>>>> Low reviews/approvals in kubernetes/component-base (GH pr comments <= 10 && devstats <=20): 1
-RainbowMango
+>>>>> Low reviews/approvals in kubernetes/component-base (GH pr comments <= 10 && devstats <=20): 4
+jefftree
+jpbetz
+pohly
+tico88612
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

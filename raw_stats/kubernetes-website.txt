@@ -1,0 +1,218 @@
+
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/website --repository-devstats=kubernetes/website --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:37:59
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/.github/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/.github/workflows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/assets/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/assets/images/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/bn/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/de/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/blog/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/community/static/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/docs/reference/issues-security/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/en/releases/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/es/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/es/releases/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/fa/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/fa/community/static/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/fr/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/hi/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/id/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/id/blog/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/id/docs/reference/issues-security/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/it/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/ja/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/ko/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/pl/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/pt-br/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/ru/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/uk/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/vi/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/zh-cn/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/content/zh-cn/blog/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/data/announcements/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/data/canonical-tags/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/data/releases/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/bn/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/de/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/en/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/es/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/fa/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/fr/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/hi/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/id/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/it/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/ja/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/ko/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/pl/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/pt-br/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/ru/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/uk/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/vi/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/i18n/zh-cn/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/scripts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/scripts/ja/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/scripts/releng/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/static/css/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/static/images/blog/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/static/js/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_website/OWNERS_ALIASES
+Found 46 unique aliases
+Found 114 unique users
+......................................................................................................................................
+
+
+>>>>> Contributions from kubernetes/website devstats repo and kubernetes/website github repo : 81
+>>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+lmktfy : 3146 : 746 
+my-git9 : 720 : 165 
+kfess : 698 : 148 
+reylejano : 143 : 244 
+Caesarsage : 433 : 169 
+wonyongg : 433 : 92 
+seokho-son : 195 : 114 
+windsonsea : 606 : 664 
+Arhell : 351 : 288 
+Okabe-Junya : 319 : 189 
+ianychoi : 270 : 119 
+tengqm : 460 : 483 
+Eundms : 736 : 104 
+t-inu : 777 : 142 
+electrocucaracha : 252 : 98 
+dipesh-rawat : 467 : 415 
+pacoxu : 123 : 100 
+divya-mohan0209 : 121 : 77 
+stormqueen1990 : 167 : 48 
+natalisucks : 76 : 101 
+mfilocha : 44 : 73 
+ntheanh201 : 29 : 62 
+mamrezb : 178 : 8 
+developowl : 414 : 69 
+xirehat : 283 : 35 
+nate-double-u : 76 : 66 
+KashishV999 : 256 : 51 
+soltysh : 72 : 71 
+katcosgrove : 109 : 102 
+jongwooo : 33 : 68 
+saschagrunert : 19 : 111 
+graz-dev : 219 : 53 
+remyleone : 31 : 56 
+howieyuen : 22 : 58 
+paulofponciano : 144 : 36 
+Moh0ps : 106 : 24 
+SayakMukhopadhyay : 37 : 18 
+jayeshmahajan : 141 : 18 
+shurup : 87 : 33 
+nasa9084 : 71 : 28 
+edsoncelio : 14 : 32 
+kirkonru : 13 : 13 
+elmiko : 21 : 8 
+khanhtc1202 : 10 : 42 
+asa3311 : 25 : 12 
+asem-hamid : 54 : 12 
+Priyankasaggu11929 : 16 : 4 
+palnabarun : 21 : 4 
+shannonxtreme : 21 : 9 
+b1gb4by : 16 : 7 
+ydFu : 10 : 21 
+enj : 18 : 12 
+jihoon-seo : 12 : 12 
+mitul3737 : 9 : 8 
+bishal7679 : 8 : 2 
+fabriziopandini : 3 : 2 
+krol3 : 2 : 3 
+kakts : 2 : 5 
+janetkuo : 8 : 5 
+Behiuu : 3 : 3 
+raelga : 2 : 9 
+rekcah78 : 4 : 34 
+inductor : 1 : 2 
+habibrosyad : 8 : 7 
+ritazh : 4 : 3 
+sajibAdhi : 8 : 4 
+salaxander : 7 : 9 
+mengjiao-liu : 5 : 4 
+cpanato : 1 : 109 
+chenrui333 : 2 : 229 
+bene2k1 : 5 : 9 
+bells17 : 5 : 4 
+ariscahyadi : 3 : 3 
+ameukam : 2 : 3 
+SataQiu : 2 : 7 
+xmudrii : 8 : 5 
+MaxymVlasov : 1 : 43 
+Fale : 2 : 2 
+Imtiaz1234 : 2 : 1 
+truongnh1992 : 1 : 1 
+perriea : 1 : 1 
+
+
+>>>>> Missing Contributions in kubernetes/website (devstats == 0): 33
+Gauravpadam
+IanColdwater
+SaranBalaji90
+Verolop
+a-mccarthy
+atoato88
+cici37
+cjcullen
+cji
+girikuncoro
+gochist
+idvoretskyi
+jcjesus
+jeremyrickard
+jimangel
+jmyung
+joelsmith
+jossemarGT
+jrsapi
+justaugustus
+kpucynski
+mattiaperi
+micahhausler
+mrerlison
+niranjandarshann
+nvtkaszpir
+puerco
+rajibmitra
+tabbysable
+xichengliudui
+yoonian
+ysyukr
+za
+
+
+>>>>> Low reviews/approvals in kubernetes/website (GH pr comments <= 10 && devstats <=20): 26
+Behiuu
+Fale
+Imtiaz1234
+Priyankasaggu11929
+SataQiu
+ameukam
+ariscahyadi
+b1gb4by
+bells17
+bene2k1
+bishal7679
+fabriziopandini
+habibrosyad
+inductor
+janetkuo
+kakts
+krol3
+mengjiao-liu
+mitul3737
+perriea
+raelga
+ritazh
+sajibAdhi
+salaxander
+truongnh1992
+xmudrii
+--dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

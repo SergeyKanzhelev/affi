@@ -1,21 +1,27 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/resource-state-metrics --repository-devstats=kubernetes-sigs/resource-state-metrics --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:12:28
-Processed /private/tmp/affi_stats/kubernetes-sigs_resource-state-metrics/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/resource-state-metrics --repository-devstats=kubernetes-sigs/resource-state-metrics --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:31:42
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_resource-state-metrics/OWNERS
 Found 0 unique aliases
-Found 3 unique users
-.
+Found 6 unique users
+............
 
 
->>>>> Contributions from kubernetes-sigs/resource-state-metrics devstats repo and kubernetes-sigs/resource-state-metrics github repo : 1
+>>>>> Contributions from kubernetes-sigs/resource-state-metrics devstats repo and kubernetes-sigs/resource-state-metrics github repo : 6
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-rexagod : 28 : 2 
+mrueg : 40 : 68 
+bavarianbidi : 36 : 42 
+rexagod : 189 : 32 
+dgrisonnet : 7 : 6 
+lsviben : 13 : 6 
+haarchri : 1 : 1 
 
 
->>>>> Missing Contributions in kubernetes-sigs/resource-state-metrics (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes-sigs/resource-state-metrics (devstats == 0): 0
+
+
+>>>>> Low reviews/approvals in kubernetes-sigs/resource-state-metrics (GH pr comments <= 10 && devstats <=20): 3
 dgrisonnet
-mrueg
-
-
->>>>> Low reviews/approvals in kubernetes-sigs/resource-state-metrics (GH pr comments <= 10 && devstats <=20): 0
+haarchri
+lsviben
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

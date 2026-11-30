@@ -1,33 +1,33 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/cloud-provider-aws --repository-devstats=kubernetes/cloud-provider-aws --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:32:25
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-aws/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/cloud-provider-aws --repository-devstats=kubernetes/cloud-provider-aws --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:45:15
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-aws/OWNERS_ALIASES
 Found 1 unique aliases
 Found 11 unique users
-........
+..............
 
 
->>>>> Contributions from kubernetes/cloud-provider-aws devstats repo and kubernetes/cloud-provider-aws github repo : 8
+>>>>> Contributions from kubernetes/cloud-provider-aws devstats repo and kubernetes/cloud-provider-aws github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-kmala : 183 : 123 
-cartermckinnon : 90 : 30 
-elmiko : 56 : 24 
-joelspeed(JoelSpeed) : 16 : 6 
-dims : 9 : 1 
-mmerkes : 5 : 3 
-olemarkus : 5 : 132 
-yue9944882 : 68 : 28 
+kmala : 168 : 147 
+dims : 3 : 2 
+cartermckinnon : 1 : 0 
+elmiko : 1 : 12 
+joelspeed(JoelSpeed) : 5 : 2 
+olemarkus : 2 : 924 
+yue9944882 : 36 : 27 
 
 
->>>>> Missing Contributions in kubernetes/cloud-provider-aws (devstats == 0): 3
+>>>>> Missing Contributions in kubernetes/cloud-provider-aws (devstats == 0): 4
 bridgetkromhout
 cheftako
+mmerkes
 wongma7
 
 
 >>>>> Low reviews/approvals in kubernetes/cloud-provider-aws (GH pr comments <= 10 && devstats <=20): 3
+cartermckinnon
 dims
 joelspeed
-mmerkes
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

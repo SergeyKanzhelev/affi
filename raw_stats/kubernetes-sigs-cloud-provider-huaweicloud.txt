@@ -1,25 +1,23 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/cloud-provider-huaweicloud --repository-devstats=kubernetes-sigs/cloud-provider-huaweicloud --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:32:32
-Processed /private/tmp/affi_stats/kubernetes-sigs_cloud-provider-huaweicloud/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/cloud-provider-huaweicloud --repository-devstats=kubernetes-sigs/cloud-provider-huaweicloud --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:55:30
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_cloud-provider-huaweicloud/OWNERS
 Found 0 unique aliases
 Found 4 unique users
-...
+..
 
 
->>>>> Contributions from kubernetes-sigs/cloud-provider-huaweicloud devstats repo and kubernetes-sigs/cloud-provider-huaweicloud github repo : 3
+>>>>> Contributions from kubernetes-sigs/cloud-provider-huaweicloud devstats repo and kubernetes-sigs/cloud-provider-huaweicloud github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-RainbowMango : 2 : 0 
-chengxiangdong : 2 : 3 
-niuzhenguo : 1 : 1 
+chengxiangdong : 30 : 0 
+niuzhenguo : 10 : 8 
 
 
->>>>> Missing Contributions in kubernetes-sigs/cloud-provider-huaweicloud (devstats == 0): 1
+>>>>> Missing Contributions in kubernetes-sigs/cloud-provider-huaweicloud (devstats == 0): 2
+RainbowMango
 kevin-wangzefeng
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/cloud-provider-huaweicloud (GH pr comments <= 10 && devstats <=20): 3
-RainbowMango
-chengxiangdong
+>>>>> Low reviews/approvals in kubernetes-sigs/cloud-provider-huaweicloud (GH pr comments <= 10 && devstats <=20): 1
 niuzhenguo
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

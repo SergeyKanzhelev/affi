@@ -1,20 +1,21 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/nat64 --repository-devstats=kubernetes-sigs/nat64 --period-devstats=y --dryrun ---
-Running script : 03-26-2026 03:10:21
-Processed /private/tmp/affi_stats/kubernetes-sigs_nat64/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/nat64 --repository-devstats=kubernetes-sigs/nat64 --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:37:55
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_nat64/OWNERS
 Found 0 unique aliases
-Found 4 unique users
-...
+Found 5 unique users
+..
 
 
 >>>>> Contributions from kubernetes-sigs/nat64 devstats repo and kubernetes-sigs/nat64 github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-aojea : 153 : 30 
-siwiutki : 42 : 3 
+aojea : 19 : 46 
+stmcginnis : 19 : 89 
 
 
->>>>> Missing Contributions in kubernetes-sigs/nat64 (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes-sigs/nat64 (devstats == 0): 3
 danwinship
+siwiutki
 thockin
 
 

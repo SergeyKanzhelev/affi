@@ -1,256 +1,299 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/enhancements --repository-devstats=kubernetes/enhancements --period-devstats=y --dryrun ---
-Running script : 03-26-2026 00:39:20
-Processed /private/tmp/affi_stats/kubernetes_enhancements/.githooks/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/cmd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/hack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/internal/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/prod-readiness/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/provider-aws/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-api-machinery/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-apps/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-architecture/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-auth/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-autoscaling/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-cli/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-cloud-provider/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-cloud-provider/azure/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-cluster-lifecycle/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-contributor-experience/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-etcd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-instrumentation/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-multicluster/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-network/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/127-user-namespaces/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/1769-memory-manager/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/2000-graceful-node-shutdown/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/2033-kubelet-in-userns-aka-rootless/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/2625-cpumanager-policies-thread-placement/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/2862-fine-grained-kubelet-authz/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3386-kubelet-evented-pleg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3545-improved-multi-numa-alignment/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3695-pod-resources-for-dra/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3721-support-for-env-files/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3960-pod-lifecycle-sleep-action/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/3983-drop-in-configuration/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4176-cpumanager-spread-cpus-preferred-policy/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4188-kubelet-pod-readiness-api/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4205-psi-metric/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4265-proc-mount/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4369-allow-special-characters-environment-variable/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4438-container-restart-termination/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4540-strict-cpu-reservation/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4622-topologymanager-max-allowable-numa-nodes/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4639-oci-volume-source/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4680-add-resource-health-to-pod-status/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4800-cpumanager-split-uncorecache/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/4818-allow-zero-value-for-sleep-action-of-prestop-hook/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5328-node-declared-features/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5394-psi-node-conditions/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5419-pod-level-resources-in-place-resize/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5526-pod-level-resource-managers/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5532-restart-all-containers-on-container-exits/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/5607-hostnetwork-userns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-node/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-release/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-scheduling/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-security/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-storage/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-testing/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-ui/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/keps/sig-windows/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/pkg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/test/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_enhancements/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/enhancements --repository-devstats=kubernetes/enhancements --period-devstats=y --dryrun ---
+Running script : 11-25-2026 20:03:58
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/.githooks/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/cmd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/hack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/internal/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/prod-readiness/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/provider-aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-api-machinery/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-apps/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-architecture/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-auth/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-autoscaling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-cli/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-cloud-provider/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-cloud-provider/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-cluster-lifecycle/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-contributor-experience/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-etcd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-instrumentation/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-multicluster/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-network/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/127-user-namespaces/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/1769-memory-manager/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2000-graceful-node-shutdown/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2033-kubelet-in-userns-aka-rootless/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2371-cri-pod-container-stats/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2535-ensure-secret-pulled-images/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2570-memory-qos/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2625-cpumanager-policies-thread-placement/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2837-pod-level-resource-spec/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/2862-fine-grained-kubelet-authz/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3386-kubelet-evented-pleg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3545-improved-multi-numa-alignment/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3695-pod-resources-for-dra/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3721-support-for-env-files/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3960-pod-lifecycle-sleep-action/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/3983-drop-in-configuration/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4176-cpumanager-spread-cpus-preferred-policy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4188-kubelet-pod-readiness-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4205-psi-metric/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4265-proc-mount/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4369-allow-special-characters-environment-variable/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4438-container-restart-termination/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4540-strict-cpu-reservation/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4563-eviction-request-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4622-topologymanager-max-allowable-numa-nodes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4639-oci-volume-source/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4680-add-resource-health-to-pod-status/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4800-cpumanager-split-uncorecache/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4818-allow-zero-value-for-sleep-action-of-prestop-hook/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4939-grpc-probe-with-tls/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/4960-container-stop-signals/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5304-dra-attributes-downward-api/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5328-node-declared-features/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5365-ImageVolume-with-image-digest/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5394-psi-node-conditions/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5419-pod-level-resources-in-place-resize/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5474-enable-writable-cgroups/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5526-pod-level-resource-managers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5532-restart-all-containers-on-container-exits/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5554-in-place-update-pod-resources-alongside-static-cpu-manager-policy/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5607-hostnetwork-userns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5677-dra-resource-availability-visibility/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5683-lifecycle-conditions/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5758-per-container-ulimits-configuration/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5823-pod-level-checkpoint-restore/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5825-cri-pagination/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5855-noexec-emptyDir/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5894-node-system-partition/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5945-dra-optional-node-operations/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5996-default-pod-sysctls/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/5999-h2c-container-probes/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/6063-pod-pid-limit/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/6386-pod-level-ephemeral-storage/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-node/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-release/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-scheduling/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-security/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-storage/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-testing/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-ui/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/keps/sig-windows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/extra-in-owners/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/missing-approver/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/missing-reviewer/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/mixed-case/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/no-markers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/techleads/alpha-marker-not-allowed/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/techleads/alpha-valid/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/techleads/beta-marker-valid/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/pkg/nodeapprovers/testdata/valid/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_enhancements/OWNERS_ALIASES
 Found 47 unique aliases
-Found 146 unique users
-....................................................................................................................................
+Found 154 unique users
+.........................................................................................................................................................
 
 
->>>>> Contributions from kubernetes/enhancements devstats repo and kubernetes/enhancements github repo : 79
+>>>>> Contributions from kubernetes/enhancements devstats repo and kubernetes/enhancements github repo : 92
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-soltysh : 455 : 110 
-jpbetz : 155 : 137 
-mrunalp : 72 : 96 
-deads2k : 180 : 67 
-SergeyKanzhelev : 500 : 94 
-dom4ha : 312 : 50 
-ffromani : 204 : 25 
-wojtek-t : 437 : 61 
-sanposhiho : 460 : 29 
-liggitt : 358 : 62 
-macsko : 327 : 47 
-pohly : 517 : 45 
-thockin : 365 : 29 
-haircommander : 326 : 65 
-BenTheElder : 232 : 36 
-johnbelamaric : 334 : 63 
-kannon92 : 430 : 77 
-aojea : 152 : 44 
-enj : 88 : 21 
-xing-yang : 50 : 20 
-tallclair : 137 : 20 
-danwinship : 128 : 15 
-adrianmoisey : 101 : 17 
-jackfrancis : 90 : 16 
-richabanker : 78 : 16 
-dgrisonnet : 36 : 14 
-dchen1107 : 33 : 34 
-MrFreezeex : 44 : 7 
-skitt : 30 : 18 
-serathius : 43 : 11 
-saschagrunert : 32 : 33 
-aramase : 53 : 14 
-ndixita : 76 : 12 
-ardaguclu : 56 : 13 
-ryanzhang-oss : 37 : 8 
-kikisdeliveryservice : 36 : 18 
-msau42 : 30 : 8 
-dashpole : 29 : 6 
-dims : 21 : 15 
-Priyankasaggu11929 : 30 : 3 
-elmiko : 35 : 5 
-towca : 22 : 10 
-ahrtr : 2 : 55 
-dipesh-rawat : 24 : 1 
-ritazh : 24 : 5 
-rexagod : 49 : 5 
-pacoxu : 20 : 118 
-janetkuo : 30 : 3 
-mikebrow : 40 : 5 
-joelspeed(JoelSpeed) : 67 : 6 
-tenzen-y : 18 : 5 
-bowei : 15 : 3 
-derekwaynecarr : 2 : 4 
-micahhausler : 13 : 4 
-neolit123 : 13 : 7 
-shaneutt : 1 : 4 
-aravindhp : 6 : 0 
-zylxjtu : 10 : 4 
-jsafrane : 12 : 13 
-bridgetkromhout : 5 : 0 
-hakman : 5 : 1 
-yujuhong : 6 : 1 
-ameukam : 10 : 1 
-munnerz : 3 : 2 
-xmudrii : 2 : 0 
-marosset : 15 : 5 
-siyuanfoundation : 4 : 0 
-divya-mohan0209 : 3 : 1 
-gjtempleton : 6 : 4 
-sttts : 5 : 10 
-klueska : 11 : 6 
-RainbowMango : 8 : 2 
-joaquimrocha : 1 : 0 
-katcosgrove : 1 : 0 
-alvaroaleman : 1 : 1 
-eddiezane : 1 : 1 
-justaugustus : 1 : 1 
-saad-ali : 1 : 1 
+soltysh : 399 : 141 
+kannon92 : 566 : 100 
+wojtek-t : 648 : 75 
+SergeyKanzhelev : 307 : 80 
+haircommander : 381 : 80 
+dom4ha : 314 : 65 
+sergeykanzhelev(SergeyKanzhelev) : 307 : 80 
+pohly : 291 : 48 
+liggitt : 205 : 53 
+jpbetz : 266 : 101 
+aojea : 215 : 31 
+tallclair : 315 : 30 
+ffromani : 285 : 30 
+saschagrunert : 147 : 101 
+macsko : 212 : 58 
+helayoty : 296 : 31 
+mrunalp : 56 : 98 
+pravk03 : 242 : 21 
+johnbelamaric : 245 : 96 
+deads2k : 101 : 56 
+dchen1107 : 118 : 43 
+xing-yang : 99 : 27 
+sanposhiho : 141 : 26 
+kahirokunn : 104 : 26 
+jsafrane : 50 : 22 
+thockin : 25 : 19 
+mengqiy : 29 : 18 
+natasha41575 : 323 : 18 
+mm4tt : 80 : 19 
+ndixita : 127 : 18 
+aramase : 30 : 13 
+adrianmoisey : 57 : 16 
+swatisehgal : 73 : 13 
+BenTheElder : 106 : 13 
+pacoxu : 21 : 69 
+danwinship : 292 : 16 
+richabanker : 50 : 13 
+serathius : 141 : 16 
+msau42 : 26 : 13 
+mikebrow : 21 : 13 
+dims : 17 : 12 
+dgrisonnet : 31 : 11 
+zylxjtu : 48 : 4 
+MrFreezeex : 68 : 7 
+Priyankasaggu11929 : 73 : 7 
+kad : 7 : 18 
+ajaysundark : 138 : 4 
+janetkuo : 137 : 6 
+kikisdeliveryservice : 10 : 13 
+sttts : 8 : 13 
+skitt : 13 : 19 
+harche : 62 : 9 
+chrishenzie : 45 : 6 
+rexagod : 49 : 3 
+micahhausler : 5 : 12 
+dashpole : 41 : 5 
+gnufied : 95 : 12 
+omerap12 : 48 : 12 
+elmiko : 41 : 12 
+enj : 15 : 12 
+jackfrancis : 9 : 8 
+ameukam : 7 : 6 
+ardaguclu : 7 : 7 
+neolit123 : 9 : 5 
+joelspeed(JoelSpeed) : 27 : 5 
+samuelkarp : 23 : 5 
+towca : 5 : 4 
+bowei : 13 : 4 
+joaquimrocha : 2 : 3 
+jrvaldes : 20 : 2 
+derekwaynecarr : 15 : 3 
+marosset : 11 : 3 
+ritazh : 7 : 3 
+ryanzhang-oss : 3 : 3 
+sbueringer : 2 : 2 
+bridgetkromhout : 1 : 1 
+jberkus : 1 : 0 
+cheftako : 13 : 1 
+hakman : 3 : 1 
+puerco : 5 : 1 
+michelle192837 : 3 : 1 
+aravindhp : 4 : 1 
+klueska : 1 : 4 
+palnabarun : 2 : 1 
 mpuckett159 : 1 : 1 
+tenzen-y : 2 : 1 
+ahrtr : 1 : 8 
+fabriziopandini : 3 : 1 
+jbpratt : 1 : 9 
+dipesh-rawat : 8 : 1 
+yujuhong : 1 : 4 
+eddiezane : 1 : 0 
 
 
->>>>> Missing Contributions in kubernetes/enhancements (devstats == 0): 67
+>>>>> Missing Contributions in kubernetes/enhancements (devstats == 0): 62
 AnaMMedina21
-CecileRobertMichon
 GenPage
 IanColdwater
 JimBugwadia
 MadhavJivrajani
+RainbowMango
 SaranBalaji90
 Verolop
 abgworrall
+amy
 annajung
 apelisse
 cantbewong
-cheftako
 cindyxing
 cjcullen
 cji
-cjwagner
 claudiubelu
 cpanato
 craiglpeters
 dejanb
+divya-mohan0209
 dulek
 ehashman
 endocrimes
-fabriziopandini
 fedebongio
 feiskyer
-floreks
 frapposelli
+guicassolato
 hlipsig
-jbpratt
+ivanvc
 jeremyot
 jeremyrickard
 jichenjc
-jmhbnz
 joelsmith
+justaugustus
 justinsb
 kaslin
+katcosgrove
 kayrus
 khenidak
 kow3ns
 kwiesmueller
-maciaszczykm
 marseel
-mengqiy
-michelle192837
 mikezappa87
 mrbobbytables
+munnerz
 mwielgus
 natalisucks
 nckturner
-palnabarun
-puerco
 reylejano
 rficcaglia
 salaxander
-shu-mutou
 shyamjvs
+siyuanfoundation
 spzala
 tabbysable
 tengqm
 upodroid
-vincepri
 wongma7
-xmcqueen
+xmudrii
 yuxiangqian
 zetaab
 
 
->>>>> Low reviews/approvals in kubernetes/enhancements (GH pr comments <= 10 && devstats <=20): 28
-RainbowMango
-alvaroaleman
+>>>>> Low reviews/approvals in kubernetes/enhancements (GH pr comments <= 10 && devstats <=20): 30
+ahrtr
 ameukam
 aravindhp
+ardaguclu
 bowei
 bridgetkromhout
+cheftako
 derekwaynecarr
-divya-mohan0209
+dipesh-rawat
 eddiezane
-gjtempleton
+fabriziopandini
 hakman
+jackfrancis
+jberkus
+jbpratt
 joaquimrocha
-justaugustus
-katcosgrove
+jrvaldes
 klueska
 marosset
-micahhausler
+michelle192837
 mpuckett159
-munnerz
 neolit123
-saad-ali
-shaneutt
-siyuanfoundation
-sttts
+palnabarun
+puerco
+ritazh
+ryanzhang-oss
+sbueringer
 tenzen-y
-xmudrii
+towca
 yujuhong
-zylxjtu
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

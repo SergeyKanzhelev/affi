@@ -1,19 +1,25 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/apiserver-builder-alpha --repository-devstats=kubernetes-sigs/apiserver-builder-alpha --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:00:31
-Processed /private/tmp/affi_stats/kubernetes-sigs_apiserver-builder-alpha/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/apiserver-builder-alpha --repository-devstats=kubernetes-sigs/apiserver-builder-alpha --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:48:38
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_apiserver-builder-alpha/OWNERS
 Found 0 unique aliases
 Found 2 unique users
 
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/apiserver-builder-alpha --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:48:38
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_apiserver-builder-alpha/OWNERS
+Found 0 unique aliases
+Found 2 unique users
+.......
 
 
->>>>> Contributions from kubernetes-sigs/apiserver-builder-alpha devstats repo and kubernetes-sigs/apiserver-builder-alpha github repo : 0
+>>>>> Contributions from kubernetes/kubernetes devstats repo and kubernetes-sigs/apiserver-builder-alpha github repo : 1
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+yue9944882 : 28 : 0 
 
 
->>>>> Missing Contributions in kubernetes-sigs/apiserver-builder-alpha (devstats == 0): 2
+>>>>> Missing Contributions in kubernetes/kubernetes (devstats == 0): 1
 pwittrock
-yue9944882
 
 
 >>>>> Low reviews/approvals in kubernetes-sigs/apiserver-builder-alpha (GH pr comments <= 10 && devstats <=20): 0

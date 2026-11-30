@@ -1,49 +1,51 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/external-dns --repository-devstats=kubernetes-sigs/external-dns --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:59:09
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/.github/workflows/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/apis/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/charts/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/controller/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/docs/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/endpoint/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/internal/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/kustomize/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/apis/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/client/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/events/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/metrics/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/rfc2317/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/pkg/tlsutils/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/plan/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/provider/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/provider/cloudflare/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/provider/coredns/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/registry/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/registry/awssd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/registry/dynamodb/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/registry/noop/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/registry/txt/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/scripts/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/source/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/source/informers/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/source/template/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_external-dns/tests/integration/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/external-dns --repository-devstats=kubernetes-sigs/external-dns --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:14:21
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/.github/workflows/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/charts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/controller/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/docs/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/endpoint/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/internal/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/kustomize/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/client/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/crd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/events/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/metrics/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/rfc2317/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/pkg/tlsutils/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/plan/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/provider/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/provider/cloudflare/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/provider/coredns/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/registry/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/registry/awssd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/registry/dynamodb/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/registry/noop/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/registry/txt/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/scripts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/source/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/source/informers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/source/template/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_external-dns/tests/integration/OWNERS
 Found 0 unique aliases
-Found 8 unique users
-..........
+Found 9 unique users
+.......
 
 
->>>>> Contributions from kubernetes-sigs/external-dns devstats repo and kubernetes-sigs/external-dns github repo : 6
+>>>>> Contributions from kubernetes-sigs/external-dns devstats repo and kubernetes-sigs/external-dns github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-ivankatliarchuk : 2048 : 472 
-mloiseleur : 904 : 401 
-stevehipwell : 113 : 130 
-vflaux : 256 : 86 
-raffo(Raffo) : 65 : 75 
-szuecs : 102 : 74 
+ivankatliarchuk : 1205 : 441 
+mloiseleur : 1385 : 376 
+vflaux : 238 : 123 
+raffo(Raffo) : 64 : 36 
+stevehipwell : 44 : 89 
+szuecs : 80 : 75 
+u-kai : 196 : 62 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/external-dns (devstats == 0): 2

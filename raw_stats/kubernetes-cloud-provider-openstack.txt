@@ -1,33 +1,31 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes/cloud-provider-openstack --repository-devstats=kubernetes/cloud-provider-openstack --period-devstats=y --dryrun ---
-Running script : 03-26-2026 01:32:54
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-openstack/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-openstack/pkg/autohealing/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-openstack/pkg/csi/manila/OWNERS
-Processed /private/tmp/affi_stats/kubernetes_cloud-provider-openstack/pkg/openstack/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/cloud-provider-openstack --repository-devstats=kubernetes/cloud-provider-openstack --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:47:17
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-openstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-openstack/pkg/autohealing/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-openstack/pkg/csi/manila/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_cloud-provider-openstack/pkg/openstack/OWNERS
 Found 0 unique aliases
-Found 13 unique users
-.........
+Found 11 unique users
+..............
 
 
->>>>> Contributions from kubernetes/cloud-provider-openstack devstats repo and kubernetes/cloud-provider-openstack github repo : 5
+>>>>> Contributions from kubernetes/cloud-provider-openstack devstats repo and kubernetes/cloud-provider-openstack github repo : 7
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-kayrus : 181 : 136 
-stephenfin : 102 : 48 
-zetaab : 48 : 38 
-dulek : 9 : 20 
-gouthampacha : 21 : 9 
+stephenfin : 353 : 90 
+kayrus : 172 : 81 
+mandre : 233 : 62 
+anguslees : 5 : 26 
+gouthampacha : 51 : 19 
+winiciusallan : 79 : 18 
+zetaab : 29 : 21 
 
 
->>>>> Missing Contributions in kubernetes/cloud-provider-openstack (devstats == 0): 8
-Fedosin
+>>>>> Missing Contributions in kubernetes/cloud-provider-openstack (devstats == 0): 4
 FengyunPan2
-anguslees
 gman0
 lingxiankong
 openstacker
-tombarron
-tsmetana
 
 
 >>>>> Low reviews/approvals in kubernetes/cloud-provider-openstack (GH pr comments <= 10 && devstats <=20): 0

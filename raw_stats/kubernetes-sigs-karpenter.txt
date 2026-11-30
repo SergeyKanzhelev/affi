@@ -1,34 +1,44 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/karpenter --repository-devstats=kubernetes-sigs/karpenter --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:51:42
-Processed /private/tmp/affi_stats/kubernetes-sigs_karpenter/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_karpenter/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/karpenter --repository-devstats=kubernetes-sigs/karpenter --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:26:07
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/.github/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/hack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/kwok/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/test/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_karpenter/OWNERS_ALIASES
 Found 4 unique aliases
-Found 12 unique users
-.............
+Found 16 unique users
+....................
 
 
->>>>> Contributions from kubernetes-sigs/karpenter devstats repo and kubernetes-sigs/karpenter github repo : 9
+>>>>> Contributions from kubernetes-sigs/karpenter devstats repo and kubernetes-sigs/karpenter github repo : 13
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-jonathan-innis : 672 : 184 
-jmdeal : 569 : 144 
-engedaam : 396 : 83 
-DerekFrank : 256 : 63 
-ellistarn : 106 : 39 
-bwagner5 : 8 : 2 
-njtran : 1 : 11 
-tallaxes : 15 : 2 
-tzneal : 6 : 10 
+DerekFrank : 1054 : 218 
+ryan-mist : 446 : 85 
+jmdeal : 216 : 119 
+AndrewSirenko : 202 : 57 
+ellistarn : 96 : 45 
+jigisha620 : 178 : 41 
+engedaam : 23 : 18 
+tzneal : 8 : 10 
+tallaxes : 15 : 9 
+bwagner5 : 4 : 2 
+omerap12 : 10 : 1 
+jonathan-innis : 2 : 12 
+adrianmoisey : 3 : 1 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/karpenter (devstats == 0): 3
-gjtempleton
-maciekpytel
-mwielgus
+jackfrancis
+njtran
+towca
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/karpenter (GH pr comments <= 10 && devstats <=20): 3
+>>>>> Low reviews/approvals in kubernetes-sigs/karpenter (GH pr comments <= 10 && devstats <=20): 5
+adrianmoisey
 bwagner5
+omerap12
 tallaxes
 tzneal
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

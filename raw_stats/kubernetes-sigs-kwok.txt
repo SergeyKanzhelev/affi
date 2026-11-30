@@ -1,10 +1,10 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/kwok --repository-devstats=kubernetes-sigs/kwok --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:50:24
-Processed /private/tmp/affi_stats/kubernetes-sigs_kwok/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_kwok/demo/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_kwok/pkg/apis/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_kwok/site/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/kwok --repository-devstats=kubernetes-sigs/kwok --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:34:40
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kwok/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kwok/demo/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kwok/pkg/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_kwok/site/OWNERS
 Found 0 unique aliases
 Found 4 unique users
 ..
@@ -12,8 +12,8 @@ Found 4 unique users
 
 >>>>> Contributions from kubernetes-sigs/kwok devstats repo and kubernetes-sigs/kwok github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-wzshiming : 250 : 110 
-Huang-Wei : 3 : 18 
+wzshiming : 415 : 212 
+Huang-Wei : 3 : 2 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/kwok (devstats == 0): 2
@@ -21,5 +21,6 @@ yibozhuang
 yuanchen8911
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/kwok (GH pr comments <= 10 && devstats <=20): 0
+>>>>> Low reviews/approvals in kubernetes-sigs/kwok (GH pr comments <= 10 && devstats <=20): 1
+Huang-Wei
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

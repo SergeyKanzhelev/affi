@@ -1,34 +1,33 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/promo-tools --repository-devstats=kubernetes-sigs/promo-tools --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:20:04
-Processed /private/tmp/affi_stats/kubernetes-sigs_promo-tools/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_promo-tools/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/promo-tools --repository-devstats=kubernetes-sigs/promo-tools --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:40:06
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_promo-tools/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_promo-tools/OWNERS_ALIASES
 Found 5 unique aliases
 Found 13 unique users
-........
+......
 
 
->>>>> Contributions from kubernetes-sigs/promo-tools devstats repo and kubernetes-sigs/promo-tools github repo : 7
+>>>>> Contributions from kubernetes-sigs/promo-tools devstats repo and kubernetes-sigs/promo-tools github repo : 6
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-cpanato : 85 : 175 
-saschagrunert : 99 : 137 
-puerco : 24 : 32 
-xmudrii : 21 : 19 
-ameukam : 4 : 13 
-justaugustus : 14 : 7 
+saschagrunert : 538 : 302 
+cpanato : 75 : 246 
+puerco : 71 : 76 
+xmudrii : 40 : 33 
+ameukam : 4 : 16 
 Verolop : 2 : 6 
 
 
->>>>> Missing Contributions in kubernetes-sigs/promo-tools (devstats == 0): 6
+>>>>> Missing Contributions in kubernetes-sigs/promo-tools (devstats == 0): 7
 cici37
 jeremyrickard
 jimangel
 jrsapi
+justaugustus
 palnabarun
 salaxander
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/promo-tools (GH pr comments <= 10 && devstats <=20): 2
+>>>>> Low reviews/approvals in kubernetes-sigs/promo-tools (GH pr comments <= 10 && devstats <=20): 1
 Verolop
-justaugustus
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

@@ -1,7 +1,7 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/sig-storage-local-static-provisioner --repository-devstats=kubernetes-sigs/sig-storage-local-static-provisioner --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:18:34
-Processed /private/tmp/affi_stats/kubernetes-sigs_sig-storage-local-static-provisioner/OWNERS
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/sig-storage-local-static-provisioner --repository-devstats=kubernetes-sigs/sig-storage-local-static-provisioner --period-devstats=y --dryrun ---
+Running script : 11-25-2026 19:34:43
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_sig-storage-local-static-provisioner/OWNERS
 Found 0 unique aliases
 Found 7 unique users
 ..
@@ -9,18 +9,18 @@ Found 7 unique users
 
 >>>>> Contributions from kubernetes-sigs/sig-storage-local-static-provisioner devstats repo and kubernetes-sigs/sig-storage-local-static-provisioner github repo : 2
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-andyzhangx : 79 : 26 
-mauriciopoppe : 1 : 5 
+andyzhangx : 176 : 47 
+jsafrane : 1 : 0 
 
 
 >>>>> Missing Contributions in kubernetes-sigs/sig-storage-local-static-provisioner (devstats == 0): 5
 cofyc
-jsafrane
+mauriciopoppe
 msau42
 saad-ali
 wongma7
 
 
 >>>>> Low reviews/approvals in kubernetes-sigs/sig-storage-local-static-provisioner (GH pr comments <= 10 && devstats <=20): 1
-mauriciopoppe
+jsafrane
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

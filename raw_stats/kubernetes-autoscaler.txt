@@ -1,0 +1,141 @@
+
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes/autoscaler --repository-devstats=kubernetes/autoscaler --period-devstats=y --dryrun ---
+Running script : 11-24-2026 19:33:59
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/balancer/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/builder/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/charts/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/alicloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/aws/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/azure/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/baiducloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/bizflycloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/brightbox/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/cherryservers/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/civo/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/cloudstack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/clusterapi/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/coreweave/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/digitalocean/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/equinixmetal/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/exoscale/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/externalgrpc/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/gce/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/hetzner/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/huaweicloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/ionoscloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/kamatera/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/kubemark/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/linode/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/magnum/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/oci/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/ovhcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/rancher/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/scaleway/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/tencentcloud/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/utho/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/volcengine/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/cluster-autoscaler/cloudprovider/vultr/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/hack/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/vertical-pod-autoscaler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/vertical-pod-autoscaler/charts/vertical-pod-autoscaler/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/vertical-pod-autoscaler/enhancements/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/vertical-pod-autoscaler/pkg/apis/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes_autoscaler/OWNERS_ALIASES
+Found 7 unique aliases
+Found 72 unique users
+.................................................
+
+
+>>>>> Contributions from kubernetes/autoscaler devstats repo and kubernetes/autoscaler github repo : 30
+>>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
+adrianmoisey : 1649 : 389 
+omerap12 : 1278 : 439 
+jackfrancis : 675 : 494 
+norbertcyran : 237 : 67 
+x13n : 146 : 106 
+towca : 203 : 67 
+elmiko : 150 : 75 
+soltysh : 52 : 55 
+tallaxes : 44 : 25 
+BigDarkClown : 44 : 64 
+maxcao13 : 200 : 51 
+mtrqq : 74 : 30 
+jlamillan : 42 : 16 
+DerekFrank : 22 : 11 
+pablo-ruth : 16 : 7 
+aleksandra-malinowska : 12 : 11 
+liggitt : 48 : 11 
+jpbetz : 21 : 6 
+RainbowMango : 9 : 3 
+ellistarn : 8 : 30 
+gjtempleton : 1 : 9 
+dbonfigli : 19 : 3 
+MaximilianoUribe : 9 : 3 
+lukasmetzner : 7 : 24 
+remyleone : 2 : 6 
+comtalyst : 2 : 6 
+apricote : 2 : 28 
+gottwald : 3 : 2 
+vishalanarase : 11 : 0 
+OriHoch : 1 : 2 
+
+
+>>>>> Missing Contributions in kubernetes/autoscaler (devstats == 0): 42
+Ignoramuss
+Shubham82
+Tomy2e
+andrewsykim
+arunmk
+cici37
+cprivitere
+d-mo
+damsien
+dchen1107
+deads2k
+deitch
+derekwaynecarr
+detiber
+dims
+displague
+enxebre
+hardikdr
+hello2mao
+janetkuo
+jmdeal
+jsafrane
+justinsb
+kevin-wangzefeng
+kgolab
+luxas
+maciekpytel
+matthchr
+mikedanese
+msau42
+mwielgus
+pwittrock
+ringtail
+saad-ali
+smarterclayton
+sttts
+tallclair
+tghartland
+thockin
+v-pap
+wojtek-t
+yujuhong
+
+
+>>>>> Low reviews/approvals in kubernetes/autoscaler (GH pr comments <= 10 && devstats <=20): 10
+MaximilianoUribe
+OriHoch
+RainbowMango
+comtalyst
+dbonfigli
+gjtempleton
+gottwald
+pablo-ruth
+remyleone
+vishalanarase
+--dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES

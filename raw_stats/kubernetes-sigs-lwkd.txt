@@ -1,29 +1,30 @@
 
---- COMMAND: /Users/sergeykanzhelev/go/bin/maintainers prune --repository-github=kubernetes-sigs/lwkd --repository-devstats=kubernetes-sigs/lwkd --period-devstats=y --dryrun ---
-Running script : 03-26-2026 02:02:28
-Processed /private/tmp/affi_stats/kubernetes-sigs_lwkd/OWNERS
-Processed /private/tmp/affi_stats/kubernetes-sigs_lwkd/OWNERS_ALIASES
+--- COMMAND: /home/sergeykanzhelev/.local/share/affi-data/bin/maintainers prune --repository-github=kubernetes-sigs/lwkd --repository-devstats=kubernetes-sigs/lwkd --period-devstats=y --dryrun ---
+Running script : 11-24-2026 20:35:21
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_lwkd/OWNERS
+Processed /home/sergeykanzhelev/.local/share/affi-data/clones/kubernetes-sigs_lwkd/OWNERS_ALIASES
 Found 2 unique aliases
-Found 9 unique users
+Found 11 unique users
 ......
 
 
->>>>> Contributions from kubernetes-sigs/lwkd devstats repo and kubernetes-sigs/lwkd github repo : 4
+>>>>> Contributions from kubernetes-sigs/lwkd devstats repo and kubernetes-sigs/lwkd github repo : 5
 >>>>> GitHub ID : Devstats contrib count : GitHub PR comment count
-jberkus : 280 : 45 
-sreeram-venkitesh : 174 : 40 
-Hii-Arpit : 52 : 3 
-kaslin : 1 : 1 
+jberkus : 242 : 62 
+inirah02 : 89 : 46 
+sreeram-venkitesh : 112 : 35 
+Hii-Arpit : 83 : 4 
+darshansreenivas : 63 : 24 
 
 
->>>>> Missing Contributions in kubernetes-sigs/lwkd (devstats == 0): 5
+>>>>> Missing Contributions in kubernetes-sigs/lwkd (devstats == 0): 6
 MadhavJivrajani
 Priyankasaggu11929
 coderanger
+kaslin
 mfahlandt
 palnabarun
 
 
->>>>> Low reviews/approvals in kubernetes-sigs/lwkd (GH pr comments <= 10 && devstats <=20): 1
-kaslin
+>>>>> Low reviews/approvals in kubernetes-sigs/lwkd (GH pr comments <= 10 && devstats <=20): 0
 --dryrun is set to true, will skip updating OWNERS and OWNER_ALIASES
