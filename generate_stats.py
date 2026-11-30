@@ -122,28 +122,87 @@ def clone_repo(clones_dir, repo):
     return repo_path
 
 
-# Top-level keys the maintainers tool accepts; it parses strictly and stops at any other.
-OWNERS_KEYS = {"filters", "approvers", "reviewers", "required_reviewers", "labels",
-               "emeritus_approvers", "emeritus_reviewers", "options"}
-ALIASES_KEYS = {"aliases"}
-TOP_KEY = re.compile(r"^([A-Za-z_][\w-]*)\s*:")
+# What the maintainers tool accepts, level by level (it parses with
+# yaml.UnmarshalStrict and stops at any other key, at any depth). Each accepted
+# key maps to the schema of its value: None is a value not looked into, and a
+# mapping keyed by ANY takes any key (filters is keyed by path regex).
+ANY = object()
+FILTER_KEYS = {"approvers", "reviewers", "labels", "emeritus_approvers", "emeritus_reviewers",
+               "required_reviewers"}
+OWNERS_SCHEMA = {
+    **dict.fromkeys(FILTER_KEYS),
+    "filters": {ANY: dict.fromkeys(FILTER_KEYS)},
+    "options": {"no_parent_owners": None},
+}
+ALIASES_SCHEMA = {"aliases": None}
+KEY_LINE = re.compile(r"""^( *)("(?:[^"\\]|\\.)*"|'[^']*'|[^\s#'"\-{}\[\],][^#]*?)[ \t]*:(?:[ \t]+(.*))?$""")
+FLOW_MAP = re.compile(r"^\{([^{}\[\]\"']*)\}([ \t]*(?:#.*)?)$")
 
 
-def strip_unknown_keys(text, allowed):
-    """Drop top-level YAML keys not in allowed, with their blocks. Returns (text, dropped keys)."""
-    out, dropped, skipping = [], [], False
-    for line in text.splitlines(keepends=True):
-        m = TOP_KEY.match(line)
-        if m:
-            skipping = m.group(1) not in allowed
-            if skipping:
-                dropped.append(m.group(1))
-        elif skipping and (line[:1] in (" ", "\t", "-", "#") or not line.strip()):
+def strip_flow_map(value, schema, path, dropped):
+    """Filter a one-line `{k: v, ...}` value against schema; None when it is not such a value."""
+    m = FLOW_MAP.match(value)
+    if not m:
+        return None
+    kept = []
+    for item in (i.strip() for i in m.group(1).split(",")):
+        if not item:
             continue
+        key = item.split(":", 1)[0].strip()
+        if key in schema:
+            kept.append(item)
         else:
-            skipping = False
-        if not skipping:
+            dropped.append(f"{path}.{key}")
+    return "{" + ", ".join(kept) + "}" + m.group(2)
+
+
+def strip_unknown_keys(text, schema):
+    """Drop the keys schema does not accept, at any depth, with their blocks.
+
+    Block mappings are followed by indentation; a one-line flow mapping
+    (`options: {no_parent_owners: true}`) is filtered too. A file indented with
+    tabs is not valid YAML and is returned as is. Returns (text, dropped key paths).
+    """
+    lines = text.splitlines(keepends=True)
+    if any("\t" in line[:len(line) - len(line.lstrip())] for line in lines):
+        return text, []
+    out, dropped = [], []
+    stack = []  # (indent, key, schema of its value)
+    skip = None  # indent of the dropped key whose block is being skipped
+    for line in lines:
+        body = line.rstrip("\r\n")
+        indent = len(body) - len(body.lstrip(" "))
+        if skip is not None:
+            if (not body.strip() or body.lstrip().startswith("#") or indent > skip
+                    or (indent == skip and body.lstrip().startswith("-"))):
+                continue
+            skip = None
+        m = KEY_LINE.match(body)
+        if not m:
             out.append(line)
+            continue
+        while stack and stack[-1][0] >= indent:
+            stack.pop()
+        parent = stack[-1][2] if stack else schema
+        key = m.group(2)
+        path = ".".join([k for _, k, _ in stack] + [key])
+        if parent is None:
+            child = None
+        elif ANY in parent:
+            child = parent[ANY]
+        elif key in parent:
+            child = parent[key]
+        else:
+            dropped.append(path)
+            skip = indent
+            continue
+        value = m.group(3) or ""
+        if child is not None and ANY not in child:
+            flow = strip_flow_map(value, child, path, dropped)
+            if flow is not None and flow != value:
+                line = body[:m.start(3)] + flow + line[len(body):]
+        stack.append((indent, key, child))
+        out.append(line)
     return "".join(out), dropped
 
 
@@ -151,18 +210,29 @@ def prepare_clone(repo_path):
     """Make a clone's OWNERS files readable by the maintainers tool.
 
     OWNERS files of vendored code are not this repo's maintainers, so they go.
-    Keys the tool does not know (emeritus lists in OWNERS_ALIASES, typos such
-    as `emeritus-approves`) are dropped. The next update resets the clone.
+    Keys the tool does not know, at any depth (emeritus lists in OWNERS_ALIASES,
+    typos such as `emeritus-approves`, Prow-only options) are dropped. Only the
+    root OWNERS_ALIASES is read, by the tool and by Prow. The next update resets
+    the clone.
     """
-    for vendored in Path(repo_path).glob("**/vendor/**/OWNERS*"):
+    root = Path(repo_path)
+    for vendored in root.glob("**/vendor/**/OWNERS*"):
         vendored.unlink()
-    for path in Path(repo_path).glob("**/OWNERS*"):
-        if path.name not in ("OWNERS", "OWNERS_ALIASES") or not path.is_file():
+    for path in root.glob("**/OWNERS*"):
+        if not path.is_file():
+            continue
+        if path.name == "OWNERS":
+            schema = OWNERS_SCHEMA
+        elif path.name == "OWNERS_ALIASES" and path.parent == root:
+            schema = ALIASES_SCHEMA
+        else:
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
-        new, dropped = strip_unknown_keys(text, ALIASES_KEYS if path.name == "OWNERS_ALIASES" else OWNERS_KEYS)
+        new, dropped = strip_unknown_keys(text, schema)
         if dropped:
-            log(f"Ignoring {', '.join(dropped)} in {os.path.relpath(path, repo_path)}")
+            rel = os.path.relpath(path, repo_path)
+            for key in dropped:
+                log(f"Ignoring {key} in {rel}")
             path.write_text(new, encoding="utf-8")
 
 

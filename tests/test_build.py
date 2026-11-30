@@ -188,13 +188,59 @@ class StripKeysTest(unittest.TestCase):
     def test_drops_unknown_top_level_keys(self):
         text = ("# c\napprovers:\n  - a\nemeritus-approves:\n  - x\n- y\n\n"
                 "reviewers:\n- b\noptions:\n  no_parent_owners: true\n")
-        new, dropped = gs.strip_unknown_keys(text, gs.OWNERS_KEYS)
+        new, dropped = gs.strip_unknown_keys(text, gs.OWNERS_SCHEMA)
         self.assertEqual(dropped, ["emeritus-approves"])
         self.assertEqual(new, "# c\napprovers:\n  - a\nreviewers:\n- b\noptions:\n  no_parent_owners: true\n")
 
     def test_aliases_keep_only_aliases(self):
-        new, dropped = gs.strip_unknown_keys("aliases:\n  x:\n  - a\nemeritus_approvers:\n- z\n", gs.ALIASES_KEYS)
+        new, dropped = gs.strip_unknown_keys("aliases:\n  x:\n  - a\nemeritus_approvers:\n- z\n", gs.ALIASES_SCHEMA)
         self.assertEqual((new, dropped), ("aliases:\n  x:\n  - a\n", ["emeritus_approvers"]))
+
+    def test_drops_unknown_options(self):
+        text = "approvers:\n- a\noptions:\n  no_parent_owners: true\n  auto_approve_unowned_subfolders: true\n"
+        new, dropped = gs.strip_unknown_keys(text, gs.OWNERS_SCHEMA)
+        self.assertEqual(dropped, ["options.auto_approve_unowned_subfolders"])
+        self.assertEqual(new, "approvers:\n- a\noptions:\n  no_parent_owners: true\n")
+
+    def test_drops_unknown_options_in_flow_mapping(self):
+        text = "options: {no_parent_owners: true, auto_approve_unowned_subfolders: true}  # c\n"
+        new, dropped = gs.strip_unknown_keys(text, gs.OWNERS_SCHEMA)
+        self.assertEqual(dropped, ["options.auto_approve_unowned_subfolders"])
+        self.assertEqual(new, "options: {no_parent_owners: true}  # c\n")
+
+    def test_drops_unknown_filter_keys_only(self):
+        text = ('filters:\n  ".*":\n    approvers:\n    - a\n    reviewer:\n    - b\n'
+                '  "\\\\.go$":\n    labels:\n    - go\nreviewers:\n- c\n')
+        new, dropped = gs.strip_unknown_keys(text, gs.OWNERS_SCHEMA)
+        self.assertEqual(dropped, ['filters.".*".reviewer'])
+        self.assertEqual(new, 'filters:\n  ".*":\n    approvers:\n    - a\n'
+                              '  "\\\\.go$":\n    labels:\n    - go\nreviewers:\n- c\n')
+
+    def test_leaves_tab_indented_file_alone(self):
+        text = "options:\n\tfoo: true\n"
+        self.assertEqual(gs.strip_unknown_keys(text, gs.OWNERS_SCHEMA), (text, []))
+
+
+class PrepareCloneTest(unittest.TestCase):
+    def test_rewrites_only_files_with_unknown_keys(self):
+        with tempfile.TemporaryDirectory() as d:
+            clean = "approvers:\n- a\noptions:\n  no_parent_owners: true\n"
+            write(os.path.join(d, "OWNERS"), clean)
+            write(os.path.join(d, "sub", "OWNERS"), "approvers:\n- a\nemeritus-approves:\n- x\n")
+            write(os.path.join(d, "OWNERS_ALIASES"), "aliases:\n  x:\n  - a\nemeritus_approvers:\n- z\n")
+            nested_aliases = "aliases: {}\nfoo: bar\n"
+            write(os.path.join(d, "sub", "OWNERS_ALIASES"), nested_aliases)
+            write(os.path.join(d, "vendor", "x", "OWNERS"), "approvers:\n- v\n")
+            os.utime(os.path.join(d, "OWNERS"), (0, 0))
+            gs.prepare_clone(d)
+            self.assertEqual(os.stat(os.path.join(d, "OWNERS")).st_mtime, 0)
+            with open(os.path.join(d, "sub", "OWNERS")) as f:
+                self.assertEqual(f.read(), "approvers:\n- a\n")
+            with open(os.path.join(d, "OWNERS_ALIASES")) as f:
+                self.assertEqual(f.read(), "aliases:\n  x:\n  - a\n")
+            with open(os.path.join(d, "sub", "OWNERS_ALIASES")) as f:
+                self.assertEqual(f.read(), nested_aliases)
+            self.assertFalse(os.path.exists(os.path.join(d, "vendor", "x", "OWNERS")))
 
 
 if __name__ == "__main__":
