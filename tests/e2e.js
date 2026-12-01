@@ -148,6 +148,21 @@ async function renderTests() {
         const overlay = visual.querySelector('.affi-overlay');
         if (overlay) {
             overlay.classList.remove('affi-collapsed');
+            applyShowSelection(overlay);
+        }
+    });
+}
+
+/**
+ * Turn on the details picked in the page controls by clicking the panel's own
+ * toggles, so the buttons and the panel stay in step as they would for a user.
+ */
+function applyShowSelection(overlay) {
+    const wanted = document.getElementById('show-select').value.split(' ').filter(Boolean);
+    const buttons = overlay.querySelectorAll('.affi-toggle-btn:not(.affi-toggle-all)');
+    ['affi-show-stats', 'affi-show-affiliations', 'affi-show-roles'].forEach((cls, i) => {
+        if (overlay.classList.contains(cls) !== wanted.includes(cls) && buttons[i]) {
+            buttons[i].click();
         }
     });
 }
@@ -169,6 +184,13 @@ async function init() {
     
     countdownTimer = setInterval(updateCountdown, 1000);
     
+    document.getElementById('show-select').onchange = () => {
+        document.querySelectorAll('.test-container .affi-overlay').forEach(applyShowSelection);
+    };
+    document.getElementById('dark-toggle').onchange = (e) => {
+        document.body.classList.toggle('theme-dark', e.target.checked);
+    };
+
     document.getElementById('refresh-btn').onclick = () => {
         window.location.reload();
     };

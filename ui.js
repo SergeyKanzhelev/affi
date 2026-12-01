@@ -10,24 +10,52 @@ function createGitHubLink(username, statusClass) {
   return a;
 }
 
+// Groups ["Chair (apps)", "Tech Lead (cli)", "Chair (steering)"] into
+// [["Chair", "apps, steering"], ["Tech Lead", "cli"]], keeping first-seen order.
+function groupRoles(roles) {
+  const groups = [];
+  roles.forEach(role => {
+    const m = role.match(/^(.*?)\s*\((.*)\)\s*$/);
+    const kind = m ? m[1] : role;
+    const scope = m ? m[2] : '';
+    let group = groups.find(g => g[0] === kind);
+    if (!group) {
+      group = [kind, []];
+      groups.push(group);
+    }
+    if (scope) group[1].push(scope);
+  });
+  return groups.map(([kind, scopes]) => [kind, scopes.join(', ')]);
+}
+
 function createStatsSpan(repoStats, globalStats, affiliation, roles) {
   const span = document.createElement('span');
   span.className = 'affi-stats';
-  
-  // Roles - only add if we have them
-  if (roles && roles.length > 0) {
-      const roleSpan = document.createElement('span');
-      roleSpan.className = 'affi-role-text';
-      roleSpan.innerText = ` *${roles.join(', ')}*`;
-      span.appendChild(roleSpan);
-  }
 
   // Affiliation - only add if we have it
   if (affiliation && affiliation !== 'Unknown') {
       const affiSpan = document.createElement('span');
       affiSpan.className = 'affi-affiliation-text';
-      affiSpan.innerText = ` [${affiliation}]`;
+      affiSpan.textContent = affiliation;
       span.appendChild(affiSpan);
+  }
+
+  // Roles - one tag per kind of role, listing the groups it covers
+  if (roles && roles.length > 0) {
+      const roleSpan = document.createElement('span');
+      roleSpan.className = 'affi-role-text';
+      roleSpan.title = roles.join('\n');
+      groupRoles(roles).forEach(([kind, scopes]) => {
+          const tag = document.createElement('span');
+          tag.className = 'affi-role';
+          const kindEl = document.createElement('span');
+          kindEl.className = 'affi-role-kind';
+          kindEl.textContent = kind;
+          tag.appendChild(kindEl);
+          if (scopes) tag.appendChild(document.createTextNode(' ' + scopes));
+          roleSpan.appendChild(tag);
+      });
+      span.appendChild(roleSpan);
   }
 
   // Stats - always add the span, but CSS will control its text visibility
@@ -38,10 +66,74 @@ function createStatsSpan(repoStats, globalStats, affiliation, roles) {
   const rDS = getVal(repoStats, 'devstats_score');
   const gPRs = getVal(globalStats, 'pr_comments');
   const gDS = getVal(globalStats, 'devstats_score');
-  statsTextSpan.innerText = ` (Repo: ${rDS} commits and ${rPRs} comments | All: ${gDS} commits and ${gPRs} comments)`;
+  statsTextSpan.title =
+      `This repo: ${rDS} commits, ${rPRs} PR comments\n` +
+      `All Kubernetes repos: ${gDS} commits, ${gPRs} PR comments`;
+  const addStat = (scope, commits, comments) => {
+      const group = document.createElement('span');
+      group.className = 'affi-stat';
+      const label = document.createElement('span');
+      label.className = 'affi-stat-scope';
+      label.textContent = scope;
+      const nums = document.createElement('span');
+      nums.className = 'affi-stat-nums';
+      nums.textContent = `${commits} / ${comments}`;
+      group.appendChild(label);
+      group.appendChild(nums);
+      statsTextSpan.appendChild(group);
+  };
+  addStat('repo', rDS, rPRs);
+  addStat('all', gDS, gPRs);
   span.appendChild(statsTextSpan);
-  
+
   return span;
+}
+
+// One maintainer: a handle column (keeps the YAML "- " prefix) and an
+// annotation column that wraps on its own, so long roles never widen the panel.
+function createPersonRow(prefix, username, ctx, isEmeritus) {
+  const row = document.createElement('div');
+  row.className = 'affi-person';
+
+  const handle = document.createElement('span');
+  handle.className = 'affi-person-handle';
+  handle.appendChild(document.createTextNode(prefix));
+
+  const lower = username.toLowerCase();
+  const rStat = ctx.userStats[lower];
+  const gStat = ctx.globalStats[lower];
+  const affiliation = ctx.userAffiliations[lower];
+  const roles = ctx.userRoles[lower];
+
+  const link = createGitHubLink(username, getContributorStatus(rStat, gStat));
+  if (isEmeritus) link.classList.add('affi-emeritus');
+  handle.appendChild(link);
+  row.appendChild(handle);
+
+  if (rStat || gStat || affiliation || roles) {
+      row.appendChild(createStatsSpan(rStat, gStat, affiliation, roles));
+  }
+  return row;
+}
+
+function createChevronButton(label, expanded) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'affi-chevron';
+  btn.setAttribute('aria-label', label);
+  btn.setAttribute('aria-expanded', String(expanded));
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 16 16');
+  svg.setAttribute('width', '12');
+  svg.setAttribute('height', '12');
+  svg.setAttribute('aria-hidden', 'true');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('fill', 'currentColor');
+  path.setAttribute('d', 'M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z');
+  svg.appendChild(path);
+  btn.appendChild(svg);
+  return btn;
 }
 
 function getContributorStatus(rStat, gStat) {
@@ -113,9 +205,11 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
     overlayDiv.appendChild(warnDiv);
   }
   
-  const toggle = document.createElement('div');
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
   toggle.className = 'affi-toggle';
-  toggle.innerText = 'Affi';
+  toggle.textContent = 'Affi';
+  toggle.title = 'Show or hide the Affi panel';
   toggle.onclick = (e) => {
       e.stopPropagation();
       overlayDiv.classList.toggle('affi-collapsed');
@@ -123,32 +217,37 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
 
   const header = document.createElement('div');
   header.className = 'affi-header';
-  header.innerText = 'Affi - Kubernetes OWNERS Hierarchy';
+  const titleEl = document.createElement('div');
+  titleEl.className = 'affi-title';
+  titleEl.textContent = 'OWNERS hierarchy';
+  const repoEl = document.createElement('div');
+  repoEl.className = 'affi-repo';
+  repoEl.textContent = (matchingKey || repoPath).replace(/\/$/, '');
+  header.appendChild(titleEl);
+  header.appendChild(repoEl);
 
   const contentDiv = document.createElement('div');
   contentDiv.className = 'affi-content';
 
+  const personCtx = { userStats, globalStats, userAffiliations, userRoles };
+
   hierarchy.files.forEach((file, index) => {
     const isLast = index === hierarchy.files.length - 1;
-    
+
     const fileSection = document.createElement('div');
     fileSection.className = 'affi-file-section';
     if (!isLast) fileSection.classList.add('affi-file-collapsed');
-    // Indent the whole frame
-    fileSection.style.marginLeft = `${index * 20}px`;
-    
+    // Each level nests under its parent folder
+    fileSection.style.setProperty('--affi-depth', index);
+
     const pathRow = document.createElement('div');
     pathRow.className = 'affi-path-row';
 
-    // Toggle [+] at beginning
-    const toggleBtn = document.createElement('span');
-    toggleBtn.className = 'affi-tree-action';
-    toggleBtn.style.minWidth = '20px';
-    toggleBtn.style.display = 'inline-block';
-    toggleBtn.innerText = isLast ? '[-]' : '[+]';
+    const toggleBtn = createChevronButton(`Show ${file.path} OWNERS`, isLast);
+    toggleBtn.classList.add('affi-tree-action');
     toggleBtn.onclick = () => {
         const isCollapsed = fileSection.classList.toggle('affi-file-collapsed');
-        toggleBtn.innerText = isCollapsed ? '[+]' : '[-]';
+        toggleBtn.setAttribute('aria-expanded', String(!isCollapsed));
     };
     pathRow.appendChild(toggleBtn);
 
@@ -156,7 +255,7 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
     const folderSpan = document.createElement('span');
     folderSpan.className = 'affi-folder-name';
     if (file.path === '/') {
-        folderSpan.innerText = '/';
+        folderSpan.textContent = '/';
     } else {
         const prevPath = index > 0 ? hierarchy.files[index-1].path : '';
         let relPath = file.path;
@@ -166,14 +265,15 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
         } else if (prevPath === '/' && file.path.startsWith('/')) {
             relPath = file.path.substring(1);
         }
-        folderSpan.innerText = relPath + (relPath.endsWith('/') ? '' : '/');
+        folderSpan.textContent = relPath + (relPath.endsWith('/') ? '' : '/');
     }
+    folderSpan.onclick = () => toggleBtn.click();
     pathRow.appendChild(folderSpan);
 
     // Pale OWNERS label
     const ownersLabel = document.createElement('span');
     ownersLabel.className = 'affi-owners-label';
-    ownersLabel.innerText = 'OWNERS ';
+    ownersLabel.textContent = 'OWNERS';
     pathRow.appendChild(ownersLabel);
 
     // Ignored tag logic: if ANY subsequent file has no_parent_owners, this one is ignored
@@ -186,27 +286,28 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
     }
 
     if (isIgnored) {
+        fileSection.classList.add('affi-file-ignored');
         const ignoredTag = document.createElement('span');
         ignoredTag.className = 'affi-ignored-tag';
-        ignoredTag.innerText = '[ignored] ';
+        ignoredTag.textContent = 'ignored';
+        ignoredTag.title = 'A folder below sets no_parent_owners: true, so this file does not apply here.';
         pathRow.appendChild(ignoredTag);
     }
 
     // Open link
     const openLink = document.createElement('a');
-    openLink.className = 'affi-tree-action';
-    openLink.innerText = '[open]';
+    openLink.className = 'affi-open-link';
+    openLink.textContent = 'Open';
     const relativePath = file.path === '/' ? '' : (file.path.startsWith('/') ? file.path : '/' + file.path);
     openLink.href = `${githubBlobUrl}${relativePath}/OWNERS`;
+    openLink.title = `Open ${relativePath || ''}/OWNERS on GitHub`;
     pathRow.appendChild(openLink);
 
     fileSection.appendChild(pathRow);
 
     const fileBody = document.createElement('div');
     fileBody.className = 'affi-file-body';
-    fileBody.style.paddingLeft = '24px';
-    fileBody.style.marginLeft = '8px'; 
-    
+
     fileSection.appendChild(fileBody);
 
     const lines = file.content.split('\n');
@@ -239,79 +340,77 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
       }
 
       if (!analysis.isComment && (analysis.isListItem || analysis.isAliasKey) && !inLabelsSection && !analysis.isLabelsBlock) {
+        // Tokens collect into the handle column; a maintainer's annotations
+        // and an alias's member list follow it.
+        const handle = document.createElement('span');
+        handle.className = 'affi-person-handle';
+        lineDiv.appendChild(handle);
+        const after = [];
+        const emeritus = inEmeritusSection;
+
         analysis.tokens.forEach(part => {
           const partLower = part.toLowerCase();
           if (aliases[part]) {
-            const btn = document.createElement('button');
-            btn.className = 'affi-expand-btn';
-            btn.innerText = '[+]';
+            lineDiv.classList.add('affi-alias-line');
+            const btn = createChevronButton(`Show members of ${part}`, false);
+            btn.classList.add('affi-expand-btn');
 
             const span = document.createElement('span');
             span.className = 'affi-alias';
-            span.innerText = part;
+            span.textContent = part;
 
-            const expandAlias = () => {
-              const next = btn.nextElementSibling.nextElementSibling; // Skip the span
-              if (next && next.classList.contains('affi-expanded-list')) {
-                next.remove();
-                btn.innerText = '[+]';
-              } else {
-                const list = document.createElement('div');
-                list.className = 'affi-expanded-list';
-                
-                const members = aliases[part];
-                members.forEach(member => {
-                  const item = document.createElement('div');
-                  item.appendChild(document.createTextNode(`${analysis.subIndent}- `));
-                  
-                  const mLower = member.toLowerCase();
-                  const rStat = userStats[mLower];
-                  const gStat = globalStats[mLower];
-                  const affiliation = userAffiliations[mLower];
-                  const roles = userRoles[mLower];
-                  
-                  const statusClass = getContributorStatus(rStat, gStat);
-                  const link = createGitHubLink(member, statusClass);
-                  if (inEmeritusSection) link.classList.add('affi-emeritus');
-                  item.appendChild(link);
-                  
-                  if (rStat || gStat || affiliation || roles) {
-                      item.appendChild(createStatsSpan(rStat, gStat, affiliation, roles));
-                  }
-                  list.appendChild(item);
-                });
-                span.after(list);
-                btn.innerText = '[-]';
-              }
+            const list = document.createElement('div');
+            list.className = 'affi-expanded-list';
+            aliases[part].forEach(member => {
+              list.appendChild(createPersonRow(`${analysis.subIndent}- `, member, personCtx, emeritus));
+            });
+            after.push(list);
+
+            const setExpanded = (expanded) => {
+              list.hidden = !expanded;
+              btn.setAttribute('aria-expanded', String(expanded));
             };
-
             btn.onclick = (e) => {
               e.stopPropagation();
-              expandAlias();
+              setExpanded(list.hidden);
             };
-            
-            lineDiv.appendChild(btn);
-            lineDiv.appendChild(span);
-            
-            // Expand automatically on load
-            expandAlias();
+            span.onclick = btn.onclick;
+
+            handle.appendChild(btn);
+            handle.appendChild(span);
+            const count = document.createElement('span');
+            count.className = 'affi-alias-count';
+            count.textContent = String(aliases[part].length);
+            count.title = `${aliases[part].length} members`;
+            handle.appendChild(count);
+
+            // Expanded on load
+            setExpanded(true);
           } else if (!part.startsWith('#') && analysis.isListItem && part.match(/^[\w-]+$/) && part !== '-') {
+            lineDiv.classList.add('affi-person');
             const rStat = userStats[partLower];
             const gStat = globalStats[partLower];
             const affiliation = userAffiliations[partLower];
             const roles = userRoles[partLower];
-            const statusClass = getContributorStatus(rStat, gStat);
-            const link = createGitHubLink(part, statusClass);
-            if (inEmeritusSection) link.classList.add('affi-emeritus');
-            lineDiv.appendChild(link);
-            
+            const link = createGitHubLink(part, getContributorStatus(rStat, gStat));
+            if (emeritus) link.classList.add('affi-emeritus');
+            handle.appendChild(link);
             if (rStat || gStat || affiliation || roles) {
-                lineDiv.appendChild(createStatsSpan(rStat, gStat, affiliation, roles));
+                after.push(createStatsSpan(rStat, gStat, affiliation, roles));
             }
+          } else if (part.startsWith('#')) {
+            const comment = document.createElement('span');
+            comment.className = 'affi-comment';
+            comment.textContent = part;
+            handle.appendChild(comment);
           } else {
-            lineDiv.appendChild(document.createTextNode(part));
+            handle.appendChild(document.createTextNode(part));
           }
         });
+        after.forEach(el => lineDiv.appendChild(el));
+      } else if (analysis.isComment) {
+        lineDiv.classList.add('affi-comment');
+        lineDiv.textContent = line;
       } else {
         lineDiv.textContent = line;
       }
@@ -324,63 +423,59 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
   const buttonBar = document.createElement('div');
   buttonBar.className = 'affi-button-bar';
 
-  const createToggle = (label) => {
+  buttonBar.setAttribute('role', 'group');
+  buttonBar.setAttribute('aria-label', 'Details to show next to each maintainer');
+
+  const barLabel = document.createElement('span');
+  barLabel.className = 'affi-button-bar-label';
+  barLabel.textContent = 'Show';
+  buttonBar.appendChild(barLabel);
+
+  const createToggle = (label, title) => {
       const b = document.createElement('button');
+      b.type = 'button';
       b.className = 'affi-toggle-btn';
-      b.innerText = label;
+      b.textContent = label;
+      if (title) b.title = title;
       return b;
   };
 
-  const btnStats = createToggle('stats');
-  const btnAffi = createToggle('affi');
-  const btnRoles = createToggle('roles');
-  
-  const btnAll = document.createElement('button');
-  btnAll.className = 'affi-toggle-btn';
-  btnAll.innerText = 'all';
+  const targetClasses = ['affi-show-stats', 'affi-show-affiliations', 'affi-show-roles'];
+  const btnStats = createToggle('Activity', 'Commits / PR comments in this repo and in all Kubernetes repos');
+  const btnAffi = createToggle('Company', 'Company affiliation from CNCF gitdm');
+  const btnRoles = createToggle('Roles', 'SIG chair and tech lead roles from sigs.yaml');
+  const btnAll = createToggle('All');
+  btnAll.classList.add('affi-toggle-all');
+  const toggles = [btnStats, btnAffi, btnRoles];
 
-  // Initialize button active states based on overlayDiv classes
-  if (overlayDiv.classList.contains('affi-show-stats')) btnStats.classList.add('active');
-  if (overlayDiv.classList.contains('affi-show-affiliations')) btnAffi.classList.add('active');
-  if (overlayDiv.classList.contains('affi-show-roles')) btnRoles.classList.add('active');
-
-  const updateAllButton = () => {
-      const targetClasses = ['affi-show-stats', 'affi-show-affiliations', 'affi-show-roles'];
+  const syncButtons = () => {
+      toggles.forEach((btn, i) => {
+          const on = overlayDiv.classList.contains(targetClasses[i]);
+          btn.classList.toggle('active', on);
+          btn.setAttribute('aria-pressed', String(on));
+      });
       const allActive = targetClasses.every(c => overlayDiv.classList.contains(c));
+      // A plain action, not a toggle: turns everything on, or off once it is all on.
       btnAll.classList.toggle('active', allActive);
+      btnAll.textContent = allActive ? 'Clear' : 'All';
   };
 
-  updateAllButton();
-
-  // Override onclick for individual buttons to also update the 'all' button
-  [btnStats, btnAffi, btnRoles].forEach((btn, i) => {
-      const cls = ['affi-show-stats', 'affi-show-affiliations', 'affi-show-roles'][i];
+  toggles.forEach((btn, i) => {
       btn.onclick = () => {
-          const isActive = overlayDiv.classList.toggle(cls);
-          btn.classList.toggle('active', isActive);
-          updateAllButton();
+          overlayDiv.classList.toggle(targetClasses[i]);
+          syncButtons();
       };
   });
 
   btnAll.onclick = () => {
-      const targetClasses = ['affi-show-stats', 'affi-show-affiliations', 'affi-show-roles'];
       const anyMissing = targetClasses.some(c => !overlayDiv.classList.contains(c));
-      
-      targetClasses.forEach(c => {
-          if (anyMissing) overlayDiv.classList.add(c);
-          else overlayDiv.classList.remove(c);
-      });
-
-      // Update all buttons
-      btnStats.classList.toggle('active', overlayDiv.classList.contains('affi-show-stats'));
-      btnAffi.classList.toggle('active', overlayDiv.classList.contains('affi-show-affiliations'));
-      btnRoles.classList.toggle('active', overlayDiv.classList.contains('affi-show-roles'));
-      updateAllButton();
+      targetClasses.forEach(c => overlayDiv.classList.toggle(c, anyMissing));
+      syncButtons();
   };
 
-  buttonBar.appendChild(btnStats);
-  buttonBar.appendChild(btnAffi);
-  buttonBar.appendChild(btnRoles);
+  syncButtons();
+
+  toggles.forEach(btn => buttonBar.appendChild(btn));
   buttonBar.appendChild(btnAll);
 
   // Find collection date for this repo or fallback to latest across all
@@ -395,44 +490,33 @@ function renderAffiOverlay(container, hierarchy, aliases, githubBlobUrl, statsDa
   const footer = document.createElement('div');
   footer.className = 'affi-footer';
   
+  const footerLink = (href, text) => {
+      const a = document.createElement('a');
+      a.href = href;
+      a.target = '_blank';
+      a.className = 'affi-footer-link';
+      a.textContent = text;
+      return a;
+  };
+
+  // Legend for the activity numbers, only while they are shown
+  const legend = document.createElement('div');
+  legend.className = 'affi-footer-legend';
+  legend.textContent = 'Activity is commits / PR comments, in this repo and in all Kubernetes repos.';
+  footer.appendChild(legend);
+
   // Combined sources line
   const sourcesContainer = document.createElement('div');
   sourcesContainer.className = 'affi-footer-sources';
-
-  const sources = [
-      { label: 'Stats', link: 'https://k8s.devstats.cncf.io', text: 'DevStats' },
-      { label: 'Affiliations', link: 'https://github.com/cncf/gitdm', text: 'gitdm' },
-      { label: 'Roles', link: 'https://github.com/kubernetes/community/blob/master/sigs.yaml', text: 'sigs.yaml' }
-  ];
-
-  sources.forEach(src => {
-      const span = document.createElement('span');
-      span.className = 'affi-footer-source';
-      span.appendChild(document.createTextNode(`${src.label}: `));
-      const srcLink = document.createElement('a');
-      srcLink.href = src.link;
-      srcLink.target = '_blank';
-      srcLink.className = 'affi-footer-link';
-      srcLink.textContent = src.text;
-      span.appendChild(srcLink);
-      sourcesContainer.appendChild(span);
-  });
+  sourcesContainer.appendChild(document.createTextNode('From '));
+  sourcesContainer.appendChild(footerLink('https://k8s.devstats.cncf.io', 'DevStats'));
+  sourcesContainer.appendChild(document.createTextNode(', '));
+  sourcesContainer.appendChild(footerLink('https://github.com/cncf/gitdm', 'gitdm'));
+  sourcesContainer.appendChild(document.createTextNode(' and '));
+  sourcesContainer.appendChild(footerLink('https://github.com/kubernetes/community/blob/master/sigs.yaml', 'sigs.yaml'));
+  sourcesContainer.appendChild(document.createTextNode(`, collected ${displayDate || 'on an unknown date'}. `));
+  sourcesContainer.appendChild(footerLink('https://github.com/SergeyKanzhelev/affi', 'Update the data'));
   footer.appendChild(sourcesContainer);
-
-  const dateDiv = document.createElement('div');
-  dateDiv.innerText = `Data collected on: ${displayDate || 'unknown'}`;
-  footer.appendChild(dateDiv);
-
-  const updateDiv = document.createElement('div');
-  updateDiv.appendChild(document.createTextNode('Update data at '));
-  const updateLink = document.createElement('a');
-  updateLink.href = 'https://github.com/SergeyKanzhelev/affi';
-  updateLink.target = '_blank';
-  updateLink.className = 'affi-footer-link';
-  updateLink.textContent = 'affi repo';
-  updateDiv.appendChild(updateLink);
-  updateDiv.appendChild(document.createTextNode('.'));
-  footer.appendChild(updateDiv);
 
   overlayDiv.appendChild(footer);
 

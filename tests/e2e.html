@@ -75,6 +75,8 @@
             border-left: none !important;
             box-shadow: none !important;
             transform: none !important;
+            border: none !important;
+            border-radius: 0 !important;
             display: flex !important; /* Ensure it's visible even if collapsed logic is weird */
         }
         .affi-toggle {
@@ -92,6 +94,26 @@
             top: 0;
             z-index: 1000;
             box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        /* Primer's dark values, as GitHub sets them, so the panel can be
+           checked in the dark theme without loading GitHub. */
+        .theme-dark .test-container {
+            --bgColor-default: #0d1117;
+            --bgColor-muted: #151b23;
+            --borderColor-default: #3d444d;
+            --borderColor-muted: #3d444db3;
+            --fgColor-default: #f0f6fc;
+            --fgColor-muted: #9198a1;
+            --fgColor-accent: #4493f8;
+            --bgColor-accent-emphasis: #1f6feb;
+            --fgColor-onEmphasis: #ffffff;
+            --bgColor-neutral-muted: #656c7633;
+            --fgColor-attention: #d29922;
+            --bgColor-attention-muted: #bb800926;
+            --fgColor-done: #ab7df8;
+            --bgColor-done-muted: #ab7df826;
+            background: #0d1117;
+            border-color: #3d444d;
         }
         #countdown {
             font-weight: bold;
@@ -118,6 +140,17 @@
     <div id="controls">
         <div>Next refresh in: <span id="countdown">10</span>s</div>
         <button id="refresh-btn">Force Refresh</button>
+        <label>Show in every panel
+            <select id="show-select">
+                <option value="">Nothing</option>
+                <option value="affi-show-stats">Activity</option>
+                <option value="affi-show-affiliations">Company</option>
+                <option value="affi-show-roles">Roles</option>
+                <option value="affi-show-affiliations affi-show-roles">Company and roles</option>
+                <option value="affi-show-stats affi-show-affiliations affi-show-roles" selected>All</option>
+            </select>
+        </label>
+        <label><input type="checkbox" id="dark-toggle"> GitHub dark theme</label>
     </div>
 
     <div id="test-rows">

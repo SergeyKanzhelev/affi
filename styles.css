@@ -1,232 +1,285 @@
-:root {
-    --affi-bg-primary: #ffffff;
-    --affi-bg-secondary: #f6f8fa;
-    --affi-border-color: #d0d7de;
-    --affi-text-primary: #24292f;
-    --affi-text-secondary: #57606a;
-    --affi-accent-color: #0969da;
-    --affi-text-on-accent: #ffffff;
-    --affi-shadow: rgba(0,0,0,0.1);
-    --affi-warning-bg: #fff8c5;
-    --affi-warning-border: #d4a72c;
-    --affi-btn-hover: #f3f4f6;
-    --affi-toggle-bg: #ffa500;
-}
-
-/* GitHub Dark Mode Logic */
-/* 1. Explicit Dark Mode */
-:root[data-color-mode="dark"],
-/* 2. Auto Mode with System Dark Preference */
-@media (prefers-color-scheme: dark) {
-    :root[data-color-mode="auto"] {
-        --affi-bg-primary: #0d1117;
-        --affi-bg-secondary: #161b22;
-        --affi-border-color: #30363d;
-        --affi-text-primary: #c9d1d9;
-        --affi-text-secondary: #8b949e;
-        --affi-accent-color: #1f6feb;
-        --affi-text-on-accent: #ffffff;
-        --affi-shadow: rgba(0,0,0,0.3);
-        --affi-warning-bg: rgba(187, 128, 9, 0.15);
-        --affi-warning-border: rgba(187, 128, 9, 0.4);
-        --affi-btn-hover: #21262d;
-    }
-}
-
-/* Fallback for when data-color-mode is not present but system is dark */
-@media (prefers-color-scheme: dark) {
-    :root:not([data-color-mode="light"]) {
-        --affi-bg-primary: #0d1117;
-        --affi-bg-secondary: #161b22;
-        --affi-border-color: #30363d;
-        --affi-text-primary: #c9d1d9;
-        --affi-text-secondary: #8b949e;
-        --affi-accent-color: #1f6feb;
-        --affi-text-on-accent: #ffffff;
-        --affi-shadow: rgba(0,0,0,0.3);
-        --affi-warning-bg: rgba(187, 128, 9, 0.15);
-        --affi-warning-border: rgba(187, 128, 9, 0.4);
-        --affi-btn-hover: #21262d;
-    }
-}
-
-/* Override variables specifically for Dark Dimmed if needed */
-:root[data-color-mode="dark"][data-dark-theme="dark_dimmed"],
-@media (prefers-color-scheme: dark) {
-    :root[data-color-mode="auto"][data-dark-theme="dark_dimmed"] {
-        --affi-bg-primary: #22272e;
-        --affi-bg-secondary: #2d333b;
-        --affi-border-color: #444c56;
-        --affi-text-primary: #adbac7;
-        --affi-text-secondary: #768390;
-    }
-}
-
+/*
+ * Affi panel. Colors come from GitHub's own Primer variables, so the panel
+ * follows every GitHub theme (light, dark, dimmed, high contrast) without
+ * theme detection of its own; the fallbacks are Primer's light values.
+ * Everything is scoped under .affi-overlay so nothing leaks into GitHub.
+ */
 .affi-overlay {
+    --affi-bg: var(--bgColor-default, #ffffff);
+    --affi-bg-muted: var(--bgColor-muted, #f6f8fa);
+    --affi-border: var(--borderColor-default, #d1d9e0);
+    --affi-border-muted: var(--borderColor-muted, #d1d9e0b3);
+    --affi-fg: var(--fgColor-default, #1f2328);
+    --affi-fg-muted: var(--fgColor-muted, #59636e);
+    --affi-accent: var(--fgColor-accent, #0969da);
+    --affi-accent-bg: var(--bgColor-accent-emphasis, #0969da);
+    --affi-on-accent: var(--fgColor-onEmphasis, #ffffff);
+    --affi-hover-bg: var(--bgColor-neutral-muted, #818b981f);
+    --affi-attention: var(--fgColor-attention, #9a6700);
+    --affi-attention-bg: var(--bgColor-attention-muted, #fff8c5);
+    --affi-danger: var(--fgColor-danger, #d1242f);
+    --affi-role-fg: var(--fgColor-done, #8250df);
+    --affi-role-bg: var(--bgColor-done-muted, #fbefff);
+    --affi-shadow: var(--shadow-floating-large, 0 0 0 1px #d1d9e0, 0 40px 80px #25292e3d);
+    /* The one loud thing: the tab you grab the panel by. */
+    --affi-brand: #e3700d;
+    --affi-brand-fg: #ffffff;
+
+    --affi-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+    --affi-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    --affi-handle-col: 26ch;
+
     position: fixed;
-    top: 60px;
+    top: 64px;
     right: 0;
-    width: 600px;
-    height: calc(100vh - 100px);
-    background: var(--affi-bg-primary);
-    border-left: 1px solid var(--affi-border-color);
-    box-shadow: -2px 0 10px var(--affi-shadow);
+    width: min(600px, calc(100vw - 48px));
+    height: calc(100vh - 96px);
+    background: var(--affi-bg);
+    border: 1px solid var(--affi-border);
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+    box-shadow: var(--affi-shadow);
     z-index: 9999;
     display: flex;
     flex-direction: column;
-    transition: transform 0.3s ease-in-out;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    color: var(--affi-text-primary);
+    transition: transform 0.25s ease-out;
+    font-family: var(--affi-font);
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--affi-fg);
 }
 
 .affi-overlay.affi-collapsed {
     transform: translateX(100%);
+    box-shadow: none;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .affi-overlay { transition: none; }
+}
+
+.affi-overlay button {
+    font: inherit;
+    color: inherit;
+}
+
+.affi-overlay :focus-visible {
+    outline: 2px solid var(--affi-accent);
+    outline-offset: 1px;
+    border-radius: 4px;
+}
+
+/* ---- Tab ---------------------------------------------------------------- */
 
 .affi-toggle {
     position: absolute;
-    left: -40px;
-    top: 20px;
-    width: 40px;
-    height: 40px;
-    background: var(--affi-toggle-bg);
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    left: -32px;
+    top: 16px;
+    width: 32px;
+    height: 72px;
+    padding: 0;
+    background: var(--affi-brand);
+    color: var(--affi-brand-fg) !important;
+    border: none;
+    box-shadow: -2px 2px 6px #25292e33;
     cursor: pointer;
-    border-radius: 6px 0 0 6px;
-    font-weight: bold;
-    font-size: 12px;
+    writing-mode: vertical-rl;
+    /* Rotated so the label reads bottom-up; the radius ends up on the left. */
+    transform: rotate(180deg);
+    border-radius: 0 8px 8px 0;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    letter-spacing: 0.04em;
 }
 
+.affi-toggle:hover {
+    filter: brightness(1.08);
+}
+
+/* ---- Header and toggles ------------------------------------------------- */
+
 .affi-header {
-    padding: 16px;
-    background: var(--affi-bg-secondary);
-    border-bottom: 1px solid var(--affi-border-color);
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 14px 16px 10px;
+}
+
+.affi-title {
+    font-size: 14px;
     font-weight: 600;
 }
+
+.affi-repo {
+    color: var(--affi-fg-muted);
+    font-family: var(--affi-mono);
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.affi-button-bar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0 16px 10px;
+    border-bottom: 1px solid var(--affi-border);
+}
+
+.affi-button-bar-label {
+    color: var(--affi-fg-muted);
+    margin-right: 4px;
+}
+
+.affi-toggle-btn {
+    padding: 2px 10px;
+    font-size: 12px;
+    line-height: 20px;
+    cursor: pointer;
+    background: transparent;
+    border: 1px solid var(--affi-border);
+    border-radius: 999px;
+}
+
+.affi-toggle-btn:hover {
+    background: var(--affi-hover-bg);
+}
+
+.affi-toggle-btn.active {
+    background: var(--affi-accent-bg);
+    border-color: var(--affi-accent-bg);
+    color: var(--affi-on-accent);
+}
+
+.affi-toggle-all {
+    margin-left: auto;
+    border-color: transparent;
+    color: var(--affi-accent);
+}
+
+.affi-toggle-all.active {
+    background: transparent;
+    border-color: transparent;
+    color: var(--affi-accent);
+}
+
+/* ---- Content ------------------------------------------------------------ */
 
 .affi-content {
     flex: 1;
-    overflow-y: auto;
-    padding: 16px;
-    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
-    font-size: 12px;
-    white-space: pre-wrap;
+    overflow: auto;
+    padding: 8px 12px 16px;
 }
 
-.affi-footer {
-    padding: 8px 16px;
-    background: var(--affi-bg-secondary);
-    border-top: 1px solid var(--affi-border-color);
-    font-size: 10px;
-    color: var(--affi-text-secondary);
-    text-align: center;
-    display: none; /* Hide by default */
-}
-
-/* Show footer if any of the three types are visible */
-.affi-show-stats .affi-footer,
-.affi-show-affiliations .affi-footer,
-.affi-show-roles .affi-footer {
-    display: block;
-}
-
-.affi-footer-sources {
-    margin-bottom: 4px;
-}
-
-.affi-footer-source {
-    display: inline;
-}
-
-.affi-footer-source:not(:last-child)::after {
-    content: " | ";
-    color: var(--affi-border-color);
-}
-
-.affi-footer-link {
-    color: var(--affi-accent-color);
-    text-decoration: none;
-}
-
-.affi-footer-link:hover {
-    text-decoration: underline;
-}
-
-.affi-truncated-msg {
+.affi-parse-error,
+.affi-error-message {
+    margin: 12px 16px 0;
     padding: 8px 12px;
-    margin-bottom: 16px;
-    background: var(--affi-warning-bg);
-    border: 1px solid var(--affi-warning-border);
     border-radius: 6px;
-    font-size: 11px;
-    color: var(--affi-text-primary);
-    font-weight: 600;
-    display: flex;
-    align-items: center;
+    background: var(--affi-attention-bg);
+    color: var(--affi-fg);
 }
 
+.affi-error-message {
+    margin-top: 16px;
+}
+
+/* One OWNERS file per section, each nested one step under its parent. */
 .affi-file-section {
-    margin-bottom: 4px;
-    border: 1px solid transparent;
-    border-radius: 4px;
+    margin-left: calc(var(--affi-depth, 0) * 14px);
 }
 
-.affi-file-section:not(.affi-file-collapsed) {
-    border-color: var(--affi-border-color);
-    background: var(--affi-bg-primary);
-    margin-bottom: 12px;
+.affi-file-section + .affi-file-section {
+    margin-top: 2px;
 }
 
 .affi-path-row {
-    padding: 4px 8px;
-    font-size: 11px;
     display: flex;
     align-items: center;
     gap: 6px;
-    cursor: default;
-    background: var(--affi-bg-secondary);
-    border-radius: 4px;
+    min-height: 28px;
+    padding: 0 6px 0 2px;
+    border-radius: 6px;
+    font-family: var(--affi-mono);
 }
 
-.affi-file-section:not(.affi-file-collapsed) > .affi-path-row {
-    border-bottom: 1px solid var(--affi-border-color);
-    border-bottom-left-radius: 0;
-    border-bottom-right-radius: 0;
+.affi-path-row:hover {
+    background: var(--affi-hover-bg);
+}
+
+.affi-chevron {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    flex: none;
+    background: none;
+    border: none;
+    border-radius: 4px;
+    color: var(--affi-fg-muted) !important;
+    cursor: pointer;
+}
+
+.affi-chevron svg {
+    transition: transform 0.15s ease-out;
+}
+
+.affi-chevron[aria-expanded="true"] svg {
+    transform: rotate(90deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .affi-chevron svg { transition: none; }
 }
 
 .affi-folder-name {
-    font-weight: normal;
-    color: var(--affi-text-primary);
+    font-weight: 600;
+    cursor: pointer;
 }
 
 .affi-owners-label {
-    color: var(--affi-text-secondary);
-    opacity: 0.7;
+    color: var(--affi-fg-muted);
 }
 
 .affi-ignored-tag {
-    color: #cf222e;
-    font-weight: bold;
-    font-size: 10px;
-    margin-right: 2px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--affi-attention-bg);
+    color: var(--affi-attention);
+    font-family: var(--affi-font);
+    font-size: 11px;
+    line-height: 18px;
+    cursor: help;
 }
 
-.affi-tree-action {
-    color: var(--affi-accent-color);
-    cursor: pointer;
+.affi-file-ignored > .affi-path-row .affi-folder-name,
+.affi-file-ignored > .affi-path-row .affi-owners-label {
+    color: var(--affi-fg-muted);
+    font-weight: 400;
+}
+
+.affi-open-link {
+    margin-left: auto;
+    color: var(--affi-accent);
+    font-family: var(--affi-font);
     text-decoration: none;
-    font-size: 10px;
 }
 
-.affi-tree-action:hover {
+.affi-open-link:hover {
     text-decoration: underline;
 }
 
+/* The file itself: YAML in monospace, with a guide line back to its folder. */
 .affi-file-body {
-    margin-bottom: 10px;
+    margin: 2px 0 10px 11px;
+    padding: 2px 0 2px 12px;
+    border-left: 1px solid var(--affi-border-muted);
+    font-family: var(--affi-mono);
+    font-size: 12px;
+    line-height: 20px;
 }
 
 .affi-file-collapsed .affi-file-body {
@@ -234,15 +287,36 @@
 }
 
 .affi-line {
-    margin-bottom: 0;
-    min-height: 1.2em;
+    min-height: 8px;
+    white-space: pre;
+}
+
+.affi-comment {
+    color: var(--affi-fg-muted);
+}
+
+/* ---- Maintainers -------------------------------------------------------- */
+
+/*
+ * A maintainer is a two-column row: the handle (with its YAML "- ") on the
+ * left, and whatever details are switched on to its right, wrapping inside
+ * their own column. Long role lists grow the row down, never sideways.
+ */
+.affi-person {
+    display: flex;
+    align-items: baseline;
+    column-gap: 12px;
+}
+
+.affi-person-handle {
+    flex: none;
+    min-width: var(--affi-handle-col);
     white-space: pre;
 }
 
 .affi-link {
-    color: var(--affi-accent-color);
+    color: var(--affi-accent);
     text-decoration: none;
-    font-weight: 500;
 }
 
 .affi-link:hover {
@@ -250,41 +324,94 @@
 }
 
 .affi-user-active {
-    font-weight: bold;
+    font-weight: 700;
 }
 
 .affi-user-low {
-    opacity: 0.6;
+    opacity: 0.65;
 }
 
 .affi-user-locally-inactive {
-    opacity: 0.7;
+    opacity: 0.75;
 }
 
 .affi-user-zero {
-    opacity: 0.4;
+    opacity: 0.45;
     text-decoration: line-through;
 }
 
 .affi-emeritus {
     text-decoration: line-through;
-    opacity: 0.8;
+    opacity: 0.7;
 }
 
+.affi-alias-line {
+    white-space: normal;
+}
+
+.affi-alias-line > .affi-person-handle {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.affi-alias {
+    cursor: pointer;
+}
+
+.affi-alias-line .affi-comment {
+    margin-left: 8px;
+}
+
+.affi-alias-count {
+    margin-left: 6px;
+    padding: 0 6px;
+    border-radius: 999px;
+    background: var(--affi-hover-bg);
+    color: var(--affi-fg-muted);
+    font-family: var(--affi-font);
+    font-size: 11px;
+    line-height: 16px;
+}
+
+.affi-expand-btn {
+    width: 16px;
+    height: 16px;
+    margin: 0 2px 0 -2px;
+}
+
+.affi-expanded-list {
+    margin: 0 0 4px;
+}
+
+.affi-expanded-list[hidden] {
+    display: none;
+}
+
+.affi-expanded-list .affi-person-handle {
+    color: var(--affi-fg-muted);
+}
+
+/* Details column. Hidden until a toggle turns its part on. */
 .affi-stats {
-    font-size: 10px;
-    color: var(--affi-text-secondary);
-    font-weight: normal;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    display: none; /* Hide by default */
+    display: none;
+    flex: 1;
+    min-width: 0;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 2px 8px;
+    padding: 2px 0;
+    font-family: var(--affi-font);
+    font-size: 11px;
+    line-height: 16px;
+    color: var(--affi-fg-muted);
+    white-space: normal;
 }
 
-.affi-affiliation-text {
-    display: none; /* Hide by default */
-}
-
-.affi-role-text {
-    display: none; /* Hide by default */
+.affi-show-stats .affi-stats,
+.affi-show-affiliations .affi-stats,
+.affi-show-roles .affi-stats {
+    display: flex;
 }
 
 .affi-stats-text,
@@ -293,86 +420,85 @@
     display: none;
 }
 
-.affi-show-stats .affi-stats-text {
-    display: inline;
-}
-
 .affi-show-affiliations .affi-affiliation-text {
     display: inline;
+    color: var(--affi-fg);
 }
 
 .affi-show-roles .affi-role-text {
-    display: inline;
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 2px 4px;
 }
 
-/* Ensure common stats container handles layout correctly */
-.affi-stats {
-    font-size: 10px;
-    color: var(--affi-text-secondary);
-    font-weight: normal;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-    display: none; 
-}
-
-/* Show the base container if ANY of the three types of text are being shown */
-.affi-show-stats .affi-stats, 
-.affi-show-affiliations .affi-stats, 
-.affi-show-roles .affi-stats {
-    display: inline;
-}
-
-.affi-button-bar {
-    padding: 8px 16px;
-    display: flex;
-    gap: 4px;
-    background: var(--affi-bg-secondary);
-    border-bottom: 1px solid var(--affi-border-color);
-}
-
-.affi-toggle-btn {
-    padding: 4px 8px;
-    font-size: 10px;
-    cursor: pointer;
-    background: var(--affi-bg-primary);
-    border: 1px solid var(--affi-border-color);
+.affi-role {
+    display: inline-block;
+    max-width: 100%;
+    padding: 0 6px;
     border-radius: 4px;
-    color: var(--affi-text-primary);
+    background: var(--affi-role-bg);
+    color: var(--affi-role-fg);
 }
 
-.affi-toggle-btn:hover {
-    background: var(--affi-btn-hover);
+.affi-role-kind {
+    font-weight: 600;
 }
 
-.affi-toggle-btn.active {
-    background: var(--affi-accent-color);
-    color: var(--affi-text-on-accent);
-    border-color: var(--affi-accent-color);
+/* Activity sits on its own line under company and roles. */
+.affi-show-stats .affi-stats-text {
+    display: flex;
+    flex-basis: 100%;
+    gap: 12px;
+    font-variant-numeric: tabular-nums;
 }
 
-.affi-alias {
-    color: var(--affi-text-primary);
-    font-weight: normal;
+.affi-show-stats:not(.affi-show-affiliations):not(.affi-show-roles) .affi-stats-text {
+    flex-basis: auto;
 }
 
-.affi-expand-btn {
-    background: none;
-    border: none;
-    color: var(--affi-text-secondary);
-    cursor: pointer;
-    font-size: 10px;
-    padding: 0 4px;
+.affi-stat:first-child {
+    min-width: 15ch; /* line the "all" figures up from row to row */
 }
 
-.affi-expand-btn:hover {
-    color: var(--affi-accent-color);
+.affi-stat-scope {
+    margin-right: 4px;
 }
 
-.affi-expanded-list {
-    margin: 2px 0;
-    color: var(--affi-text-secondary);
+.affi-stat-nums {
+    color: var(--affi-fg);
 }
 
-.affi-expanded-list div {
-    line-height: 1.4;
+/* ---- Footer ------------------------------------------------------------- */
+
+.affi-footer {
+    display: none;
+    padding: 8px 16px;
+    border-top: 1px solid var(--affi-border);
+    background: var(--affi-bg-muted);
+    border-radius: 0 0 0 12px;
+    font-size: 11px;
+    color: var(--affi-fg-muted);
 }
 
+.affi-show-stats .affi-footer,
+.affi-show-affiliations .affi-footer,
+.affi-show-roles .affi-footer {
+    display: block;
+}
+
+.affi-footer-legend {
+    display: none;
+}
+
+.affi-show-stats .affi-footer-legend {
+    display: block;
+}
+
+.affi-footer-link {
+    color: var(--affi-accent);
+    text-decoration: none;
+}
+
+.affi-footer-link:hover {
+    text-decoration: underline;
+}

@@ -69,12 +69,12 @@ const fs = require('fs');
     await page.evaluate(() => {
         // Expand sub-sections, skip root
         const collapsedButtons = Array.from(document.querySelectorAll('.affi-file-collapsed .affi-tree-action'))
-            .filter(btn => btn.innerText === '[+]');
+            .filter(btn => btn.getAttribute('aria-expanded') === 'false');
         const buttonsToClick = collapsedButtons.length > 1 ? collapsedButtons.slice(1) : [];
         buttonsToClick.forEach(btn => btn.click());
 
         // Toggle "all" stats
-        const allButton = document.querySelector('.affi-toggle-btn:last-child');
+        const allButton = document.querySelector('.affi-toggle-all');
         if (allButton && !allButton.classList.contains('active')) {
             allButton.click();
         }
