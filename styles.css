@@ -12,8 +12,8 @@
     --affi-fg: var(--fgColor-default, #1f2328);
     --affi-fg-muted: var(--fgColor-muted, #59636e);
     --affi-accent: var(--fgColor-accent, #0969da);
-    --affi-accent-bg: var(--bgColor-accent-emphasis, #0969da);
-    --affi-on-accent: var(--fgColor-onEmphasis, #ffffff);
+    --affi-accent-muted-bg: var(--bgColor-accent-muted, #ddf4ff);
+    --affi-accent-muted-border: var(--borderColor-accent-muted, #54aeff66);
     --affi-hover-bg: var(--bgColor-neutral-muted, #818b981f);
     --affi-attention: var(--fgColor-attention, #9a6700);
     --affi-attention-bg: var(--bgColor-attention-muted, #fff8c5);
@@ -147,18 +147,18 @@
 }
 
 .affi-toggle-btn.active {
-    background: var(--affi-accent-bg);
-    border-color: var(--affi-accent-bg);
-    color: var(--affi-on-accent);
+    background: var(--affi-accent-muted-bg);
+    border-color: var(--affi-accent-muted-border);
+    color: var(--affi-accent);
 }
 
-.affi-toggle-all {
+.affi-overlay .affi-toggle-all {
     margin-left: auto;
     border-color: transparent;
     color: var(--affi-accent);
 }
 
-.affi-toggle-all.active {
+.affi-overlay .affi-toggle-all.active {
     background: transparent;
     border-color: transparent;
     color: var(--affi-accent);
