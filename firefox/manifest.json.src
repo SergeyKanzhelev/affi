@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "affi",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "author": "Sergey Kanzhelev",
   "description": "Understand aliases in Kubernetes OWNERS files.",
   "homepage_url": "https://github.com/SergeyKanzhelev/affi",
@@ -14,7 +14,6 @@
       }
     }
   },
-  "permissions": ["storage"],
   "host_permissions": ["https://github.com/*", "https://raw.githubusercontent.com/*"],
   "content_scripts": [
     {
