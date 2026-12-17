@@ -114,6 +114,7 @@ kubernetes-sigs/hydrophone
 kubernetes-sigs/ibm-powervs-block-csi-driver
 kubernetes-sigs/ibm-vpc-block-csi-driver
 kubernetes-sigs/image-builder
+kubernetes-sigs/in-memory-node-liveness-detector
 kubernetes-sigs/inference-perf
 kubernetes-sigs/ingress-controller-conformance
 kubernetes-sigs/ingress2gateway

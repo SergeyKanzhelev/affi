@@ -1486,7 +1486,6 @@
       "Chair (multicluster)"
     ],
     "jeremyrickard": [
-      "Chair (release)",
       "Chair (code-of-conduct)"
     ],
     "jmdeal": [
@@ -1535,16 +1534,8 @@
     ],
     "katcosgrove": [
       "Tech Lead (docs)",
+      "Chair (release)",
       "Chair (steering)"
-    ],
-    "keithmattix": [
-      "Chair (ai-gateway)"
-    ],
-    "kflynn": [
-      "Chair (ai-gateway)"
-    ],
-    "kfswain": [
-      "Chair (ai-gateway)"
     ],
     "klueska": [
       "Chair (device-management)"
@@ -1613,9 +1604,6 @@
     ],
     "neolit123": [
       "Chair (cluster-lifecycle)"
-    ],
-    "nirrozenbaum": [
-      "Chair (ai-gateway)"
     ],
     "omerap12": [
       "Tech Lead (autoscaling)"
@@ -1730,9 +1718,6 @@
     ],
     "upodroid": [
       "Tech Lead (k8s-infra)"
-    ],
-    "usize": [
-      "Chair (ai-gateway)"
     ],
     "verolop": [
       "Tech Lead (release)"
@@ -7526,6 +7511,27 @@
         "yastij": {
           "pr_comments": 0,
           "devstats_score": 0
+        }
+      }
+    },
+    "kubernetes-sigs/in-memory-node-liveness-detector": {
+      "date_generated": "2026-12-09",
+      "users": {
+        "dchen1107": {
+          "pr_comments": 0,
+          "devstats_score": 15
+        },
+        "jpbetz": {
+          "pr_comments": 5,
+          "devstats_score": 1809
+        },
+        "mrunalp": {
+          "pr_comments": 2,
+          "devstats_score": 52
+        },
+        "sergeykanzhelev": {
+          "pr_comments": 1,
+          "devstats_score": 864
         }
       }
     },
